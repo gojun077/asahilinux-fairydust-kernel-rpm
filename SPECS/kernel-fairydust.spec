@@ -151,7 +151,7 @@ Summary: The Linux kernel
 #
 
 # kernel package name (should only be used to define %{name})
-%global package_name kernel
+%global package_name kernel-fairydust
 %global gemini 0
 # Include Fedora files
 %global include_fedora 1
@@ -362,9 +362,12 @@ Summary: The Linux kernel
 # --- fairydust ---
 # Source0 is the whole AsahiLinux/linux fairydust tree, which already holds
 # the Asahi patches, so patch-%%{patchversion}-redhat.patch is not applied
-# (with_vanilla, which also turns off config checks). Build only the
-# kernel-16k packages Fedora Asahi Remix boots, and leave kernel-headers,
-# kernel-tools, perf and friends to the stock Asahi and Fedora repos.
+# (with_vanilla, which also turns off config checks). Build only the 16k
+# kernel Fedora Asahi Remix boots, and leave kernel-headers, kernel-tools,
+# perf and friends to the stock Asahi and Fedora repos. package_name above is
+# kernel-fairydust, so these install beside the stock kernel-16k packages and
+# dnf's installonly_limit, which counts each package name, never removes a
+# stock kernel to make room for a fairydust one.
 %define with_vanilla 1
 %define with_stock 0
 %define with_debug 0
@@ -4888,7 +4891,9 @@ fi\
 * Tue Dec 15 2026 Peter Jun Koh <gopeterjun@naver.com> - 7.3.8-20261207.1.fairydust
 - Build the AsahiLinux/linux fairydust branch (USB-C DisplayPort Alt Mode)
   at db9cdf3 from the Fedora Asahi Remix 7.3.4-401.asahi packaging
-- Build only the kernel-16k packages
+- Name the package kernel-fairydust so it installs beside the stock
+  kernel-16k packages instead of replacing them
+- Build only the 16k kernel packages
 - Add patch to reconnect the built-in HDMI port after resume
 
 * Mon Nov 16 2026 Neal Gompa <neal@gompa.dev> [7.3.4-401.asahi]

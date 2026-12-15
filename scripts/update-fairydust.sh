@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Pin SPECS/kernel.spec to the current head of the AsahiLinux/linux fairydust
+# Pin SPECS/kernel-fairydust.spec to the current head of the AsahiLinux/linux fairydust
 # branch: commit, commit date, kernel version, and a %changelog entry.
 # Prints nothing to change and exits 0 when the spec already has that head.
 #
@@ -9,7 +9,7 @@ set -euo pipefail
 
 REPO="${FAIRYDUST_REPO:-AsahiLinux/linux}"
 BRANCH="${FAIRYDUST_BRANCH:-fairydust}"
-SPEC="${SPEC:-$(dirname "$0")/../SPECS/kernel.spec}"
+SPEC="${SPEC:-$(dirname "$0")/../SPECS/kernel-fairydust.spec}"
 AUTHOR="${CHANGELOG_AUTHOR:-Peter Jun Koh <gopeterjun@naver.com>}"
 
 die() { echo "ERROR: $*" >&2; exit 1; }

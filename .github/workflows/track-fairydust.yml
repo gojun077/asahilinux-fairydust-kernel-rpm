@@ -1,6 +1,6 @@
 name: Track fairydust
 
-# Pins SPECS/kernel.spec to the head of AsahiLinux/linux fairydust and pushes
+# Pins SPECS/kernel-fairydust.spec to the head of AsahiLinux/linux fairydust and pushes
 # the change. The push fires this repo's COPR webhook, which rebuilds
 # archjun/asahilinux-fairydust-kernel.
 on:

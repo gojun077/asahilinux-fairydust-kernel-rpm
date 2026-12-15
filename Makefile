@@ -2,7 +2,7 @@
 # Created on: Tue 15 Dec 2026
 # Created by: gopeterjun@naver.com
 
-SPEC_FILE = SPECS/kernel.spec
+SPEC_FILE = SPECS/kernel-fairydust.spec
 TOP_DIR = $(shell pwd)
 TMP_DIR = $(TOP_DIR)/tmp
 # COPR's make_srpm passes its own output directory as OUTDIR.
@@ -16,7 +16,7 @@ RPMBUILD = rpmbuild --define "_topdir $(TOP_DIR)" \
 	--define "_srcrpmdir $(OUTDIR)" \
 	--define "_tmppath $(TMP_DIR)"
 
-.PHONY: all help test check-upstream update sources srpm prep clean
+.PHONY: all help test lint check-upstream update sources srpm prep clean
 
 all: srpm
 
@@ -25,6 +25,13 @@ test:
 		type $$bin >/dev/null || { echo "ERROR: $$bin not found in PATH"; exit 1; }; \
 	done
 	@echo "All required binaries found: $(REQUIRED_BINS)"
+
+# Lint the GitHub Actions workflows (actionlint also shellchecks their run:
+# steps) and the update script.
+lint:
+	@actionlint
+	@shellcheck scripts/*.sh
+	@echo "actionlint and shellcheck passed."
 
 # Fail when the spec does not pin the current fairydust head.
 check-upstream:
@@ -63,6 +70,7 @@ clean:
 
 help:
 	@echo "  make test            - Check for the tools these targets need."
+	@echo "  make lint            - Run actionlint on workflows and shellcheck on scripts."
 	@echo "  make check-upstream  - Fail if the spec does not pin the fairydust head."
 	@echo "  make update          - Pin the spec to the fairydust head."
 	@echo "  make sources         - Download the fairydust tarball into SOURCES/."
