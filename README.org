@@ -1,0 +1,107 @@
+#+TITLE: asahilinux-fairydust-kernel-rpm
+#+SUBTITLE: Fedora COPR packaging for the Asahi Linux fairydust kernel
+#+AUTHOR: Peter Jun Koh
+#+EMAIL: gopeterjun@naver.com
+#+DESCRIPTION: kernel-16k RPMs built from the AsahiLinux/linux fairydust branch for Fedora Asahi Remix
+#+KEYWORDS: linux, kernel, asahi, fairydust, rpm, packaging, fedora, copr
+#+LANGUAGE: en
+
+* Summary
+
+- Created on: [2026-12-15 Tue]
+
+[[https://copr.fedorainfracloud.org/coprs/archjun/asahilinux-fairydust-kernel/package/kernel/][https://copr.fedorainfracloud.org/coprs/archjun/asahilinux-fairydust-kernel/package/kernel/status_image/last_build.png]]
+
+This repo packages the Asahi Linux [[https://github.com/AsahiLinux/linux/tree/fairydust][fairydust]] kernel branch, which adds USB-C DisplayPort Alt Mode (external displays over USB-C) on Apple Silicon Macs, as ~kernel-16k~ RPMs for Fedora Asahi Remix. Fedora COPR builds them in the project below, so no Mac has to spend 30 minutes and 15 GB of disk building the kernel locally:
+
+https://copr.fedorainfracloud.org/coprs/archjun/asahilinux-fairydust-kernel/
+
+The fairydust branch is experimental, and upstream Asahi provides it strictly as-is. Keep a stock Fedora Asahi kernel installed as a fallback.
+
+* Topics
+
+** How to install the fairydust kernel from COPR
+
+#+begin_src sh
+  sudo dnf copr enable archjun/asahilinux-fairydust-kernel
+  sudo dnf upgrade --refresh 'kernel-16k*'
+  sudo reboot
+  uname -r    # contains .fairydust.
+#+end_src
+
+The release number starts with the fairydust commit date (for example =7.3.8-20261207.1.fairydust=), so it sorts above the stock =401.asahi= release of the same kernel version, and GRUB boots it by default. A stock kernel with a higher version, such as 7.4.x against a 7.3.x fairydust, becomes the default instead.
+
+The stock kernels stay installed, but ~dnf~ keeps only three ~kernel-16k~ releases (=installonly_limit=), so three fairydust updates in a row remove the last stock kernel. Check ~rpm -q kernel-16k-core~ before removing a fallback.
+
+To go back to the stock kernel only, boot a stock kernel from GRUB, then:
+
+#+begin_src sh
+  sudo dnf copr disable archjun/asahilinux-fairydust-kernel
+  rpm -qa 'kernel-16k*' | grep '\.fairydust\.' | xargs -r sudo dnf remove
+#+end_src
+
+After installing, verify the GPU driver and display as described in [[https://github.com/gojun077/asahi-fairydust-display][asahi-fairydust-display]]: ~glxinfo | grep "OpenGL renderer"~ names the Apple GPU, and ~lsmod | grep -E 'asahi|typec_displayport'~ lists both modules. Use the USB-C port nearest the trackpad for the display adapter.
+
+** How new fairydust commits are built
+
+#+begin_src text
+  AsahiLinux/linux fairydust ──(every 6 h)──▶ GitHub Actions: track-fairydust
+                                                │ scripts/update-fairydust.sh
+                                                │ pins SPECS/kernel.spec, commits, pushes
+                                                ▼
+  COPR archjun/asahilinux-fairydust-kernel ◀──(GitHub webhook on push)
+        │ .copr/Makefile: download the fairydust tarball, rpmbuild -bs
+        ▼
+  kernel-16k RPMs for each enabled Fedora aarch64 chroot
+#+end_src
+
+The workflow pins the exact fairydust commit, its date and kernel version in ~SPECS/kernel.spec~ and adds a =%changelog= entry, so every COPR build maps to one commit in this repo. A second snapshot on the same day gets the next =fairydust_rel=. The script stops with an error, and builds nothing, when the branch moves to an =-rc= kernel or to a commit dated before the pinned one.
+
+GitHub disables scheduled workflows in a repo with no activity for 60 days. If fairydust stays quiet that long, re-enable the workflow from the Actions tab.
+
+** What the spec changes from the stock Asahi kernel
+
+~SPECS/kernel.spec~ and ~SOURCES/~ start as the unmodified Fedora Asahi Remix packaging (the first commit, from =kernel-7.3.4-401.asahi=). The fairydust changes on top of it:
+
+- Source0 is the GitHub archive of the pinned fairydust commit. That tree already carries the Asahi patches, so =patch-7.3-redhat.patch= is not applied (=with_vanilla=).
+- Only the ~kernel-16k~ packages are built. Fedora Asahi Remix keeps supplying =kernel-headers=, =kernel-tools= and =perf=.
+- =0001-drm-apple-reconnect-DP2HDMI-output-on-resume.patch= from [[https://github.com/gojun077/asahi-fairydust-display][asahi-fairydust-display]] reconnects the built-in HDMI port after resume on Macs that have one. =%prep= skips it once fairydust contains it and fails if it no longer applies.
+- =%prep= fails if the generated aarch64 configs lost Rust, the Asahi GPU driver, the Apple display driver, the ATC and DPTX PHYs, the DP crossbar, the TIPD controller or DP Alt Mode.
+
+** Building locally
+
+Install the tools, then run Make targets from the repo root:
+
+#+begin_src sh
+  sudo dnf install curl jq mock rpm-build rpmdevtools
+  sudo usermod -a -G mock $USER
+  make help
+  make check-upstream   # does the spec pin the fairydust head?
+  make update           # pin it (what the workflow runs)
+  make srpm             # source RPM in SRPMS/
+  make prep             # %prep only, in a fedora-45-aarch64 mock chroot
+#+end_src
+
+=make prep= unpacks the tarball, applies the patch, and generates and checks the configs in a clean mock chroot with the spec's build dependencies, as COPR does, in a few minutes. Set =MOCK_CHROOT= for another Fedora release. A full local build defeats the purpose of this repo; use =mock -r fedora-45-aarch64 --rebuild SRPMS/*.src.rpm= only to debug a COPR failure.
+
+** Refreshing the base Asahi packaging
+
+When Fedora Asahi Remix ships a newer kernel spec, such as for a new kernel series, download its SRPM from the =@asahi/kernel= COPR results, replace ~SOURCES/~ (except the fairydust patch) and ~SPECS/kernel.spec~ with its contents, commit that as an import, and reapply the fairydust changes. ~git diff <import>..HEAD -- SPECS/kernel.spec~ on the previous import shows the changes to carry over.
+
+** One-time COPR setup
+
+#+begin_src sh
+  copr-cli create asahilinux-fairydust-kernel \
+    --chroot fedora-45-aarch64 \
+    --appstream off \
+    --description 'Fedora Asahi Remix kernel-16k built from the AsahiLinux/linux fairydust branch (USB-C DisplayPort Alt Mode).' \
+    --instructions 'sudo dnf copr enable archjun/asahilinux-fairydust-kernel'
+  copr-cli add-package-scm asahilinux-fairydust-kernel \
+    --name kernel \
+    --clone-url https://github.com/gojun077/asahilinux-fairydust-kernel-rpm.git \
+    --commit main \
+    --method make_srpm \
+    --webhook-rebuild on
+#+end_src
+
+Then copy the GitHub webhook URL from the COPR project's Settings, Integrations page and add it to this repo under Settings, Webhooks, with content type =application/json= and push events only.

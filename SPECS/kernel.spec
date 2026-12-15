@@ -169,16 +169,22 @@ Summary: The Linux kernel
 #  unreleased kernel development snapshot.
 %global released_kernel 1
 # define buildid .local
-%define specrpmversion 7.3.4
-%define specversion 7.3.4
+# AsahiLinux/linux fairydust snapshot. scripts/update-fairydust.sh rewrites
+# the fairydust_* and version macros below; bump fairydust_rel by hand for
+# packaging-only changes to the same snapshot.
+%global fairydust_commit db9cdf3dbac359ab05efc0acb7e9745e076a0de5
+%global fairydust_date 20261207
+%global fairydust_rel 1
+%define specrpmversion 7.3.8
+%define specversion 7.3.8
 %define patchversion 7.3
-%define pkgrelease 401.asahi
+%define pkgrelease %{fairydust_date}.%{fairydust_rel}.fairydust
 %define kversion 7
-%define tarfile_release 7.3.4
+%define tarfile_release 7.3.8
 # This is needed to do merge window version magic
 %define patchlevel 3
 # This allows pkg_release to have configurable %%{?dist} tag
-%define specrelease 401.asahi%{?buildid}%{?dist}
+%define specrelease %{pkgrelease}%{?buildid}%{?dist}
 # This defines the kabi tarball version
 %define kabiversion 7.3.4
 
@@ -352,6 +358,31 @@ Summary: The Linux kernel
 # for debugging issues with build process
 %define with_verbose 1
 %endif
+
+# --- fairydust ---
+# Source0 is the whole AsahiLinux/linux fairydust tree, which already holds
+# the Asahi patches, so patch-%%{patchversion}-redhat.patch is not applied
+# (with_vanilla, which also turns off config checks). Build only the
+# kernel-16k packages Fedora Asahi Remix boots, and leave kernel-headers,
+# kernel-tools, perf and friends to the stock Asahi and Fedora repos.
+%define with_vanilla 1
+%define with_stock 0
+%define with_debug 0
+%define with_arm64_64k 0
+%define with_efiuki 0
+%define with_dtbloader 0
+%define with_headers 0
+%define with_perf 0
+%define with_libperf 0
+%define with_tools 0
+%define with_ynl 0
+%define with_selftests 0
+%define with_kmap 0
+%define with_kabichk 0
+%define with_kabidupchk 0
+%define with_kabidwchk 0
+%define with_kabidw_base 0
+%define with_kernel_abi_stablelists 0
 
 %if %{with_verbose}
 %define make_opts V=1
@@ -963,7 +994,7 @@ BuildRequires: redhat-sb-certs >= 9.4-0.1
 # exact git commit you can run
 #
 # xzcat -qq ${TARBALL} | git get-tar-commit-id
-Source0: linux-%{tarfile_release}.tar.xz
+Source0: https://github.com/AsahiLinux/linux/archive/%{fairydust_commit}/linux-%{fairydust_commit}.tar.gz
 
 Source1: Makefile.rhelver
 Source2: %{name}.changelog
@@ -1182,6 +1213,10 @@ Source4002: gating.yaml
 
 Patch1: patch-%{patchversion}-redhat.patch
 %endif
+
+# Reconnect the built-in HDMI port after resume (Macs with HDMI only); from
+# github.com/gojun077/asahi-fairydust-display patches/. Skipped once upstream.
+Patch1000: 0001-drm-apple-reconnect-DP2HDMI-output-on-resume.patch
 
 # empty final patch to facilitate testing of kernel patches
 Patch999999: linux-kernel-test.patch
@@ -2098,7 +2133,7 @@ ApplyOptionalPatch()
 
 %{log_msg "Untar kernel tarball"}
 %setup -q -n kernel-%{tarfile_release} -c
-mv linux-%{tarfile_release} linux-%{KVERREL}
+mv linux-%{fairydust_commit} linux-%{KVERREL}
 
 cd linux-%{KVERREL}
 cp -a %{SOURCE1} .
@@ -2108,6 +2143,12 @@ cp -a %{SOURCE1} .
 
 ApplyOptionalPatch patch-%{patchversion}-redhat.patch
 %endif
+
+if $patch_command --reverse --check < %{PATCH1000} 2>/dev/null; then
+  %{log_msg "Already in fairydust, skipping: %{basename:%{PATCH1000}}"}
+else
+  ApplyPatch %{basename:%{PATCH1000}}
+fi
 
 ApplyOptionalPatch linux-kernel-test.patch
 
@@ -2259,6 +2300,20 @@ done
 %endif
 %{log_msg "Generate redhat configs"}
 RHJOBS=$RPM_BUILD_NCPUS SPECPACKAGE_NAME=%{name} ./process_configs.sh $OPTS %{specrpmversion}
+
+# The configs come from a stock Asahi release. Fail early if olddefconfig on
+# the fairydust tree dropped anything USB-C display output or the GPU needs
+# from the one config this package builds.
+%{log_msg "Verify fairydust display and GPU config options"}
+for i in %{name}-%{specrpmversion}-%{_target_cpu}-16k.config; do
+  for opt in RUST=y DRM_ASAHI=m DRM_APPLE=m PHY_APPLE_ATC=m PHY_APPLE_DPTX=m \
+             MUX_APPLE_DPXBAR=m TYPEC_TPS6598X=m TYPEC_DP_ALTMODE=m; do
+    if ! grep -qx "CONFIG_$opt" "$i"; then
+      %{log_msg "ERROR: $i lacks CONFIG_$opt"}
+      exit 1
+    fi
+  done
+done
 
 # We may want to override files from the primary target in case of building
 # against a flavour of it (eg. centos not rhel), thus override it here if
@@ -4830,6 +4885,12 @@ fi\
 #
 #
 %changelog
+* Tue Dec 15 2026 Peter Jun Koh <gopeterjun@naver.com> - 7.3.8-20261207.1.fairydust
+- Build the AsahiLinux/linux fairydust branch (USB-C DisplayPort Alt Mode)
+  at db9cdf3 from the Fedora Asahi Remix 7.3.4-401.asahi packaging
+- Build only the kernel-16k packages
+- Add patch to reconnect the built-in HDMI port after resume
+
 * Mon Nov 16 2026 Neal Gompa <neal@gompa.dev> [7.3.4-401.asahi]
 - amend! drm: fb-helper: Add preferred_format to allow more formats (Janne Grunau)
 
