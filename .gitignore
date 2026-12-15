@@ -1,0 +1,11 @@
+# rpmbuild output directories
+/BUILD/
+/BUILDROOT/
+/RPMS/
+/SRPMS/
+
+# Downloaded fairydust source tarballs
+/SOURCES/linux-*.tar.gz
+# Build logs and scratch
+*.log
+/tmp/

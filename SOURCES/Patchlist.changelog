@@ -1,0 +1,3060 @@
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c39ff98ea52d2f39350732d5a4e2f0d2dea3b682
+ c39ff98ea52d2f39350732d5a4e2f0d2dea3b682 amend! drm: fb-helper: Add preferred_format to allow more formats
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/72393171e930a5b6a466124552629da85bbb8e1c
+ 72393171e930a5b6a466124552629da85bbb8e1c fixup! WIP: drm: apple: Add 14.7 FW ABI
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/777c55ccb316bebc52155657f6e84121228d75ed
+ 777c55ccb316bebc52155657f6e84121228d75ed fixup! soc: apple: Add SEP driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e98fe42183b5ceaae694616c2d5264826f0423d0
+ e98fe42183b5ceaae694616c2d5264826f0423d0 mfd: macsmc: Add second gpio subdevice for 'gp00' keys
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d3c81c5d9e4dfa1a4f6ce8dd51debb9b06a6ad78
+ d3c81c5d9e4dfa1a4f6ce8dd51debb9b06a6ad78 gpio: gpio-macsmc: Support 'gp00' GPIO keys
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7e78101a4346a91605f242a482db307cfe6fa498
+ 7e78101a4346a91605f242a482db307cfe6fa498 dt-bindings: gpio: apple,smc: Add compatible for 'gp00' keys
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/31a9f412d92ab6e32be595d18fd88bd3f063e206
+ 31a9f412d92ab6e32be595d18fd88bd3f063e206 driver-core: Add error message to device_links_missing_supplier WARN()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a505d19faea7a063548fdd52d202ede1fc4993c6
+ a505d19faea7a063548fdd52d202ede1fc4993c6 Fail the build on RUST=y and RUST_IS_AVAILABLE=n
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b0d7e0123bab4d9db32a4ba5572af17205a24b57
+ b0d7e0123bab4d9db32a4ba5572af17205a24b57 Bluetooth: Add Broadcom channel priority commands
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/de192950c43631359f1a10b56a911fe25db03c68
+ de192950c43631359f1a10b56a911fe25db03c68 ASoC: apple: mca: Fix clock selection for clock consumer FEs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/29f79e885157be4397c1635ac010a11e2a8d518a
+ 29f79e885157be4397c1635ac010a11e2a8d518a net: atlantic: AQC113: Limit multicast filters to available slots
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d7103e264ebc5915e1fef5c49526967ecb31d0c4
+ d7103e264ebc5915e1fef5c49526967ecb31d0c4 net: atlantic: AQC113: Fix hw_patl2_hw_acket_filter_set for l2 filter base index > 0
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/475cdfaccab4e70a2c889168706db25c77681a8b
+ 475cdfaccab4e70a2c889168706db25c77681a8b ASoC: tas2770: Configure transmit clock edge when setting DAI format
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9d9ce042205e06a047215ce1c7cc924b40e8224c
+ 9d9ce042205e06a047215ce1c7cc924b40e8224c wifi: brcmfmac: map msgbuf RX packet IDs bidirectional
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ee20d4e3aa36886dd806b93cb23c32478c0a2335
+ ee20d4e3aa36886dd806b93cb23c32478c0a2335 wifi: brcmfmac: cfg80211: Report port_authorized for 4-way HS offload
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b0f8e0ae411134b9d3d62b26b592702c10a6483c
+ b0f8e0ae411134b9d3d62b26b592702c10a6483c mm: pull writability check to follow_pfnmap_start()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/37161184036c40bf3826bbd3ef304cbfe3ed44ac
+ 37161184036c40bf3826bbd3ef304cbfe3ed44ac kvm: apply VM_READ/VM_WRITE checks to all VMA types
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4b3fd0db58672cce4a357b243d9372778ac4628e
+ 4b3fd0db58672cce4a357b243d9372778ac4628e drm/ttm, drm/vmwgfx: directly create writable PTEs when mkwrite is in use
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d26feace8a1b68014cc24dfa597e67d723b61408
+ d26feace8a1b68014cc24dfa597e67d723b61408 drm/shmem_helper: use vmf_insert_pfn_mkwrite()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f39fbe1cc1419990df9be65257e86b21142a1f0d
+ f39fbe1cc1419990df9be65257e86b21142a1f0d mm: export vmf_insert_pfn_prot_mkwrite(), change variants to inline
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8b03d895e05678ae8b2c9b0ab095e048d23bda31
+ 8b03d895e05678ae8b2c9b0ab095e048d23bda31 bus: simple-pm-bus: Add "apple,*-pmgr" compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0a8b9bb632ea7fe8650f46c8bc2053447f0375ac
+ 0a8b9bb632ea7fe8650f46c8bc2053447f0375ac thunderbolt: Add Apple Silicon support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7a26f0b68c142e3d2bfe8194bfbd2228a249113d
+ 7a26f0b68c142e3d2bfe8194bfbd2228a249113d thunderbolt: Export symbols required by the Apple Silicon driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c4639810064ee45b2f03815bc3f195180017cbed
+ c4639810064ee45b2f03815bc3f195180017cbed thunderbolt: Add QUIRK_NO_USB3_BW_ALLOC
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a5482ea4e8ad9cdcf70e373e2f17a820435c1845
+ a5482ea4e8ad9cdcf70e373e2f17a820435c1845 thunderbolt: Add QUIRK_NO_DMA_PORT
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/19717b09c94a2e8a7ba242a9a1b22160ba6be0d9
+ 19717b09c94a2e8a7ba242a9a1b22160ba6be0d9 thunderbolt: Add ring_configure to tb_nhi_ops
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cee80331d3f07778151a8e7d02d06fe020c232da
+ cee80331d3f07778151a8e7d02d06fe020c232da thunderbolt: Add ring_interrupt_mask to tb_nhi_ops
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/eee791a668fc4562147295a86963fa67480cc599
+ eee791a668fc4562147295a86963fa67480cc599 thunderbolt: Make the ring register layout configurable
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/654f756a1a53bf2c066f173fb9f06c0fa60626c0
+ 654f756a1a53bf2c066f173fb9f06c0fa60626c0 thunderbolt: Add ring_interrupt_active to tb_nhi_ops
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fe36a8b60973c521667e8085139df6fe45ef5b80
+ fe36a8b60973c521667e8085139df6fe45ef5b80 thunderbolt: Allocate ring HopID before requesting the ring interrupt
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/79db8a8effe3d999e3021ee4f648f85f7768fd6d
+ 79db8a8effe3d999e3021ee4f648f85f7768fd6d thunderbolt: Don't read the UID if we already know it
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/86403330d585b1d2ef2d43d36696a077becbbbfd
+ 86403330d585b1d2ef2d43d36696a077becbbbfd thunderbolt: Try reading host DROM from device tree first
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e08490978f7f827fea53caf9a31ed7f99334c3b6
+ e08490978f7f827fea53caf9a31ed7f99334c3b6 dt-bindings: usb: Add thunderbolt-switch property
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b9f7ff863d2b9263157ea2323fc0fc510eecc37e
+ b9f7ff863d2b9263157ea2323fc0fc510eecc37e thunderbolt: Drop the DP tunnel activation callback data
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d84f80dd86fedb62093e9c2d6de6658db8792d59
+ d84f80dd86fedb62093e9c2d6de6658db8792d59 thunderbolt: Tear down inactive DP tunnels when the domain is stopped
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0889bd6786fe0ec15705cca9aae4a533982fb464
+ 0889bd6786fe0ec15705cca9aae4a533982fb464 thunderbolt: Add quirk to reset host interface on DMA path teardown for AMD USB4 routers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0aaca7f127be714f0e61c4c9463b73e4b6714977
+ 0aaca7f127be714f0e61c4c9463b73e4b6714977 reset: Add Apple SoC CIO reset driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b6efd187fe4608b9b46d9190fd8c4c3b2232054e
+ b6efd187fe4608b9b46d9190fd8c4c3b2232054e dt-bindings: reset: Add Apple SoC CIO reset
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2fe51e18a5edbf9fe8a88b89e16807fc87f5f523
+ 2fe51e18a5edbf9fe8a88b89e16807fc87f5f523 dt-bindings: spmi: apple,spmi: Add t8132-spmi compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fecaf28af1df2f1e129f08137f9922d447829c40
+ fecaf28af1df2f1e129f08137f9922d447829c40 usb: typec: tipd: assign partner identity to persistent memory
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8b155d98f8828df53b258092736e072682c015d4
+ 8b155d98f8828df53b258092736e072682c015d4 fixup! usb: typec: tipd: Add sn201202x support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/77dfe0355de39dfbe3510d86323170203e7a6973
+ 77dfe0355de39dfbe3510d86323170203e7a6973 fixup! usb: typec: tipd: Factor out i2c specifics
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6a88d4edd8a133d567f3aeee3aec73ca3ac30269
+ 6a88d4edd8a133d567f3aeee3aec73ca3ac30269 usb: typec: tipd: Add sn201202x support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e676615cb0dd2d1e4a4f2066c0c90ae3051aaa69
+ e676615cb0dd2d1e4a4f2066c0c90ae3051aaa69 usb: typec: tipd: Factor out i2c specifics
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a36bcf80ec1d4c1eda6e6d24e0b08be2360e9114
+ a36bcf80ec1d4c1eda6e6d24e0b08be2360e9114 dt-bindings: usb: tps6598x: Add sn201202x/ACE3
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1053d1932ceea27d6a6ea69c73aa565aa0b032eb
+ 1053d1932ceea27d6a6ea69c73aa565aa0b032eb spmi: apple: Add interrupt functionality
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cab717d9f55a67318eb85e2dd4cf55c5fb1912cb
+ cab717d9f55a67318eb85e2dd4cf55c5fb1912cb spmi: apple: lock around FIFOs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fc6800c80c4a8df5fc404e2bb07b9aa854e98277
+ fc6800c80c4a8df5fc404e2bb07b9aa854e98277 spmi: apple: Implement remaining commands
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/69f95a7763bf7418af7b905832ab2d732bcde8a4
+ 69f95a7763bf7418af7b905832ab2d732bcde8a4 spmi: apple: check transaction status
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/997cbdc94ff31b455ce1f64fad587b582b6f87aa
+ 997cbdc94ff31b455ce1f64fad587b582b6f87aa spmi: apple: Validate FIFO state
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/89b7baa1b117e010e01cd01d1f95517e44f9a472
+ 89b7baa1b117e010e01cd01d1f95517e44f9a472 dt-bindings: spmi: apple,spmi: Add t603x and t8122
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/89838901c0b04b4efd6a218edd95dc818380387f
+ 89838901c0b04b4efd6a218edd95dc818380387f usb: typec: tipd: Hook up Thunderbolt switch for CD321x
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8446f9b5ee39828274f1042728780196259be59c
+ 8446f9b5ee39828274f1042728780196259be59c usb: typec: Add thunderbolt switch
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cb4d57b41b89fa6db4197051ffdfeee3dca692b0
+ cb4d57b41b89fa6db4197051ffdfeee3dca692b0 usb: typec: tbt: Correct swapped TBT adapter type values
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d6813fb5fd36de1accb2edc280ff71fa0332bbe2
+ d6813fb5fd36de1accb2edc280ff71fa0332bbe2 fixup! ASoC: apple: Add aop_audio driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e99672a3290d9b08b8fe00bf3349884da6dfd952
+ e99672a3290d9b08b8fe00bf3349884da6dfd952 ASoC: apple: aop: Add M3 generation built-in mics
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a7993f9b0fc003b981a929cce49854b9f2fb7168
+ a7993f9b0fc003b981a929cce49854b9f2fb7168 soc: apple: Add support for the PMP co-processor
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/67513c4b6f495db828f0e92b5899ca1f4a58ce0f
+ 67513c4b6f495db828f0e92b5899ca1f4a58ce0f rust: bindings: WIP(?): Export various bits for PMP driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f87447900a1878b2e25b713717d27adac3207927
+ f87447900a1878b2e25b713717d27adac3207927 fixup! ASoC: apple: Add aop_audio driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5c9bc86350507540a1d5ca2c6912ee4b31c196b7
+ 5c9bc86350507540a1d5ca2c6912ee4b31c196b7 ASoC: apple: aop: Simply C string handling for snd identifiers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8db95fe4ca25945b84995c4e262126646ef55cfd
+ 8db95fe4ca25945b84995c4e262126646ef55cfd ASoC: apple: aop: Ensure all fields are aligned
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cd4981245ae57be06bae75ab681b66fe93617cef
+ cd4981245ae57be06bae75ab681b66fe93617cef ASoC: apple: aop: Import unaligned u32 from asahi
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bf9f7f0fa6c0383fe0292663a7eab9cc27454c17
+ bf9f7f0fa6c0383fe0292663a7eab9cc27454c17 fixup! soc: apple: Add SEP driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bf6ebec0c8192982c4efd7c5384949f5aefbd831
+ bf6ebec0c8192982c4efd7c5384949f5aefbd831 soc: apple: Add SEP driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fba3d113d44db24c56eeec34de13c3bffad3ab56
+ fba3d113d44db24c56eeec34de13c3bffad3ab56 rust: soc: apple: Add Apple mailbox abstractions
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e50fff6f3b13019596dab29117ab635fda5e3b1b
+ e50fff6f3b13019596dab29117ab635fda5e3b1b iio: common: Add AOP sensor drivers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f0c6c63e2c8fa9d87b5ce8c1505e3bc4b7aeb800
+ f0c6c63e2c8fa9d87b5ce8c1505e3bc4b7aeb800 ASoC: apple: aop: Add module parameter to check mics without beamforming
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dc6b39381b1bac583bdd2370337e265edc6bb472
+ dc6b39381b1bac583bdd2370337e265edc6bb472 ASoC: apple: Add aop_audio driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/18c069b12635ea03429149db511b1bbd261b5ba9
+ 18c069b12635ea03429149db511b1bbd261b5ba9 fixup! soc: apple: Add support for the AOP co-processor
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/03fb52b8abe5c723ced87f404d061fd3ddd3878b
+ 03fb52b8abe5c723ced87f404d061fd3ddd3878b soc: apple: Add support for the AOP co-processor
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/31209bf287af64b33106c36abf044761adf5c1a8
+ 31209bf287af64b33106c36abf044761adf5c1a8 rust: alloc: kvec: WIP(?): Add swap_remove() for AOP series
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b76be6b6ee8be55cdbb11123bc6c06584638c59c
+ b76be6b6ee8be55cdbb11123bc6c06584638c59c rust: device: WIP(?): Add get_drvdata for AOP series
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0ead686fe4493189f6ed7ee44296d59c750409c3
+ 0ead686fe4493189f6ed7ee44296d59c750409c3 rust: bindings: WIP(?): Add IIO bits for AOP series
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/609ce7b5a0048e3dec251e6d295dce78065311b9
+ 609ce7b5a0048e3dec251e6d295dce78065311b9 rust: bindings: WIP(?): Add sound bits for AOP series
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b64d31169ad7926652fe4816ea8f4fa91a33a4f6
+ b64d31169ad7926652fe4816ea8f4fa91a33a4f6 rust: soc: apple: rtkit: Add apple_rtkit_has_endpoint
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/675af165fa48d93fa5507fc73f57d30d816a3413
+ 675af165fa48d93fa5507fc73f57d30d816a3413 soc: apple: rtkit: Add apple_rtkit_has_endpoint()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e43c57f98836a07c1fe23f942e24bba7dce15d06
+ e43c57f98836a07c1fe23f942e24bba7dce15d06 rust: bindgen: Make snd_dec_flac opaque
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ee7282fb5ebe34d8951c691c3eaefa6b5ab47a8f
+ ee7282fb5ebe34d8951c691c3eaefa6b5ab47a8f rust: device: HACK? make parent() public
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/41407786d6880ac2c5cdae7f9b66b1024295cd30
+ 41407786d6880ac2c5cdae7f9b66b1024295cd30 rust: device: WIP(?): Make as_raw() public for AOP series
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8b268049cda50497e2a64f4b689d4612afa406ab
+ 8b268049cda50497e2a64f4b689d4612afa406ab rust: property: HACK? make as_raw() public
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8ecf87b20254a189ca7b15e0381854edb27a8532
+ 8ecf87b20254a189ca7b15e0381854edb27a8532 fixup! media: apple: add msr driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/da165fda0cc462466c8364bd9a729da90a91d108
+ da165fda0cc462466c8364bd9a729da90a91d108 media: apple: add msr driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2c1960b1de5909824c56de5a2caa622826fba4fa
+ 2c1960b1de5909824c56de5a2caa622826fba4fa media: apple: isp: add t8122 support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ba14499c4d919c5316eaff6a19b43135f7551002
+ ba14499c4d919c5316eaff6a19b43135f7551002 media: apple: isp: add t6030 support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c10dd37595c829e2f20615fefd9da4c1ced57c50
+ c10dd37595c829e2f20615fefd9da4c1ced57c50 media: apple: isp: Add t6031 support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cf5bfaa52f293ecd6b2fb3bef86cd374dfa99cb8
+ cf5bfaa52f293ecd6b2fb3bef86cd374dfa99cb8 media: apple: isp: select APPLE_PMP_REPORT
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a24dbcfac3404231c8da3eab0729b44bc70ce527
+ a24dbcfac3404231c8da3eab0729b44bc70ce527 media: apple: isp: Support system sleep
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/af28e724089a8c504e25e090af10efc7d497ef54
+ af28e724089a8c504e25e090af10efc7d497ef54 media: apple: isp: Use a mutex instead of a spinlock for channels
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0b1fdf1f20480ed610cecce4213af2aeefc250d9
+ 0b1fdf1f20480ed610cecce4213af2aeefc250d9 media: apple: isp: implement ENUM_FRAMEINTERVALS trivially
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a3411fb9c9ae299c4aa2ae46ca4014d34f8b8099
+ a3411fb9c9ae299c4aa2ae46ca4014d34f8b8099 media: apple: isp: Enable IMX364 sensor
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1172eef8da7c7be2630b749098c6275d2d37a892
+ 1172eef8da7c7be2630b749098c6275d2d37a892 media: apple: isp: Show camera presets even for unsupported sensors
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/26e9a70fa5bc31344050d9174497881dec1bc92f
+ 26e9a70fa5bc31344050d9174497881dec1bc92f media: apple: isp: Parse firmware version from device tree
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/77d2dd533341bb03f47e6e5d93688ce992b33cb9
+ 77d2dd533341bb03f47e6e5d93688ce992b33cb9 media: apple: isp: Use a more user-friendly device name
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/acedab52bb9ac0a097b9671419767fc273962517
+ acedab52bb9ac0a097b9671419767fc273962517 media: apple: isp: Option to use CMD_STOP (ifdeffed out)
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0e3ecfcb9044cf4a00226d93939559e5f2583f56
+ 0e3ecfcb9044cf4a00226d93939559e5f2583f56 media: apple: isp: Only reset coproc when necessary, fix minor race
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/37607e108abbc3d908472a0fe8dfbf66ccb057fa
+ 37607e108abbc3d908472a0fe8dfbf66ccb057fa media: apple: isp: VMap only what is necessary, remove redundant logging state bit
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cb8e44961d457ab57dc69243a1d5bde3419d8217
+ cb8e44961d457ab57dc69243a1d5bde3419d8217 media: apple: isp: Add a missing read barrier (possibly?)
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/895e0a6b52c9cdec2cd83feeb42fe8308894ebf3
+ 895e0a6b52c9cdec2cd83feeb42fe8308894ebf3 media: apple: isp: Clear IRQs when resetting coproc
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9d0dfe290ec9bbc2a919e2ecd1ed73aa93df51d9
+ 9d0dfe290ec9bbc2a919e2ecd1ed73aa93df51d9 media: apple: isp: Rework meta surface handling & buffer return
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cac0ca5d3a77248b9f6a63bd39e4a38cb9179b64
+ cac0ca5d3a77248b9f6a63bd39e4a38cb9179b64 media: apple: isp: Use cached IOMMU mappings
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4fd808efc538fa7feb00ccce0b41eedce09dd02c
+ 4fd808efc538fa7feb00ccce0b41eedce09dd02c media: apple: isp: Zero out pages allocated to ISP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/828adb9438861b32b97f79f3204b7b973b0175c8
+ 828adb9438861b32b97f79f3204b7b973b0175c8 media: apple: isp: Make sub-pmdomain handling explicit
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4701f273fe743147153612276ea36184ef4268ae
+ 4701f273fe743147153612276ea36184ef4268ae media: apple: isp: Minor changes to cam flow
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/52a4b359dab8710158510ed6ca5d6249c99b0afb
+ 52a4b359dab8710158510ed6ca5d6249c99b0afb media: apple: isp: Add flicker_sensor_set cmd
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c4467c989a94f9505bd75b79e6e0708538e53dc0
+ c4467c989a94f9505bd75b79e6e0708538e53dc0 media: apple: isp: t8112 fixes...
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/62b7ed8cc476b4cb4c8f6b36cb461419d3c48f36
+ 62b7ed8cc476b4cb4c8f6b36cb461419d3c48f36 media: apple: isp: Limit maximal number of buffers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ef250fc6b01d38c2aee393e8a1507819849ef036
+ ef250fc6b01d38c2aee393e8a1507819849ef036 media: apple: isp: t8112 HW config
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/00a90627d7fab6989e2fe5b4dd9f6a89bf97b34a
+ 00a90627d7fab6989e2fe5b4dd9f6a89bf97b34a media: apple: isp: Use a second region for MBOX_IRQ_{DOORBELL,ACK}
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6eb65f724c27d48ae54192714b4a63a0efac87d9
+ 6eb65f724c27d48ae54192714b4a63a0efac87d9 media: apple: isp: Make channel sends not interruptible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/090ce88b18c41fb620ac48b2e7d7ada05bb062b6
+ 090ce88b18c41fb620ac48b2e7d7ada05bb062b6 media: apple: isp: Maybe fix some DMA ordering issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f60d5a22190b30fff4a604855edb692cb3972a53
+ f60d5a22190b30fff4a604855edb692cb3972a53 media: apple: isp: Add STOP and POWER_DOWN commands
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/56f0b7ffb98e237ef5a81b8c623e56385f9ec06e
+ 56f0b7ffb98e237ef5a81b8c623e56385f9ec06e media: apple: isp: Implement posted commands
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4493736a245b63ac370059637e10dac724a8c803
+ 4493736a245b63ac370059637e10dac724a8c803 media: apple: isp: Propagate EINTR from firmware loads
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c4b1df267e148b48a58e032a177d3f53bbfb2d5d
+ c4b1df267e148b48a58e032a177d3f53bbfb2d5d media: apple: isp: Remove ioread/iowrite and stop doing raw address translation
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/087ec2be236ba3de920aa7a2c7ac5478283ebda9
+ 087ec2be236ba3de920aa7a2c7ac5478283ebda9 media: apple: isp: Switch to threaded IRQs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9a898157332596303f82f1536ec8b377221f6c0d
+ 9a898157332596303f82f1536ec8b377221f6c0d media: apple: isp: Always enable singleplane API, make multiple a module param
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4174f308cb89374d731b90c0ce22adff334e1017
+ 4174f308cb89374d731b90c0ce22adff334e1017 media: apple: isp: Working t602x and multiple formats and more fixes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/07389990b06633d3d056799348f09cff36c7ea35
+ 07389990b06633d3d056799348f09cff36c7ea35 media: apple: isp: t602x hw config
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c85452c899ad65cc3c53ae5dca6b6e482ed33d47
+ c85452c899ad65cc3c53ae5dca6b6e482ed33d47 media: apple: isp: Support >32bit VAs for t602x
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d47a28fbf6e9e503813d00828c7ffcffb89cd6f3
+ d47a28fbf6e9e503813d00828c7ffcffb89cd6f3 media: apple: isp: fix copyright
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0a20c8364fcccf8622973b3817c1f2849c538e66
+ 0a20c8364fcccf8622973b3817c1f2849c538e66 media: apple: isp: alloc static surfaces only once
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a9cdafab03cf6807c7a8cf4a3bded234647db7f6
+ a9cdafab03cf6807c7a8cf4a3bded234647db7f6 media: apple: isp: misc isp-fw.c improvements
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c18edf91a336bda496f44df495dec7ecb0c7cd8b
+ c18edf91a336bda496f44df495dec7ecb0c7cd8b media: apple: isp: rm old isp_resv struct
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4ff4d9a789c14640f4e7ce83b4dc419acbe2e541
+ 4ff4d9a789c14640f4e7ce83b4dc419acbe2e541 media: apple: isp: rm unused bootargs members
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/90f7d434a0e3368845dedb3813b60ae1d57b24b3
+ 90f7d434a0e3368845dedb3813b60ae1d57b24b3 media: apple: isp: s/asc/coproc/
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d1f4b51d3c792130b6ce59d739ee6a4a2d6d5f84
+ d1f4b51d3c792130b6ce59d739ee6a4a2d6d5f84 media: apple: isp: wmb() before GPIO write
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/064bd0d47db084116c17aa5fd14efc6f5b248bb2
+ 064bd0d47db084116c17aa5fd14efc6f5b248bb2 media: apple: isp: Don't use define for bootargs size
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/26c250114604348183004208de29ce5b58806ba6
+ 26c250114604348183004208de29ce5b58806ba6 media: apple: isp: Better document info struct fields
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/430f915bd72059ee1f8daf88d357718e748d55aa
+ 430f915bd72059ee1f8daf88d357718e748d55aa media: apple: isp: Set platform_id in bootargs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c428dd0610ce0aa87208debf0e09bd8136b0b914
+ c428dd0610ce0aa87208debf0e09bd8136b0b914 media: apple: WIP: t6000 hax
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7ccfd5922e34ca94015a9a581f3630446b1a4610
+ 7ccfd5922e34ca94015a9a581f3630446b1a4610 media: apple: isp: Do not defer on failure to initialize DART
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/54f0d309daeec643cddb6ec2589681c83c8ba9c1
+ 54f0d309daeec643cddb6ec2589681c83c8ba9c1 media: apple: isp: Drop the DART mirroring stuff
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/90a6ef2877b089a86b3cabccfc52b194afc6c73c
+ 90a6ef2877b089a86b3cabccfc52b194afc6c73c media: apple: isp: Split gpio/mbox MMIO range
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d90cad2caddc99aac71261cd3f078c6abeb54a24
+ d90cad2caddc99aac71261cd3f078c6abeb54a24 media: apple: isp: Enable t6000
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cab19cd0cae4c311398cedb3360a85fa4e2f9112
+ cab19cd0cae4c311398cedb3360a85fa4e2f9112 media: apple: isp: Fixup shared region arg
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b2a0923d0a74206b013d64d19f60fcb63ae4555b
+ b2a0923d0a74206b013d64d19f60fcb63ae4555b media: apple: isp: Use preallocated heap
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6c268f7d5f623381a89ea153e7ba23a711b87739
+ 6c268f7d5f623381a89ea153e7ba23a711b87739 media: apple: isp: IMX558 initial support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5e21d15a35165d5b1f8fbce79d173a188710accc
+ 5e21d15a35165d5b1f8fbce79d173a188710accc media: apple: Add Apple ISP driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cf3793bf23aaf8a9783bc23858adc3f91da2936d
+ cf3793bf23aaf8a9783bc23858adc3f91da2936d media: apple: avd: Announce only codecs the firmware supports
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/29ff11a022f2997517ab435f7ac5d2310efd09ab
+ 29ff11a022f2997517ab435f7ac5d2310efd09ab fixup! media: apple: avd: add a dedicated "submit" step
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e52cb9bf79ac296786a89cd27bac166a359b9dd9
+ e52cb9bf79ac296786a89cd27bac166a359b9dd9 fixup! media: apple: avd: support vp9
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ef68b6094e6cbfaaab107daaf63456e1982519f3
+ ef68b6094e6cbfaaab107daaf63456e1982519f3 media: apple: avd: add a dedicated "submit" step
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/32e92204df0a6d14aab31191ec930ea235052741
+ 32e92204df0a6d14aab31191ec930ea235052741 fixup! media: apple: avd: define static values and bitmasks
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4ff1455c783cb195277811ba63383eff6b377eaf
+ 4ff1455c783cb195277811ba63383eff6b377eaf media: apple: avd: rename buffers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6d3cd686e062c6f42d676d089d278de1bf833c57
+ 6d3cd686e062c6f42d676d089d278de1bf833c57 fixup! media: apple: avd: add av1 support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/31aed430f484bb0b56fe3c57e72d5c5404e2689a
+ 31aed430f484bb0b56fe3c57e72d5c5404e2689a media: apple: avd: check that buffer size is positive
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1ffe8a59e7cb99354d24a8d1a76c0394808e5a89
+ 1ffe8a59e7cb99354d24a8d1a76c0394808e5a89 fixup! media: apple: add avd driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b1f12ccefa28091d004f01ff9ac14d62cd45b37c
+ b1f12ccefa28091d004f01ff9ac14d62cd45b37c media: apple: avd: h264: fix default weights handling
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5878d5866e143e79db0cf358b09c04908f1c4431
+ 5878d5866e143e79db0cf358b09c04908f1c4431 media: apple: avd: h264: size buffers correctly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/07c92d83adb0c1f5066baee03b51fdf1673b271c
+ 07c92d83adb0c1f5066baee03b51fdf1673b271c media: apple: avd: hevc: size buffers correctly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6a3fa26e3b044b8769e3be0b10956c46e04e2c25
+ 6a3fa26e3b044b8769e3be0b10956c46e04e2c25 media: apple: avd: vp9: size buffers correctly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/489241f2ef8ebc4f88955db0fc172a204d430c53
+ 489241f2ef8ebc4f88955db0fc172a204d430c53 media: apple: avd: av1: size buffers (semi) correctly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fc82a3e6e5c40ae1951a6ab1da5e2ca0ef5f1cd1
+ fc82a3e6e5c40ae1951a6ab1da5e2ca0ef5f1cd1 media: apple: avd: only allocate if new buffer is larger
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cf6029ba38646c8c327acb39ce5bec0bdea2b947
+ cf6029ba38646c8c327acb39ce5bec0bdea2b947 media: apple: avd: change rvra naming and fix size calculation
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b519cffa74ccfa3e20c31b8c24de51044541a36a
+ b519cffa74ccfa3e20c31b8c24de51044541a36a media: apple: avd: add y, uv and coded to common struct
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/49c672114ef0a67fa3996551285a0eb2b208fc16
+ 49c672114ef0a67fa3996551285a0eb2b208fc16 media: apple: avd: drop INST_DMA
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/76c2b90531c37a48d5e4d13ec55203a04b121206
+ 76c2b90531c37a48d5e4d13ec55203a04b121206 media: apple: avd: av1: add try_ctrl handler
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/27dd89db3b092fb7477320dc1250ca4d745556c3
+ 27dd89db3b092fb7477320dc1250ca4d745556c3 media: apple: avd: calculate buffer size
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b9579910bb07d14f92cdbbe5489eb07502509a81
+ b9579910bb07d14f92cdbbe5489eb07502509a81 media: apple: avd: mark suspend/resume as __maybe_unused
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3d6f8de867f800849b985c3cc7e141a414cff008
+ 3d6f8de867f800849b985c3cc7e141a414cff008 media: apple: avd: add MODULE_FIRMWARE
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ef66acdba91bd9c7433b1bcda9e68a35d00899ad
+ ef66acdba91bd9c7433b1bcda9e68a35d00899ad media: apple: avd: better av1 support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a9147584d8e6df27b3f716787635c3dcc698c83a
+ a9147584d8e6df27b3f716787635c3dcc698c83a media: apple: avd: fix hevc offsets
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/460186e7bc13f3252878f50a2eb571e0b02ccd59
+ 460186e7bc13f3252878f50a2eb571e0b02ccd59 fixup! media: apple: avd: define static values and bitmasks
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/71080ea8c9331f041ba6fa0215ea83ff5a38f59d
+ 71080ea8c9331f041ba6fa0215ea83ff5a38f59d media: apple: avd: clang-format avd-{av1,h264,hevc,vp9}
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e9f927c44381b116fcc92ddfeeb499014a82e636
+ e9f927c44381b116fcc92ddfeeb499014a82e636 media: apple: avd: add av1 support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c8491a26877fcefc35c616bd9497e7b752507430
+ c8491a26877fcefc35c616bd9497e7b752507430 media: apple: avd: define static values and bitmasks
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/60bafc6e3e870f465e41c63b405d0de561138e0e
+ 60bafc6e3e870f465e41c63b405d0de561138e0e media: apple: avd: fix vp9 format selection
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/377ae0e1ade69f3e6b842b1a980337e0324ad188
+ 377ae0e1ade69f3e6b842b1a980337e0324ad188 media: apple: avd: add hevc support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c7ccad129507ef330effc2501ad92d0660bc5262
+ c7ccad129507ef330effc2501ad92d0660bc5262 fixup! media: apple: avd: vp9: remove undefined var
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e9c23eb7d6d33d11986b9268e84333139e116c40
+ e9c23eb7d6d33d11986b9268e84333139e116c40 media: apple: avd: make get_ref_buf shared
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/29e6ebfa16451de2e195dbfffa35a828cbaea0a9
+ 29e6ebfa16451de2e195dbfffa35a828cbaea0a9 media: apple: avd: support vp9
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1031e3c96c03db8ba5c0f2f85a797c334fd42500
+ 1031e3c96c03db8ba5c0f2f85a797c334fd42500 media: apple: add avd driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ea9442fca2419a786083412756479e442c130e69
+ ea9442fca2419a786083412756479e442c130e69 media: v4l2-ctrls: validate vp9 tile_rows_log2
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/20dc5dc9d568c1d18892da1da6969e69f082e1b6
+ 20dc5dc9d568c1d18892da1da6969e69f082e1b6 media: v4l2-ctrls: validate av1 tile info
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/90aac9b9a0763cc51d3b82fc66682cf2dfd8c510
+ 90aac9b9a0763cc51d3b82fc66682cf2dfd8c510 media: v4l2: Add Apple interchange pixel formats
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/18371bf059f4747c528c0f62546527c9deb2007c
+ 18371bf059f4747c528c0f62546527c9deb2007c media: v4l2: Add P210 pixel format
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/030bb7d5294448ce0df3dd3a37f0b177a838be91
+ 030bb7d5294448ce0df3dd3a37f0b177a838be91 KVM: arm64: Expose TSO capability to guests and context switch
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/376d3d6e128b364c4f920a0c691632e2e7477a3c
+ 376d3d6e128b364c4f920a0c691632e2e7477a3c arm64: Implement Apple IMPDEF TSO memory model control
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/abc113a84a41058a35da126fdc1da737285c57e7
+ abc113a84a41058a35da126fdc1da737285c57e7 arm64: Introduce scaffolding to add ACTLR_EL1 to thread state
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/602720cdbcab83dce4a19a02840d59603bea8b0f
+ 602720cdbcab83dce4a19a02840d59603bea8b0f arm64: Implement PR_{GET,SET}_MEM_MODEL for always-TSO CPUs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e1dea8a37cf3cda118673c082b88ec221a22507d
+ e1dea8a37cf3cda118673c082b88ec221a22507d prctl: Introduce PR_{SET,GET}_MEM_MODEL
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/87f33e8113810de407f536b710cb642891e37baa
+ 87f33e8113810de407f536b710cb642891e37baa drm/asahi: Fix last_compute/last_render mixup
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ec7d8aecdd5d00defd2b8b35ad2c69a2bf3244ad
+ ec7d8aecdd5d00defd2b8b35ad2c69a2bf3244ad fixup! rust: drm: gpuvm: GpuVa flags and REPEAT logic
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fa0d307a829b321800d8ce60527758c4fe1a92cf
+ fa0d307a829b321800d8ce60527758c4fe1a92cf rust: drm: gem: shmem: Do not free SG table of imported objects
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7f12eba46f9ff6ff4eb135f4fd98eb01ce3379a4
+ 7f12eba46f9ff6ff4eb135f4fd98eb01ce3379a4 rust: drm: gem: add an is_imported() accessor
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/96f5680353969538bff4d2d352043dde070bdaa6
+ 96f5680353969538bff4d2d352043dde070bdaa6 rust: drm: gem: shmem: implement gem_create_object for prime imports
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/77634d59d0debe9ab817acf6eafb582fa913f18f
+ 77634d59d0debe9ab817acf6eafb582fa913f18f drm/asahi: pgtable: Drop more dev coredump related code
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2bb6fd56809fabbd98d1817c0c52489c032a0f8f
+ 2bb6fd56809fabbd98d1817c0c52489c032a0f8f drm/asahi: Adjustment for v7.2 + partial drm-rust v7.3
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/935e79c3ae5795b9e84a7c9aad6e801b666ef76f
+ 935e79c3ae5795b9e84a7c9aad6e801b666ef76f rust: drm: gpuvm: GpuVa flags and REPEAT logic
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/927fedada1ec72ca9fc3c8d08a5f57d55e0d9ede
+ 927fedada1ec72ca9fc3c8d08a5f57d55e0d9ede rust: drm: gpuvm: Add part of the asahi downstream gpuvm abstractions
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9f9fa079ec5bfb705ee7639208ae07abcb88f256
+ 9f9fa079ec5bfb705ee7639208ae07abcb88f256 HACK: rust: drm: gem: shmem: Make VMap.ptr pub
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/00255cde1504415ce318d53242bbee47f62b44ad
+ 00255cde1504415ce318d53242bbee47f62b44ad drm: nova: file: Use kernel vertical style
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6f4cc2c5e7122eae95e9e51b1d344a0ecd7fbdb4
+ 6f4cc2c5e7122eae95e9e51b1d344a0ecd7fbdb4 rust: drm: gem: Add missing trailing '//' for kernel vertical style
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0a1b23285bfa433e34964c67cd3f96bbd2012ec1
+ 0a1b23285bfa433e34964c67cd3f96bbd2012ec1 rust: drm: file: Use Registered device in DriverFile::open trait
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8e1d04d554c3b389469d777bcec0c1bfe56401ba
+ 8e1d04d554c3b389469d777bcec0c1bfe56401ba rust: drm: add a registration guard for the Normal device context
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b76dfae85ad168e303048b014fcac6bdd9a21f5c
+ b76dfae85ad168e303048b014fcac6bdd9a21f5c FIXME: drm/gpuvm: Add DRM_GPUVA_REPEAT flag and logic
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bf4f956bd8bb155c280b516a160b5c7a199f8ac8
+ bf4f956bd8bb155c280b516a160b5c7a199f8ac8 rust: drm: gpuvm: Add sm_can_merge_flags
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0cc7c125992179039cd923b057c689f33a3d12c2
+ 0cc7c125992179039cd923b057c689f33a3d12c2 drm/asahi: Clean up deferred BOs when dropping a VM
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/06ffd811d17e5f74d73ad791b4d77e1578f7310a
+ 06ffd811d17e5f74d73ad791b4d77e1578f7310a drm/asahi: rustfmt
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/62a3c8013cdc3773b63e75cb4299158b6294ecd7
+ 62a3c8013cdc3773b63e75cb4299158b6294ecd7 drm/asahi: v7.1 Mmio relaxed changes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4bba20319cdd5b9526f73f5219e0b0622d3bf4f0
+ 4bba20319cdd5b9526f73f5219e0b0622d3bf4f0 drm/asahi: `use` formatting annd rename changes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2398f731dd4b9575c490bcaa339480237d9663e7
+ 2398f731dd4b9575c490bcaa339480237d9663e7 drm/asahi: Improve VM bind performance for large BOs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9185d1b5e1527a913c14711ee4a0b0f6f6e759a8
+ 9185d1b5e1527a913c14711ee4a0b0f6f6e759a8 drm/asahi: select APPLE_PMP_REPORT
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1f252757df0193830bc1d2bd6b5adadf8fb85e3a
+ 1f252757df0193830bc1d2bd6b5adadf8fb85e3a drm/asahi: rtkit pin adaptation
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fb4d41eeef65a68db97a2a15e54ab49977b5ed00
+ fb4d41eeef65a68db97a2a15e54ab49977b5ed00 fixup! drm/asahi: workqueue: Drop completed work items
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7e30fef8f92a5dc35ccf3707847dcd1f78bce2ec
+ 7e30fef8f92a5dc35ccf3707847dcd1f78bce2ec drm/asahi: workqueue: Drop completed work items
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/eecf128d353981298efbcb651b4f920725700636
+ eecf128d353981298efbcb651b4f920725700636 drm/asahi: MemFlag change in v6.19
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/297efbceb55296266da45f3bc5e2dd2dbd1433a5
+ 297efbceb55296266da45f3bc5e2dd2dbd1433a5 drm/asahi: Switch gpuvm to DRM_GPUVM_IMMEDIATE_MODE
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6f871d955c54f065cfad7a31678318742e2c1ead
+ 6f871d955c54f065cfad7a31678318742e2c1ead drm/asahi: Copy tyr's mmu/vm/range.rs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9b53b4283070bb31bb806b275b2735e8c164ca84
+ 9b53b4283070bb31bb806b275b2735e8c164ca84 drm/asahi: starlight-debug
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/46f4f9ff8d27f02cce4de7bea96130a283c47d80
+ 46f4f9ff8d27f02cce4de7bea96130a283c47d80 drm/asahi: pgtable: Add helpers for decoding PTE perms
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2e05f45215b15bdd6ffd8bf38242f74e083843b1
+ 2e05f45215b15bdd6ffd8bf38242f74e083843b1 drm/asahi: pgtable: Add dumper
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/24fda2dcd57199a316d056677fd4112e962aec1e
+ 24fda2dcd57199a316d056677fd4112e962aec1e drm/asahi: Implement ASAHI_BIND_SINGLE_PAGE (mmu/pgtbl)
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/38906ec0656b815e3cdf94565772e1a01088f59e
+ 38906ec0656b815e3cdf94565772e1a01088f59e drm/asahi: RiiR page tables
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a747f8cf3e90a1fe47ccd256a17d416bf7aec2d5
+ a747f8cf3e90a1fe47ccd256a17d416bf7aec2d5 rust: page: Add physical address conversion functions
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ccb46a69c2b8abb3b2f3e560f92154f56e90a1e7
+ ccb46a69c2b8abb3b2f3e560f92154f56e90a1e7 rust: addr: Add a module to declare core address types
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a9cf8e327cddb8cf33c6e0fcae7940acaeaaf873
+ a9cf8e327cddb8cf33c6e0fcae7940acaeaaf873 rust: page: Make with_page_mapped() and with_pointer_into_page() public
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/99a7a5fc546e0b3efe0fd5363e05cbeb86913767
+ 99a7a5fc546e0b3efe0fd5363e05cbeb86913767 rust_binder: fix compilation error due to Owned<Page> allocation (#34d50740e253)
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a87de2bab57c7180848523404ecd1210e246ba05
+ a87de2bab57c7180848523404ecd1210e246ba05 rust: page: Convert to Ownable
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/16f32123ca322396244ff3c0a59fdaec06170b9a
+ 16f32123ca322396244ff3c0a59fdaec06170b9a drm/asahi: Move unsafe data initialization to driver code
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2ad58c1777108eda3cc70ab5cdbb600d6e5f8016
+ 2ad58c1777108eda3cc70ab5cdbb600d6e5f8016 drm/asahi: Avoid variable/field ref shadowing in pin-init
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/78ce2fc089d194a7c308dcccc2e2f94baba7562b
+ 78ce2fc089d194a7c308dcccc2e2f94baba7562b drm/asahi: initdata: Fold GlobalsSub struct into Globals
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/67ae0cb8c663a353954553f44cfe9cd54740ed53
+ 67ae0cb8c663a353954553f44cfe9cd54740ed53 drm/asahi: v6.19 probe change
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e5e4d98902405852ecb7dae880aac2e26ade9744
+ e5e4d98902405852ecb7dae880aac2e26ade9744 drm/asahi: Add the Asahi driver for Apple AGX GPUs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c480805cdac2eec2c3561a193ecb3a6af94c5af4
+ c480805cdac2eec2c3561a193ecb3a6af94c5af4 rust: bindings: Bind the Asahi DRM UAPI
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5e148aa7450727c75141f3b690337b8dae93683e
+ 5e148aa7450727c75141f3b690337b8dae93683e rust: macros: Add versions macro
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/88ddc31c952214e5f2b683a50983a0f1a91be335
+ 88ddc31c952214e5f2b683a50983a0f1a91be335 drm/gpuvm: Disable immediate mode warning in drm_gpuvm_bo_obtain_locked()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f07e466c732dfb36425666000973d13120c6945f
+ f07e466c732dfb36425666000973d13120c6945f rust: drm: gem: Support locking gpuva.lock
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a1ec26bec12df3029e27a69aa17328a34e6b661a
+ a1ec26bec12df3029e27a69aa17328a34e6b661a drm/gpuvm: Add DRM_GPUVA_REPEAT flag and logic
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f513b22b9e68e9f15d240614ecad1aa1e0fa4e73
+ f513b22b9e68e9f15d240614ecad1aa1e0fa4e73 drm/gpuvm: Add a flags field to drm_gpuva_op_map
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/aa1a1dd2ccd8a6cb88bc0f17b7127eb0279538c9
+ aa1a1dd2ccd8a6cb88bc0f17b7127eb0279538c9 drm/gpuvm: Add a helper to check if two VA can be merged
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/378b67250db44e2db5e15b7a02ed92bbc8d8067f
+ 378b67250db44e2db5e15b7a02ed92bbc8d8067f drm/gpuvm: Add drm_gpuvm_bo_unmap()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/70cc09fcbd8c48a9601b0e71d91ef59162945eae
+ 70cc09fcbd8c48a9601b0e71d91ef59162945eae rust: drm: sched: Add GPU scheduler abstraction
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/04f563b28ba82939dfeffa1fa7c3f720a3a579ee
+ 04f563b28ba82939dfeffa1fa7c3f720a3a579ee drm/scheduler: Fix UAF in drm_sched_fence_get_timeline_name
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7372b3da3bd308f41cbe950592f8f1cdc51cb511
+ 7372b3da3bd308f41cbe950592f8f1cdc51cb511 rust: drm: syncobj: Add DRM Sync Object abstraction
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/eb4e9040d6107fd0dbe9f454cbee3a7dd264afe1
+ eb4e9040d6107fd0dbe9f454cbee3a7dd264afe1 rust: dma_fence: Add DMA Fence abstraction
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/17966f68f5b3fbc65ebf91f9d5714e8d70693552
+ 17966f68f5b3fbc65ebf91f9d5714e8d70693552 rust: drm: mm: Add DRM MM Range Allocator abstraction
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0b0e8f3ea5b9f7618e68f906693c69b59122324e
+ 0b0e8f3ea5b9f7618e68f906693c69b59122324e rust: Add dma_buf stub bindings
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fa8347140346fb2917eb6595de39774f2c1dec6c
+ fa8347140346fb2917eb6595de39774f2c1dec6c rust: drm: gem: Add BaseObject::prime_export()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5d967657866898d65314fe47a19890e179148d88
+ 5d967657866898d65314fe47a19890e179148d88 rust: drm: gem: Add export() callback
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6cc32be22bbe5d1b3f40125cc51b57f4476c85de
+ 6cc32be22bbe5d1b3f40125cc51b57f4476c85de rust: drm: file: Add as_raw()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/199d9637f291e2c540c0d63823658c26d17e3eac
+ 199d9637f291e2c540c0d63823658c26d17e3eac rust: drm: driver: Add feature flags used by asahi
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dd7734077306a6126d0bc50e57afbaaf6e69878d
+ dd7734077306a6126d0bc50e57afbaaf6e69878d rust: lock: guard: Remove T: Unpin bound to DerefMut"
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8b58204dfed905da3b026347be3adc14610e43a5
+ 8b58204dfed905da3b026347be3adc14610e43a5 fixup! WIP: drm: apple: Add 14.7 FW ABI
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2193dc7ee9417ad44f93600693885c5abbed56b0
+ 2193dc7ee9417ad44f93600693885c5abbed56b0 fixup! WIP: drm: apple: Add 14.7 FW ABI
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e793a1586d5e69d83065fafeca330db49cf2b40c
+ e793a1586d5e69d83065fafeca330db49cf2b40c drm: apple: Fix swap_{completed,enabled} after DCP 13.x got 4 layers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7215f56e52f669102ef38cd16fcfaacdab7d16bb
+ 7215f56e52f669102ef38cd16fcfaacdab7d16bb drm: apple: t8122/t603x: Avoid broken XRGB formats
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/15076a0f802b6038aeba5a055b947346cd40391b
+ 15076a0f802b6038aeba5a055b947346cd40391b drm/apple: Fix inter-surface alpha blending
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b336dec449828e40111f95307807d862e8d96c63
+ b336dec449828e40111f95307807d862e8d96c63 fixup! drm/apple: Change piodma device creation
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/651f24f5d02845b1c785a7f7f54623d600dd477f
+ 651f24f5d02845b1c785a7f7f54623d600dd477f drm/apple: Change piodma device creation
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ae557e4f2f3ef2bc25cb0bcc0019072acfc96233
+ ae557e4f2f3ef2bc25cb0bcc0019072acfc96233 drm/apple: Do not destroy uninitialized on dcp_comp_bind failure
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e6eb96d725238a8d10eaa896253c60fa4f5bbef8
+ e6eb96d725238a8d10eaa896253c60fa4f5bbef8 drm/apple: Fail dcp_start() if the dcp device is not fully initialized
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/522c6b37def04d52b5665a6fdb71c6791f331b69
+ 522c6b37def04d52b5665a6fdb71c6791f331b69 drm/apple: Set blend mode property
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2c11c771ebf570fe2cb38f239e7b9a5af6f4eee3
+ 2c11c771ebf570fe2cb38f239e7b9a5af6f4eee3 drm: apple: Log missing DISP reg in dcpep_cb_map_reg() as err
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d43c7883294af48ae636ce51baed6367fa79ba53
+ d43c7883294af48ae636ce51baed6367fa79ba53 drm: apple: Adjust dcpep_cb_map_reg for FW 14.7 / t8122
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ba49abbe00c72be3b3686af6c7ba0b562bd0538b
+ ba49abbe00c72be3b3686af6c7ba0b562bd0538b drm: apple: Correct DCP 14.7 tiling callbacks
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e6b5307813098fb7fa91f3c786272d95e4e00767
+ e6b5307813098fb7fa91f3c786272d95e4e00767 fixup! WIP: drm: apple: Add 14.7 FW ABI
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/33d9b2c67ab82235e3314fdddaa7c03fdb47b86d
+ 33d9b2c67ab82235e3314fdddaa7c03fdb47b86d drm: apple: Add support for P{0,2,4}30 formats
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d979545ae239a6e5d1d933aded77fdf0a68c40d3
+ d979545ae239a6e5d1d933aded77fdf0a68c40d3 drm: apple: Do not use drm_format_info_bpp for Interchange
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fc4aae94349ac3990a217e1d169c667018802c72
+ fc4aae94349ac3990a217e1d169c667018802c72 drm: apple: Fix order of operations calculating image tile size
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9040280b2d1e4aea53eb8578ede043facd86d947
+ 9040280b2d1e4aea53eb8578ede043facd86d947 drm: apple: Add IOMFB half-float ABGR format
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/821fd6f2af3f4945269c6b88e5b421db4741b7c5
+ 821fd6f2af3f4945269c6b88e5b421db4741b7c5 drm: apple: Hide Interchange from certain surfaces
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6d6884cbf9a3102fac6254ba9d906dad17272954
+ 6d6884cbf9a3102fac6254ba9d906dad17272954 drm: apple: Add support for Apple Interchange framebuffers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fb6763a374754e42ba0f7ee7d062ae6a2969a4d9
+ fb6763a374754e42ba0f7ee7d062ae6a2969a4d9 drm: apple: Define known address and compression formats
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c5ab033eb2bfa3580820c438cbd9228e90968a74
+ c5ab033eb2bfa3580820c438cbd9228e90968a74 drm/apple: Use "IsPreferred" property during mode selection
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/45c5821a9ee1ea7ea5e681e456da2f775739885b
+ 45c5821a9ee1ea7ea5e681e456da2f775739885b fixup! WIP: drm: apple: Add 14.7 FW ABI
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/302e0a13909065fa8c260d8e46bce394bac62492
+ 302e0a13909065fa8c260d8e46bce394bac62492 fixup! drm/apple: Relax locking for back light updates
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/81758d5311843e6cb559900e5a09b8f46863786b
+ 81758d5311843e6cb559900e5a09b8f46863786b drm/fourcc: Add Apple Interchange layout format modifier
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/eb08b765a2c672c0b7aa7891815c4987df280a59
+ eb08b765a2c672c0b7aa7891815c4987df280a59 Revert "HACK: drm: apple: do not destroy stale framebuffer references"
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f5d0b223a156d193c1cf6c7ae6b37b9befd411f9
+ f5d0b223a156d193c1cf6c7ae6b37b9befd411f9 drm: apple: iomfb: fix DCP 14.7 swap request layout
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e89d2a5addc242db9f4a077d4ce52c2be693d33f
+ e89d2a5addc242db9f4a077d4ce52c2be693d33f fixup! drm: apple: Handle differences in surface positions between SoCs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/25cd88f61d382270ffc5e40c4195bdbbea7e22d6
+ 25cd88f61d382270ffc5e40c4195bdbbea7e22d6 fixup! drm: apple: Extract modeset crtc's atomic_flush()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/334fd84e79b76ab75195a50ac7df8605cd877f46
+ 334fd84e79b76ab75195a50ac7df8605cd877f46 fixup! drm: apple: Update supported firmware versions to 12.3 and 13.5
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cd025f15d3af3d8cd069ad11d1ff29253e032207
+ cd025f15d3af3d8cd069ad11d1ff29253e032207 fixup! drm/apple: Add support for the macOS 13.2 DCP firmware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a964d863cf0c913a812d264acac627efe7df7e80
+ a964d863cf0c913a812d264acac627efe7df7e80 fixup! drm: apple: Extract modeset crtc's atomic_flush()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d687cafb3abf6659bd28246b4cb09575822f61f2
+ d687cafb3abf6659bd28246b4cb09575822f61f2 fixup! drm/apple: Unify driver into a single module
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d26ec90e6e4c3496ee3ae73b9119c64d6f3bf111
+ d26ec90e6e4c3496ee3ae73b9119c64d6f3bf111 fixup! drm: apple: backlight: avoid updating the brightness with a commit
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/925331c1c3ae1d3eb0f70109a3e42d961171de86
+ 925331c1c3ae1d3eb0f70109a3e42d961171de86 fixup! drm: apple: backlight: release lock in error path
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5a4570b1ced876572d72fd4921f1eda016179e37
+ 5a4570b1ced876572d72fd4921f1eda016179e37 fixup! drm: apple: Add CRTC CRC support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f2959da74c5d97a951bc494d06b5bc31a63b10dd
+ f2959da74c5d97a951bc494d06b5bc31a63b10dd fixup! drm: apple: Move modeset into drm_crtc's atomic_enable
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7d37b66ce2bbbb189d9c838b43c2f94e4c70dccc
+ 7d37b66ce2bbbb189d9c838b43c2f94e4c70dccc fixup! drm/apple: Add DCP display driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ec0596f35e318c3bb1b11385543729cbb2a6abb9
+ ec0596f35e318c3bb1b11385543729cbb2a6abb9 drm: apple: split out unknown 14.7 region
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2b50058e3b89cda746c9052c110f75675a4905cf
+ 2b50058e3b89cda746c9052c110f75675a4905cf HACK: drm: apple: do not destroy stale framebuffer references
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/977ff7c89fd08b1f9e1a5eff15527ae1f34bf31e
+ 977ff7c89fd08b1f9e1a5eff15527ae1f34bf31e drm: apple: Pass plane ID as IOSurface ID
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/260015fb94e0f95afb17972b92721defd34d9125
+ 260015fb94e0f95afb17972b92721defd34d9125 drm: apple: Expose two flag fields at the end of IOMFBSwapRec
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6db89d5ba2a96d3e471844c3c4f03c84631083ef
+ 6db89d5ba2a96d3e471844c3c4f03c84631083ef drm: apple: properly define plane and compression parameters
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dff241ff6b1d5c5a6c0c8913fd82a9bb8fb99f4b
+ dff241ff6b1d5c5a6c0c8913fd82a9bb8fb99f4b WIP: drm: apple: Add 14.7 FW ABI
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e1aa3c5384b50086d30300e7e2680d615b4b2702
+ e1aa3c5384b50086d30300e7e2680d615b4b2702 drm: apple: move fw version enum to version_utils.h
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/994804f8862df28fc4b1dd4d404fb288cd1b0120
+ 994804f8862df28fc4b1dd4d404fb288cd1b0120 fixup! drm: apple: Handle differences in surface positions between SoCs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/11a7d6693a927dc4feaf98da2cfc5438abc2e5e7
+ 11a7d6693a927dc4feaf98da2cfc5438abc2e5e7 drm: apple: Handle differences in surface positions between SoCs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4dbb5f728536b531108c5f86e1987ad105f82072
+ 4dbb5f728536b531108c5f86e1987ad105f82072 fixup! drm: apple: dptx: Fix get_drive_settings retcode
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f10275efd47a773840a43f72335b6d898e537232
+ f10275efd47a773840a43f72335b6d898e537232 fixup! drm: apple: dptxep: Implement drive settings stuff
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3155fd1ea872eea73b4ddb02331a40c884b87237
+ 3155fd1ea872eea73b4ddb02331a40c884b87237 HACK: drm/apple: depend on BACKLIGHT_CLASS_DEVICE to break x86 Kconfig cycles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/00a72fafa0d78afcf3e3f52843546f0243f4a67c
+ 00a72fafa0d78afcf3e3f52843546f0243f4a67c drm: apple: parser: Handle min/max varable refresh rate
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b990350576dcd7c1da711e2c427defcf0e30f3c8
+ b990350576dcd7c1da711e2c427defcf0e30f3c8 drm: apple: Define IOMFB parameter for Adaptive Sync
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cfb5d4efb89649c996dedd097e7e346161005b96
+ cfb5d4efb89649c996dedd097e7e346161005b96 drm/apple: Power DCP off when HDMI port is not connected
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1632699a8da404d367272f3cd5eb88d0762f11d3
+ 1632699a8da404d367272f3cd5eb88d0762f11d3 drm/apple: select APPLE_PMP_REPORT
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1745b0895254d46cbeb457d35db3606dd75cfe8e
+ 1745b0895254d46cbeb457d35db3606dd75cfe8e drm/apple: Increase poweron timeout to 10 seconds
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e0f87f28a09ad0940b3150ed487a8a67616e7d61
+ e0f87f28a09ad0940b3150ed487a8a67616e7d61 drm: apple: Explicitly set identity matrix when CTM blob is not set
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/49e442d86f3603de719565987d6a80f370034472
+ 49e442d86f3603de719565987d6a80f370034472 drm: apple: Force colour management changes on CRTC enable
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c25355263dff376ae06e87f1c66d89f786b9946f
+ c25355263dff376ae06e87f1c66d89f786b9946f drm/asahi: Do not use l10r for 12.3 DCP firmware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5deea6e28d36e50d8149892c76f84c7e42b8bae0
+ 5deea6e28d36e50d8149892c76f84c7e42b8bae0 drm/apple: Only assume RGB planes on internal displays are sRGB
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7bd968febdfe888ddc543f0268a14abfe93df97b
+ 7bd968febdfe888ddc543f0268a14abfe93df97b drm/apple: Add device link between display-subsystem and each dcp*
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d1a8fb5dc1c25a36f708a6cf79bfa928475eb4d5
+ d1a8fb5dc1c25a36f708a6cf79bfa928475eb4d5 drm/apple: dcp: Do not call dcp_dptx_connect() from resume()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/004e15410b6e45ebe76a86aa2a85d8be6f7e4c78
+ 004e15410b6e45ebe76a86aa2a85d8be6f7e4c78 drm/apple: Send HPD event on disconnect only connector is cconected
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e5de2620dc3cb78de9193b60044d0ba5fc36e60b
+ e5de2620dc3cb78de9193b60044d0ba5fc36e60b drm/apple: Relax locking for back light updates
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0a10bf336fb507fe74dfd9ee599ab3cf598e919c
+ 0a10bf336fb507fe74dfd9ee599ab3cf598e919c drm: apple: Assume all RGB planes are sRGB
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e265fc0441d9274a1127b3a82732747ef9fbe29c
+ e265fc0441d9274a1127b3a82732747ef9fbe29c drm: apple: Support YCbCr formats
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d2364d9bd9f2c4ac30c4069962febab97c9af4d1
+ d2364d9bd9f2c4ac30c4069962febab97c9af4d1 drm: apple: Advertise ARGB2101010 support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/36843e1c177bbbd6eee38039a1c3cbc7682e8d10
+ 36843e1c177bbbd6eee38039a1c3cbc7682e8d10 drm: apple: get framebuffer iova in atomic_plane_update
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/284c02d8e7aba07c2306a34446519ce61756207a
+ 284c02d8e7aba07c2306a34446519ce61756207a drm: apple: Use defines for dcp's fourcc formats
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/836dfb3f4131d3096ec6dacad61dd35cb1cf5e1d
+ 836dfb3f4131d3096ec6dacad61dd35cb1cf5e1d drm: apple: move dcp rectangle creation to atomic_plane_update
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/70b3ee33b8b93d10d7973aa4364dd2527156c7ec
+ 70b3ee33b8b93d10d7973aa4364dd2527156c7ec drm: apple: Move plane bits out of apple_drv/iomfb_flush
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/faffab5595b5f8eaf1d7a8fbc1148654ad2a2593
+ faffab5595b5f8eaf1d7a8fbc1148654ad2a2593 drm: apple: Switch link status to BAD if power on fails
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6ba2adeccf29630c5646ebcd5a388061ba9761a0
+ 6ba2adeccf29630c5646ebcd5a388061ba9761a0 drm: apple: Increase timeout for dcp_set_power_state_req to 5000ms
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/56baab7b205603cf7f699a18a76d84914284c202
+ 56baab7b205603cf7f699a18a76d84914284c202 fixup! drm: apple: Brightness control via atomic commits
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c288a0f9386699d37044b242654a42a9d17abe94
+ c288a0f9386699d37044b242654a42a9d17abe94 drm: apple: Use typec mux to switch atc-phy into DP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/85b1c8e4da803b5834c01136395fbefae16891fe
+ 85b1c8e4da803b5834c01136395fbefae16891fe drm/apple: Unify driver into a single module
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cd1d2cd5104298b646aac871f59a3b45beb2e99f
+ cd1d2cd5104298b646aac871f59a3b45beb2e99f drm: apple: set timestamps for 120hz
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/407978cc67d2bee534442377347aba4e69d07f1a
+ 407978cc67d2bee534442377347aba4e69d07f1a HACK: ALSA: Export 'snd_pcm_known_rates'
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c71b0e47834d25d50047c9e0f92ce38446e2420c
+ c71b0e47834d25d50047c9e0f92ce38446e2420c drm: apple: Remove conflicting devices as late as possible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dfd12e483b243c1c9b160842bd12999a37d55f49
+ dfd12e483b243c1c9b160842bd12999a37d55f49 drm: apple: Support sync objects
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/64e57f7af12bf20e16fab66bb908c280e5cabf41
+ 64e57f7af12bf20e16fab66bb908c280e5cabf41 drm: dcp: Adjust .mode_valid signature
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2069abdc8503c8af795221e0ff495c62431a9c04
+ 2069abdc8503c8af795221e0ff495c62431a9c04 drm: apple: Use piodma default iommu domain
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/26db194b428288efbca654a8fde0891d058869ae
+ 26db194b428288efbca654a8fde0891d058869ae drm/apple: fix audioless build
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3ad0f8a29d34cfae799c8e60d22b2a80a19d6029
+ 3ad0f8a29d34cfae799c8e60d22b2a80a19d6029 drm: apple: dptx: Issue HPD event early on gpio/type-c disconnect
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/be21efb577c67e2fbd76153cee19b6e6253a41d8
+ be21efb577c67e2fbd76153cee19b6e6253a41d8 drm: apple: dptx: Configure number of lanes for dptx-phy
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a1e1c3810cb82facc7e726451b7998e097b9b1b8
+ a1e1c3810cb82facc7e726451b7998e097b9b1b8 drm: apple: HDMI: Check HPD state before enabling the IRQ
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bf8c9daba98584c9b6c5fd55ed6289a77bb3d779
+ bf8c9daba98584c9b6c5fd55ed6289a77bb3d779 drm: apple: dptx: Rework/document get_max_lane_count()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1249e9c13dc4a490cb7627690ef1983c4ee9fb6c
+ 1249e9c13dc4a490cb7627690ef1983c4ee9fb6c drm: apple: iomfb: Adapt `IOMFB_METHOD` for gcc 15
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9a28094393a6d36e44a7a139a6760668eed67c1f
+ 9a28094393a6d36e44a7a139a6760668eed67c1f drm: apple: audio: Rework audio service handling
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c7a69f89b8dbe36b22652c7ed6e4fd5404814379
+ c7a69f89b8dbe36b22652c7ed6e4fd5404814379 drm: apple: afk: Allow replies after service 'teardown'
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a6de47c19de30dcb1286bd10535da529c18838ca
+ a6de47c19de30dcb1286bd10535da529c18838ca drm: apple: dptx: Tidy up lane count handling
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9b9f9d0d9bd7607d45c4164d4fa9675d00b263b2
+ 9b9f9d0d9bd7607d45c4164d4fa9675d00b263b2 drm: apple: dptx: Silence DPTX_APCALL_{GET,SET}_DOWN_SPREAD
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b0f0b19383d7f1965482409e244c0a4b9fd2d513
+ b0f0b19383d7f1965482409e244c0a4b9fd2d513 drm: apple: Handle dcps with "phys" property as dcpext
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/16fb9356d130062cdc6d52df633b2fabfcd8be00
+ 16fb9356d130062cdc6d52df633b2fabfcd8be00 drm: apple: Support up to 3 DCP instances.
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/baf13bd854e5025c475a5149bc4dc0542b7d6cd0
+ baf13bd854e5025c475a5149bc4dc0542b7d6cd0 drm: apple: Call dptxport_set_hpd in dcp_dptx_connect
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5772ee681f599ba1e6c941f489a9d80c58857ae5
+ 5772ee681f599ba1e6c941f489a9d80c58857ae5 drm: apple: iomfb: Clear non-visible planes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/df7cbafc092ba09931d50ac034856f6dec2349c6
+ df7cbafc092ba09931d50ac034856f6dec2349c6 drm: apple: Use dest rct in offscreen test
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/37cff6349b3f0d2b6236de0f35612afa0f7d60f1
+ 37cff6349b3f0d2b6236de0f35612afa0f7d60f1 drm: apple: refactor apple_plane_atomic_check
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a0d88182617a334fff0d7ef886203b1ad5271ec2
+ a0d88182617a334fff0d7ef886203b1ad5271ec2 drm: apple: make plane zpos immutable
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5013e8c5e1564a331e91ba63e22c8d3660923707
+ 5013e8c5e1564a331e91ba63e22c8d3660923707 drm: apple: warn about broken sw cursor fallback
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/91c3b6ba80ac1e4a8bc71726c9d359c1c6d2b187
+ 91c3b6ba80ac1e4a8bc71726c9d359c1c6d2b187 drm: apple: use correct min/max plane scaling factors
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4ead26d013399e249e7715d9a0e6ad2918e139da
+ 4ead26d013399e249e7715d9a0e6ad2918e139da drm: apple: add support for overlay planes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/24be00295ca5c93cc9721f03e89cfdf061dbcf60
+ 24be00295ca5c93cc9721f03e89cfdf061dbcf60 drm: apple: reject plane commit if it will crash DCP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a9c56c90536a3cc4232db42615522a937b7b3786
+ a9c56c90536a3cc4232db42615522a937b7b3786 drm: apple: constrain swaps to maximum blendable surfaces
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fae846ae7440dbf3b95aed9566e1b9b150e8b21a
+ fae846ae7440dbf3b95aed9566e1b9b150e8b21a drm: apple: respect drm_plane_state zpos
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/04581549dfb756fdd25530425db5ed5645b600a6
+ 04581549dfb756fdd25530425db5ed5645b600a6 drm: apple: Add .get_scanout_buffer for drm_panic support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c7cdfb35b6b04a541c14ae1e448754263ebd4c82
+ c7cdfb35b6b04a541c14ae1e448754263ebd4c82 drm: apple: Add CRTC CRC support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1a4f718fab8134e0ffb096417f96f9bf119cf91b
+ 1a4f718fab8134e0ffb096417f96f9bf119cf91b drm: apple: audio: Implement runtime PM support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/94fff25fc07ab410e7ac48e098ef7abb80da565d
+ 94fff25fc07ab410e7ac48e098ef7abb80da565d drm: apple: Enable EDID support by default
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0587f6925fced9b0e0730d3c0a86df7a3c45cdee
+ 0587f6925fced9b0e0730d3c0a86df7a3c45cdee ALSA: Introduce 'snd_interval_rate_bits'
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5ee163a9648c27cb31bf01870c885230b2fedf46
+ 5ee163a9648c27cb31bf01870c885230b2fedf46 drm: apple: iomfb: Provide the EDID as connector property
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a7f3ae36d68ad0a7f64c9dc606ceb327a33cc4a8
+ a7f3ae36d68ad0a7f64c9dc606ceb327a33cc4a8 drm: apple: Add dcpav-service-ep
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f9b20fcd28104955450c73e4672b707d8c1fc931
+ f9b20fcd28104955450c73e4672b707d8c1fc931 drm: apple: afk: Optionally match against EPICName
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/baa0d22c6aa0533f90c9036853a5ff87519ef1ea
+ baa0d22c6aa0533f90c9036853a5ff87519ef1ea Revert "drm: apple: HACK: Do not delete piodma platform device"
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c12bb56a107a35f4452a5cc2569054ca67cce243
+ c12bb56a107a35f4452a5cc2569054ca67cce243 drm: apple: iomfb: Align buffer size on unmap/free as well
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0c679e592358b814d059c903ff1ca5f7e90a3a03
+ 0c679e592358b814d059c903ff1ca5f7e90a3a03 drm: apple: dptxport: get_max_lane_count: Retrieve lane count from phy
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/36f31d5aae23c9244ae828bf3716be74e6c63275
+ 36f31d5aae23c9244ae828bf3716be74e6c63275 drm: apple: dptx: Fix get_drive_settings retcode
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d0f41102318844d6ac04de389486814b26aa43e5
+ d0f41102318844d6ac04de389486814b26aa43e5 drm: apple: Add oob hotplug event
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fc45d9a3e322c13a29b235c5a767049de849ddea
+ fc45d9a3e322c13a29b235c5a767049de849ddea drm/apple: audio: Fix hotplug notifications
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/db10c79e04107974ce13e15c2ea7daf4e7d74480
+ db10c79e04107974ce13e15c2ea7daf4e7d74480 drm/apple: audio: Defer DMA channel acquisition to device open
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cf405e539a8fc779b1d9d1a5ebfc4a1591e7d92e
+ cf405e539a8fc779b1d9d1a5ebfc4a1591e7d92e drm/apple: audio: Create a device link to the DMA device
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fd05d827a90c0e0d22bcf356e7c7da3b4916d7b0
+ fd05d827a90c0e0d22bcf356e7c7da3b4916d7b0 drm/apple: Explicitly stop AFK endpoints on shutdown
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1e1170b65c0a0e75e0b79a7e73214fdec8dad841
+ 1e1170b65c0a0e75e0b79a7e73214fdec8dad841 drm: apple: Override drm_vblank's page flip event handling [HACK]
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b88b065f9ce0449541e42c19b6749709068b7cf7
+ b88b065f9ce0449541e42c19b6749709068b7cf7 drm: apple: disable HDMI audio by default
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ed976e5917b8be2f398048aa5200fd5b0d4ead0b
+ ed976e5917b8be2f398048aa5200fd5b0d4ead0b drm: apple: av: Warn only once about failed calls
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/67a0320aef2c44ff01c22dc8ab32e35257bef00b
+ 67a0320aef2c44ff01c22dc8ab32e35257bef00b drm: apple: Reduce log spam about busy command channel
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f616b03108325bf1f98dcaed5e20b94142e3e960
+ f616b03108325bf1f98dcaed5e20b94142e3e960 drm: apple: Fix broken MemDescRelay::release_descriptor callback number
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b74688b8d2535c94573c304aa350f674a87ae0e7
+ b74688b8d2535c94573c304aa350f674a87ae0e7 drm: apple: Switch back to drm_atomic_helper_commit_tail_rpm()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5b662fd6f7fa8721921575e91f1655e94a97d76d
+ 5b662fd6f7fa8721921575e91f1655e94a97d76d drm: apple: backlight: release lock in error path
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/73266d9bcee283d5819f7dbb46f4651abea91089
+ 73266d9bcee283d5819f7dbb46f4651abea91089 drm/apple: fix double words in comments
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d622dc6c3907f288066142d753167ec1ace30b30
+ d622dc6c3907f288066142d753167ec1ace30b30 drm: apple: audio: Avoid probe errors
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/444d4d45ee33150ec1498e6bc5fd0c9df4058d40
+ 444d4d45ee33150ec1498e6bc5fd0c9df4058d40 drm: apple: audio: Make the DP/HDMI audio driver a full driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/11c94b373f3d25a3bdada998a480190eb10e87aa
+ 11c94b373f3d25a3bdada998a480190eb10e87aa drm: apple: audio: move the audio driver into the DCP module
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/98c97f7ae6c4d8b49568121500cc14286a53e0f7
+ 98c97f7ae6c4d8b49568121500cc14286a53e0f7 drm: apple: av: Use a workqueue
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/98c13c6b27f8e2a223da6092048975581d1abfbd
+ 98c13c6b27f8e2a223da6092048975581d1abfbd drm: apple: audio: init AV endpoint later
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d8c8aae4d76455ece0e034edc719999907d1a1b0
+ d8c8aae4d76455ece0e034edc719999907d1a1b0 drm: apple: dptx: Remove DPTX disconnect/connect on init
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8a25b73e20348f8885ccf47dbd6ae6daddabdc94
+ 8a25b73e20348f8885ccf47dbd6ae6daddabdc94 gpu: drm: apple: Add DCP audio driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e9a483a7e765408300e8152d01ddb704e0ef9ad8
+ e9a483a7e765408300e8152d01ddb704e0ef9ad8 drm: apple: av: Do not open AV service from afk receive handler
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/eb00620ba0775af5b5b0390c0b2424946e94538e
+ eb00620ba0775af5b5b0390c0b2424946e94538e drm: apple: av: Support macOS 12.3 and 13.5 firmware APIs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/59c8dcc0ddc2448956d25d86e8a304375f869b04
+ 59c8dcc0ddc2448956d25d86e8a304375f869b04 gpu: drm: apple: Set up client of AV endpoint
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8e786414529f1d3f46c347354e8896d658ca3ebc
+ 8e786414529f1d3f46c347354e8896d658ca3ebc gpu: drm: apple: Expose injecting of EPIC calls via debugfs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/55c0538d51627d4bb37c5d170dff05dbbba52765
+ 55c0538d51627d4bb37c5d170dff05dbbba52765 drm: apple: iomfb: export property dicts in connector debugfs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/43592096c11a7316ec77316ba6469cf23f3f985f
+ 43592096c11a7316ec77316ba6469cf23f3f985f drm: apple: Add Kconfig option for audio
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4b704fddb156c09bad68fe8b7aaf554bc344b2bc
+ 4b704fddb156c09bad68fe8b7aaf554bc344b2bc drm: apple: dptx: Debounce HPD by simple msleep()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/66ba33050025d4fad7293e15c4e2e507dfb0e83e
+ 66ba33050025d4fad7293e15c4e2e507dfb0e83e drm: apple: Fix/remove log messages
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/55885e2b8b28446be2f2975d9f4a360ca9e7bffb
+ 55885e2b8b28446be2f2975d9f4a360ca9e7bffb drm: apple: backlight: force backlight update after resume
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9d9326bfdbbb3a8b4f726d5d72cb9ff979eaa2d1
+ 9d9326bfdbbb3a8b4f726d5d72cb9ff979eaa2d1 drm/apple: spelling fixes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dc86c94056b2563aa7d30bce1730e0dbafad763d
+ dc86c94056b2563aa7d30bce1730e0dbafad763d drm/apple: Add missing RTKit Kconfig dependency
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2ee7d01bf080b89f3cab1052365e2b8acb53237b
+ 2ee7d01bf080b89f3cab1052365e2b8acb53237b drm: apple: mark local functions static
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7d589409fe33e4d818dc1f303117af864c47aab2
+ 7d589409fe33e4d818dc1f303117af864c47aab2 drm: apple: epic: systemep: Parse "mNits" log events
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7d32bb08a950ea577d36127c6b0f8d2d27059472
+ 7d32bb08a950ea577d36127c6b0f8d2d27059472 drm: apple: epic: Pass full notfiy/report payload to handler
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4d2fbb262b7c17070970c58cd8da276593686750
+ 4d2fbb262b7c17070970c58cd8da276593686750 drm: apple: parser: constify parser data
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f812a4b52000a2b8b38fd108c5a925071c1c2aea
+ f812a4b52000a2b8b38fd108c5a925071c1c2aea drm: apple: iomfb: Always parse DisplayAttributes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fd0c4a7149d28d102db645892f52e2a67c4915c3
+ fd0c4a7149d28d102db645892f52e2a67c4915c3 drm: apple: Prefer RGB SDR modes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7aa57ea7a8b17b748f3ea938e9d038e06f3111aa
+ 7aa57ea7a8b17b748f3ea938e9d038e06f3111aa drm: apple: dptx: Wait for link config on connect
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/32310127792c36766cb6e10dbaa905da48cf02c5
+ 32310127792c36766cb6e10dbaa905da48cf02c5 drm: apple: Be less noisy about teardown notifies without service
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8701c9363cef9231745722631c049cccbbe88246
+ 8701c9363cef9231745722631c049cccbbe88246 drm: apple: dcp: Fix resume with DPTX based display outputs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f5b77ab2e040b1fc9d2151ebf11915a108f6c994
+ f5b77ab2e040b1fc9d2151ebf11915a108f6c994 drm: apple: Adjust startup sequence and timing for dptx
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/424f5ab11ab895b90f0a03f1179c91a7253bc7dc
+ 424f5ab11ab895b90f0a03f1179c91a7253bc7dc drm: apple: iomfb: Extend hotplug/mode parsing logging
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/803ccd1d42b945296980bbcf121741ca4103e6ee
+ 803ccd1d42b945296980bbcf121741ca4103e6ee drm: apple: iomfb: Handle OOB ASYNC/CB context
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/90a186a6186766856cd5ae3f5e98d7bfcdfe3e87
+ 90a186a6186766856cd5ae3f5e98d7bfcdfe3e87 drm: apple: iomfb: Use drm_kms_helper_connector_hotplug_event
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/de13eb2088423302531543e0bd241f75b9f03b3a
+ de13eb2088423302531543e0bd241f75b9f03b3a drm: apple: Fix DPTX hotplug handling
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/749f52298fe85d4b95b64b19a894a76729f21281
+ 749f52298fe85d4b95b64b19a894a76729f21281 drm: apple: Move modeset into drm_crtc's atomic_enable
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dcb897e29c259bd5e5f25d111f4b31202c1b2e04
+ dcb897e29c259bd5e5f25d111f4b31202c1b2e04 drm: apple: dptx: Log connect/disconnect calls
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d992f78dd30c2148f9ae657500e058279057f80d
+ d992f78dd30c2148f9ae657500e058279057f80d drm: apple: Extract modeset crtc's atomic_flush()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/05212ae509ee77727e44e9dfc795ffc5f9749191
+ 05212ae509ee77727e44e9dfc795ffc5f9749191 drm: apple: iomfb: Improve hotplug related logging
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5de96b3319d1902d39344c17e2be0001c1af59c4
+ 5de96b3319d1902d39344c17e2be0001c1af59c4 drm: apple: HPD: Only act on connect IRQs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/621cb328980004a83bde4d1938e0c95d531fd572
+ 621cb328980004a83bde4d1938e0c95d531fd572 drm: apple: dptx: Wait for completion of dptx_connect.
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/66d4afcdf38022e03911ef5a95db0c799d221e51
+ 66d4afcdf38022e03911ef5a95db0c799d221e51 drm: apple: Disconnect dptx When the CRTC is powered down
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3a166fd06867d10d880500dbba16428678e2c1a7
+ 3a166fd06867d10d880500dbba16428678e2c1a7 drm: apple: dptx: Implement APCALL_DEACTIVATE and reset the phy
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9519cd762f564945d1ff456f01d388917915b5ef
+ 9519cd762f564945d1ff456f01d388917915b5ef Revert "drm: apple: iomfb: Do not match/create PMU service for dcpext"
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dd3cb8ac171eaab7e1913daeaf92d440d10e072d
+ dd3cb8ac171eaab7e1913daeaf92d440d10e072d drm: apple: Keep information at which swap_id fb are still referenced
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a5fabe2a8dbd4b7b0e201c8c147af67b7b820b49
+ a5fabe2a8dbd4b7b0e201c8c147af67b7b820b49 drm: apple: Implement D592 callback
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d676d9def1a59c6baca6274910b58874e5aa04e4
+ d676d9def1a59c6baca6274910b58874e5aa04e4 drm: apple: afk: Update read pointer before processing message
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/29a7246008a5e47971540fbd7d595763b7efc5d5
+ 29a7246008a5e47971540fbd7d595763b7efc5d5 drm: apple: HACK: Do not delete piodma platform device
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fcba2aa882cf47b1a0d8793c797ffdc234e1d7c4
+ fcba2aa882cf47b1a0d8793c797ffdc234e1d7c4 drm: apple: dptxep: Implement drive settings stuff
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/63876cd898137e247888e53874fc9a261cdbbb33
+ 63876cd898137e247888e53874fc9a261cdbbb33 drm: apple: dptxep: Fix reply size check
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f1440e2c506b962da9c826d1d21d89bc37753123
+ f1440e2c506b962da9c826d1d21d89bc37753123 drm: apple: Fix missing unlock path in dcp_dptx_connect
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/55f044fea92cd9d57a31e18de4af9e0e3fcddc34
+ 55f044fea92cd9d57a31e18de4af9e0e3fcddc34 drm: apple: afk: Clear commands before sending them
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ac51440d5ddfe1b04c67d3d77953a03a84c46c39
+ ac51440d5ddfe1b04c67d3d77953a03a84c46c39 drm: apple: dptx: Adapt dptxport_connect() to observed behavior
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/35af5c6f6a011cd7eac555a25cce880403a9cdb0
+ 35af5c6f6a011cd7eac555a25cce880403a9cdb0 drm: apple: dptx: Add DPTX_APCALL_ACTIVATE
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ffa510b792e78fe75d567db738547d89ca942b6a
+ ffa510b792e78fe75d567db738547d89ca942b6a drm: apple: dptx: Add set_active_lanes APCALL
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/081b06b93376f805a5d77975efc9be58d010b9ac
+ 081b06b93376f805a5d77975efc9be58d010b9ac drm: apple: dptx: port interface to macOS 13.5 firmware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/af68edd1304f5451fb25141ab4eb3edcd8f1e81f
+ af68edd1304f5451fb25141ab4eb3edcd8f1e81f drm: apple: dptx: Port APCALL to macOS 13.3 firmware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/496b2bd4c1e9bfea46446cfcbc5f7a91d1689a68
+ 496b2bd4c1e9bfea46446cfcbc5f7a91d1689a68 drm: apple: afk: Adapt to macOS 13.3 firmware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/968864bd817a54be86e400102c535abd0f5d99a7
+ 968864bd817a54be86e400102c535abd0f5d99a7 drm: apple: iomfb: Do not match/create PMU service for dcpext
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/52e4968b18616245ddcfa32c5e16b086537f8e02
+ 52e4968b18616245ddcfa32c5e16b086537f8e02 drm: apple: Move offsets for rt_bandwidth callback to DT
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ea6ccf3c268012c5018c75512940024ad182b128
+ ea6ccf3c268012c5018c75512940024ad182b128 drm: apple: Add DPTX support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e120b190d94400e907de35251a708300ec4b8392
+ e120b190d94400e907de35251a708300ec4b8392 drm: apple: afk: Use linear array of services
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c32f14420d5aaea6f4dc313b59fb6e609fb18e6c
+ c32f14420d5aaea6f4dc313b59fb6e609fb18e6c drm: apple: DCP AFK/EPIC support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ddec80e7ed39654538fb468992b09cb2ba1b8ad9
+ ddec80e7ed39654538fb468992b09cb2ba1b8ad9 drm: apple: Add sound mode parsing
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b41f606d1a7a0724cf0b2abb7a5a782e4484ed5f
+ b41f606d1a7a0724cf0b2abb7a5a782e4484ed5f drm: apple: Add 'parse_blob'
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/03424e4e1a321ce842715cda73c01bcf1ec54fd4
+ 03424e4e1a321ce842715cda73c01bcf1ec54fd4 drm: apple: Add utility functions for matching on dict keys
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e5e674e9c0f01643eca90349094ef9a3d39eef63
+ e5e674e9c0f01643eca90349094ef9a3d39eef63 mux: apple dp crossbar: Support t602x DP cross bar variant
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d93e3155d658aeff690afadc705801d138f0e297
+ d93e3155d658aeff690afadc705801d138f0e297 mux: apple dp crossbar: Read UNK_TUNABLE before and after writing it
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f9764b34cf73989531d7d28d3a153c42e48b7348
+ f9764b34cf73989531d7d28d3a153c42e48b7348 mux: apple dp crossbar: FIFO_RD_UNK_EN seems to use 2 bits per dispext*
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ed595b4968727a7ad69220960d9bfde00f21165c
+ ed595b4968727a7ad69220960d9bfde00f21165c mux: apple dp crossbar: Support t8112 varient
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d079fc387b28ce0b16b4cc654498e870cae1f5d7
+ d079fc387b28ce0b16b4cc654498e870cae1f5d7 mux: apple DP xbar: Add Apple silicon DisplayPort crossbar
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7849871f5f8180f9d7bfd31208aec1ec80bcd09e
+ 7849871f5f8180f9d7bfd31208aec1ec80bcd09e drm: apple: Remove explicit asc-dram-mask handling
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7802c1dff07f22f8f3305803288c44576fd9dcaa
+ 7802c1dff07f22f8f3305803288c44576fd9dcaa drm: apple: iomfb: Increase modeset tiemout to 8.5 seconds
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/359019921dbe49fe44bb46ed8c356369d5ce6765
+ 359019921dbe49fe44bb46ed8c356369d5ce6765 drm: apple: iomfb: implement abort_swaps_dcp
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1405c7172405b4c9f2e468a5641c247bbdf4967e
+ 1405c7172405b4c9f2e468a5641c247bbdf4967e drm: apple: dcp: Remove cargo-culted devm_of_platform_populate
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8753c8d38dec7621ba66d5c47a328f94b23ba865
+ 8753c8d38dec7621ba66d5c47a328f94b23ba865 drm: apple: dcp: Port over to DEFINE_SIMPLE_DEV_PM_OPS
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/76c3be251f8908283effca089b5281c4d5c5792b
+ 76c3be251f8908283effca089b5281c4d5c5792b drm: apple: Update supported firmware versions to 12.3 and 13.5
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7372540d63ade230d728e994d05e0a1fe213af6a
+ 7372540d63ade230d728e994d05e0a1fe213af6a drm: apple: Add D129 allocate_bandwidth iomfb callback
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b51ddeba16b896872f04587528f48238ff7e9c3f
+ b51ddeba16b896872f04587528f48238ff7e9c3f drm: apple: Align PIODMA buffers to SZ_16K
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/895f284dc33311e8832739993ce6eedb17b0ef33
+ 895f284dc33311e8832739993ce6eedb17b0ef33 drm/apple: Use iommu domain for piodma maps
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d52c45488844742f5b60408709b77cb987591c62
+ d52c45488844742f5b60408709b77cb987591c62 drm/apple: Get rid of the piodma dummy driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b9f75f9a253bf394d06639c7f911de8e69528d6d
+ b9f75f9a253bf394d06639c7f911de8e69528d6d drm: apple: backlight: avoid updating the brightness with a commit
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5b41478af81f8a00f90403ae6f3e99dd281c6cee
+ 5b41478af81f8a00f90403ae6f3e99dd281c6cee drm: apple: iomfb: limit backlight updates to integrated panels
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ee28c5fb150f5b76956c4566cdd7428f23acd75a
+ ee28c5fb150f5b76956c4566cdd7428f23acd75a drm: apple: Only match backlight service on DCP with panel
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6cc25e3979c7858853aa1f616ce19e91d93b9316
+ 6cc25e3979c7858853aa1f616ce19e91d93b9316 drm: apple: iomfb: Increase modeset timeout to 2.5 seconds
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/446457bf06f194b862496bd580eb6a4afe5d083f
+ 446457bf06f194b862496bd580eb6a4afe5d083f drm/apple: Mark DCP as being in the wakeup path
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9c8e0c27ef23d71a8aa63843304c8cf780d33a76
+ 9c8e0c27ef23d71a8aa63843304c8cf780d33a76 drm/apple: Remove simpledrm framebuffer before DRM device alloc
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4514c1831d4d49ecaecb4c7b4b367671bd388ce3
+ 4514c1831d4d49ecaecb4c7b4b367671bd388ce3 WIP: drm/apple: Port to incompatible V13.3 firmware interface
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/aeb0eb7840dd8e670c3ee8a15606b650f118b6d5
+ aeb0eb7840dd8e670c3ee8a15606b650f118b6d5 dcp: Warn if DMA mapping fails
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b2306d916ff2aa10e66715b87fe496eb5e368376
+ b2306d916ff2aa10e66715b87fe496eb5e368376 dcp: T602X bwreq support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4de011d908fb87ada3bdfce3cfee12a29b12ed3c
+ 4de011d908fb87ada3bdfce3cfee12a29b12ed3c dcp: 42-bit DMA masks
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d1c3d0ad42cb34d0591b0b168118d469c636d81c
+ d1c3d0ad42cb34d0591b0b168118d469c636d81c dcp: Add get_tiling_state
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ade9ed454cb55c78eb9fe6bb2eac9b0dc8d5a98c
+ ade9ed454cb55c78eb9fe6bb2eac9b0dc8d5a98c dcp: Allow unused trampolines
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/678a3766608a648a20f2d7c8c60aa6fc46198d8f
+ 678a3766608a648a20f2d7c8c60aa6fc46198d8f drm/apple: Drop unsupported DRM_FORMAT_ARGB2101010
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6cd4486337615b5f4947f294eaa74e5fe14958cf
+ 6cd4486337615b5f4947f294eaa74e5fe14958cf drm/apple: Support color transformation matrices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8bb9bfe0ee1155e049805aafe1ff289272107de0
+ 8bb9bfe0ee1155e049805aafe1ff289272107de0 drm/apple: ignore surf[3] in clear swap calls
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1e2f1146aff7ada3f24452821e6af35ffa3948cc
+ 1e2f1146aff7ada3f24452821e6af35ffa3948cc drm/apple: Add support for the macOS 13.2 DCP firmware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/36557f566e561e32176e283450ea45ed0204a216
+ 36557f566e561e32176e283450ea45ed0204a216 drm/apple: Add callbacks triggered by last_client_close_dcp()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0f332ce4262ed628afc21b860242b1873b13201b
+ 0f332ce4262ed628afc21b860242b1873b13201b drm/apple: purge unused dcp_update_notify_clients_dcp
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5839188e212e37ed96cd2ace01cc5b5d3d269153
+ 5839188e212e37ed96cd2ace01cc5b5d3d269153 drm/apple: Add DCP display driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/31a0f94916b6825ee5687e20611b715635da019f
+ 31a0f94916b6825ee5687e20611b715635da019f rust: helpers: Add dma_mapping_error() helper
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a4d05820775e6ed9fa2137379ca792428960a91b
+ a4d05820775e6ed9fa2137379ca792428960a91b rust: workqueue: replace deprecated system_wq with system_{percpu,dfl}_wq
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/037122782ea31da9c4f3d45fc012b0a487e0b516
+ 037122782ea31da9c4f3d45fc012b0a487e0b516 rust: Add Ownable/Owned types
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7d18b30edfe8ada3daee2140917f2e48518fcec2
+ 7d18b30edfe8ada3daee2140917f2e48518fcec2 rust: of: Discourage us of "of" properties
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4f8f5ddd526d08fad969518f2a4507d783fb06cf
+ 4f8f5ddd526d08fad969518f2a4507d783fb06cf rust: of: Add reserved_mem_region_to_resource_byname()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d351c9633aaf4a81044877b9b89d132d5ac1ca2e
+ d351c9633aaf4a81044877b9b89d132d5ac1ca2e rust: io: resource: Add owned Resource initialiser
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/02ca83d0e39e54ae3794ab33d0c34237c3158351
+ 02ca83d0e39e54ae3794ab33d0c34237c3158351 rust: of: Add OF node abstraction
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/374fb8c21838d4e3b66f55ff705e349e9c1dec3b
+ 374fb8c21838d4e3b66f55ff705e349e9c1dec3b rust: soc: apple: rtkit: Add ASC CPU control register
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6bfbfc55152beda32178742fb85da898471e353f
+ 6bfbfc55152beda32178742fb85da898471e353f rust: soc: apple: rtkit: Add Apple RTKit abstraction
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/98cf6fcc71c96c26945e14f5787b0aa13b65abd4
+ 98cf6fcc71c96c26945e14f5787b0aa13b65abd4 rust: bitfield: Document constants
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9fb3da4203fd565e02b06de7f89f48c67649591e
+ 9fb3da4203fd565e02b06de7f89f48c67649591e rust: xarray: Add xarray::remove() convenience function
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/26898fb084844e97f3a19fe02b34109901468271
+ 26898fb084844e97f3a19fe02b34109901468271 rust: kernel: xarray: Implement XArray::find()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1cc0ef1918a66d314bb14b3aa3c357da9db5ede2
+ 1cc0ef1918a66d314bb14b3aa3c357da9db5ede2 rust: xarray: add `insert` and `reserve`
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/77b8390a115ebf612982352f3ae45e2c58dad3f0
+ 77b8390a115ebf612982352f3ae45e2c58dad3f0 rust: xarray: implement Default for AllocKind
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9a2b0b0df92daf3a0f00ae7530b1a0b4a977694d
+ 9a2b0b0df92daf3a0f00ae7530b1a0b4a977694d rust: xarray: use the prelude
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d1ed0ce2f47d24800d5adfd30cfba1f523581cd8
+ d1ed0ce2f47d24800d5adfd30cfba1f523581cd8 rust: kernel: lock: Add Lock::pin_init()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4f8b10a261dca55205b6f51277745c2797fc2b74
+ 4f8b10a261dca55205b6f51277745c2797fc2b74 rust: alloc: vec: Import .drain() / Drain from rust library
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/883302b04b9195d6881f924fa7f9070947dfbeae
+ 883302b04b9195d6881f924fa7f9070947dfbeae rust: alloc: vec: Add dropped `set_len()` for ::drain()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1ae72b0e625a08d2e562ed85eaaca50b682330b3
+ 1ae72b0e625a08d2e562ed85eaaca50b682330b3 rust: alloc: vec: Add TryFrom trait
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/37ce43cf8a83ede7fd434732ae4775e9e99e5747
+ 37ce43cf8a83ede7fd434732ae4775e9e99e5747 rust: alloc: kbox: Add AsRef implementation to Box
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/acac9d07f30996164b1c033856e0a644fe60b7d8
+ acac9d07f30996164b1c033856e0a644fe60b7d8 rust: allocator: Disable clippy::undocumented_unsafe_blocks lint
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cc5c053f0a75a86cd1b1adb8cbb084b3d5a45b51
+ cc5c053f0a75a86cd1b1adb8cbb084b3d5a45b51 rust: init: Add default() utility function
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/428c85f01f2545e6c0da8a6b65cce17a9137fcf9
+ 428c85f01f2545e6c0da8a6b65cce17a9137fcf9 rust: io: mem: Add Mem abstraction
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b431dc321d2076f76b516c8de6334a24c8bac771
+ b431dc321d2076f76b516c8de6334a24c8bac771 dmaengine: apple-admac: Select DMA_VIRTUAL_CHANNELS
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d2f495066d929db823966b678ce8de6d63c2a552
+ d2f495066d929db823966b678ce8de6d63c2a552 dmaengine: apple-sio: Implement runtime PM
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3d639fadf4538b752e6524b2f496dda8396a3484
+ 3d639fadf4538b752e6524b2f496dda8396a3484 dmaengine: apple-sio: Fix chan freeing in error path
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/de10830e9b17d2b546724eb2890c3670b706bb9c
+ de10830e9b17d2b546724eb2890c3670b706bb9c dmaengine: apple-sio: Add Apple SIO driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/77cf53358d5deacdf42298097d6e643d2285a480
+ 77cf53358d5deacdf42298097d6e643d2285a480 dt-bindings: dma: apple,sio: Add schema
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3cca2e8e5deee869342769d791771d8fc473f220
+ 3cca2e8e5deee869342769d791771d8fc473f220 phy: apple: Add DP TX phy driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/79fc6ccca3a1d10b08438dfe01efc4bb42341153
+ 79fc6ccca3a1d10b08438dfe01efc4bb42341153 phy: apple: atc: Add t8122 thunderbolt support.
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/295bae77911baffd2b12467702bf5478d99fab8a
+ 295bae77911baffd2b12467702bf5478d99fab8a phy: apple: atc: Implement the USB4 pipehandler state
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bbc131b86f050f54bae1e73e806c8c5ac1610507
+ bbc131b86f050f54bae1e73e806c8c5ac1610507 phy: apple: atc: Factor out the PIPE mux sequence
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b874c483e38c84bbb2b409af48ee8c84bb9d1398
+ b874c483e38c84bbb2b409af48ee8c84bb9d1398 phy: apple: atc: Add initial M3 series support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f84bb694227150e3a44721d7ed42a56fbffccbf6
+ f84bb694227150e3a44721d7ed42a56fbffccbf6 xhci-pci: asmedia: Add a firmware loader for ASM2214a chips
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0821231d4e0faaf7291bd9542e755023b9725925
+ 0821231d4e0faaf7291bd9542e755023b9725925 PCI: apple: Add depends on PAGE_SIZE_16KB
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/67e50f4e9b0d45a28c88fcb496fa05405a1146cd
+ 67e50f4e9b0d45a28c88fcb496fa05405a1146cd NOT-FOR-UPSTREAM: PCI: apple: Use up to 4 "reset-gpios"
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/19294a393f242ea6e0674bdc6870f038a014a1ea
+ 19294a393f242ea6e0674bdc6870f038a014a1ea PCI: apple: Avoid PERST# deassertion through gpiod initialization
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/55d8fc73ff8c93537c09c42980aab902b55b1fa1
+ 55d8fc73ff8c93537c09c42980aab902b55b1fa1 PCI: apple: Log the time it takes for links to come up
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/78113a5f58bdc55a8838fefb74c651dfdb75b5b5
+ 78113a5f58bdc55a8838fefb74c651dfdb75b5b5 PCI: apple: Reorder & improve link-up logic
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/692312c24335c6acb8ff999d794dfe9470e1953f
+ 692312c24335c6acb8ff999d794dfe9470e1953f PCI: apple: Make link up timeout configurable, default to 500ms
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/776da8f1c004de918b771a0684c6d041e62a4879
+ 776da8f1c004de918b771a0684c6d041e62a4879 PCI: apple: Skip controller port setup for online links
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f28bad46ae713b59eeb3344ec9e06a9c85d033cf
+ f28bad46ae713b59eeb3344ec9e06a9c85d033cf PCI: apple: Add support for optional PWREN GPIO
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e00532887a09e666ff69a614436db8183800675e
+ e00532887a09e666ff69a614436db8183800675e PCI: apple: Probe all GPIOs for availability first
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/99059d9c2959e8ac05fa5b3f5a9ad5b2c6cc93af
+ 99059d9c2959e8ac05fa5b3f5a9ad5b2c6cc93af dt-bindings: pci: apple,pcie: Add subnode binding, pwren-gpios property
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/10acc98989d8ef6ae8ad82b8feed3cfd464d6bab
+ 10acc98989d8ef6ae8ad82b8feed3cfd464d6bab PCI: apple: Avoid PERST# deassertion through gpiod initialization
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9ac29e01b5c2422b1e75bbc1c8f6f294ece15b0c
+ 9ac29e01b5c2422b1e75bbc1c8f6f294ece15b0c power: supply: macsmc_power: Add CHWA / CHLS charge thresholds
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f52c33c769569420407a1b87a558dc6b3b0155db
+ f52c33c769569420407a1b87a558dc6b3b0155db input: macsmc-input: Prefer `true` as boolean literal
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/754db0240453afee907c496b98d6929691a6a58c
+ 754db0240453afee907c496b98d6929691a6a58c input: macsmc-input: Fix wakeup from s2idle
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/07579f00463fdb575f7f88afce52a4d08bc034bc
+ 07579f00463fdb575f7f88afce52a4d08bc034bc power: supply: macsmc_power: Add a debug mode to print power usage
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3e4eab84561d526d09b9b5c67ddfed9a52b31083
+ 3e4eab84561d526d09b9b5c67ddfed9a52b31083 power: reset: macsmc-reboot: Prevent probing without of_node
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/84b0eca991a46b739935a6969830a3ae6b2b6e88
+ 84b0eca991a46b739935a6969830a3ae6b2b6e88 input: macsmc-input: New driver to handle the Apple Mac SMC buttons/lid
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/65e7e192c4e6fd577365e17c6d28a7a25fd938b5
+ 65e7e192c4e6fd577365e17c6d28a7a25fd938b5 HID: magicmouse: ignore hovering touchpad contacts and report palm contacts
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d8e3a01f448f3ab2af920f4472a2e11785a307a9
+ d8e3a01f448f3ab2af920f4472a2e11785a307a9 hid: dockchannel: Switch to ordered workqueue
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/21ea63067b444dcf44bb92c42bf7deea01957b5f
+ 21ea63067b444dcf44bb92c42bf7deea01957b5f HID: dockchannel-hid: allow models without stm to proceed
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/659b348e7080ec3a9a1e6177c891da48ed1e4891
+ 659b348e7080ec3a9a1e6177c891da48ed1e4891 soc: apple: Add RTKit helper driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d6f268e4fd126dfda3799edeeb4c2dfdb503876b
+ d6f268e4fd126dfda3799edeeb4c2dfdb503876b HID: Add Apple DockChannel HID transport driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/777cc9edd00d145e0b933f2482f733291c330029
+ 777cc9edd00d145e0b933f2482f733291c330029 soc: apple: Add DockChannel driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1f90962b90a46f897847758db17c6fb49e280b36
+ 1f90962b90a46f897847758db17c6fb49e280b36 WIP: HID: transport: spi: add Apple SPI transport
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e65451f83b10f9c6a2b75da55430ebc284e3d3d0
+ e65451f83b10f9c6a2b75da55430ebc284e3d3d0 HID: magicmouse: Query device dimensions via HID report
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ae3696a3a6a0c6aa3552f38f0662614ae69c3cd7
+ ae3696a3a6a0c6aa3552f38f0662614ae69c3cd7 HID: magicmouse: Handle touch controller resets on SPI devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/23354c858440e20855024984304be81e97929c25
+ 23354c858440e20855024984304be81e97929c25 HID: magicmouse: Add .reset_resume for SPI trackpads
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ccc9e59f76aa962d450e731e97a4865018dd30fb
+ ccc9e59f76aa962d450e731e97a4865018dd30fb HID: magicmouse: Add MTP multi-touch device support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0ab49052c74fbbae5d7bd66789f517408c1dd402
+ 0ab49052c74fbbae5d7bd66789f517408c1dd402 fixup! HID: magicmouse: add support for Macbook trackpads
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e316c672a90a223bb8806c7738b3dc920c325e69
+ e316c672a90a223bb8806c7738b3dc920c325e69 HID: magicmouse: add support for Macbook trackpads
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cc1550b103d0c66e246f036123f64432e495b0ea
+ cc1550b103d0c66e246f036123f64432e495b0ea HID: magicmouse: use ops function pointers for input functionality
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e3f854a4df69a48ea33ec35520a6c46f348d7a35
+ e3f854a4df69a48ea33ec35520a6c46f348d7a35 HID: magicmouse: use struct input_mt_pos for X/Y
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a40760d118f205aac6581e454a61f4786fe2d591
+ a40760d118f205aac6581e454a61f4786fe2d591 HID: magicmouse: use a define of the max number of touch contacts
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/52b5511a8b35d066c0c5e0634039801564697ad9
+ 52b5511a8b35d066c0c5e0634039801564697ad9 DO NOT MERGE: HID: apple: Add fnmode which ignores function keys
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/67daca37f2fb5b40e12757b7592f394a94df08fe
+ 67daca37f2fb5b40e12757b7592f394a94df08fe HID: apple: Bind to HOST devices for MTP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3a37a0fff6e215481a44f8a8337e451bc801bccc
+ 3a37a0fff6e215481a44f8a8337e451bc801bccc HID: apple: Bind Apple silicon SPI devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/132d4755cf7f9dbffddc8a7302f20ae3fc02c5e0
+ 132d4755cf7f9dbffddc8a7302f20ae3fc02c5e0 HID: Bump maximum report size to 16384
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/38bed52bfea2cbb86d1a98049f7fe273d1472b61
+ 38bed52bfea2cbb86d1a98049f7fe273d1472b61 HID: core: Handle HOST bus type when announcing devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ee26625208d48eb44c32d22d51b9d5b6729f2be7
+ ee26625208d48eb44c32d22d51b9d5b6729f2be7 HID: add HOST vendor/device IDs for Apple MTP devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4edd6ab4d2f7cc3fa14539e6141bc893e0550200
+ 4edd6ab4d2f7cc3fa14539e6141bc893e0550200 HID: add device IDs for Apple SPI HID devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c2d7a98492bd4ad916b37cd699bfff398c9208cd
+ c2d7a98492bd4ad916b37cd699bfff398c9208cd wifi: brcmfmac: Match complete firmware capability names
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1f73817725c1c38ace48152d28b57362f6493ecd
+ 1f73817725c1c38ace48152d28b57362f6493ecd [brcmfmac] Clean up and common interface creation handling
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6a95d0d682c7b6b10f786964536e0f7c4934f653
+ 6a95d0d682c7b6b10f786964536e0f7c4934f653 [brcmfmac] Support bandwidth caps for all bands
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7e3e882e86ea3957356f170c62791767977c89f4
+ 7e3e882e86ea3957356f170c62791767977c89f4 [brcmfmac] Add support for more rate info in station dumps
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b78bffb0b17654ccb63fe1b473874209992752f1
+ b78bffb0b17654ccb63fe1b473874209992752f1 [brcmfmac] Set chanspec during join.
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a9834be1735ec1a3c3018999653d3890a2ee8e56
+ a9834be1735ec1a3c3018999653d3890a2ee8e56 [brcmfmac] Add support for more auth suites in roaming offload
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cf0b0bd86bace84e74178fb9be6dc54ddce7505a
+ cf0b0bd86bace84e74178fb9be6dc54ddce7505a [brcmfmac] Let feature attachment fail, and fail if we can't handle the interface versions we find.
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3052814ea18707dc0e1b6ecf7d0a20c4c64948ee
+ 3052814ea18707dc0e1b6ecf7d0a20c4c64948ee [brcmfmac] Support new join parameter structure versions
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d55b4cd2f86a2b26d220fca714554c0bd37f2c8e
+ d55b4cd2f86a2b26d220fca714554c0bd37f2c8e [brcmfmac] Structurize scan parameter handling
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d4cd918a2e90d6f0aae028867d5b052aec805e88
+ d4cd918a2e90d6f0aae028867d5b052aec805e88 [brcmfmac] Structurize PNF scan and add support for latest version
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/422f1e9800b218163a3a70bbefbfa9f03dcc8a96
+ 422f1e9800b218163a3a70bbefbfa9f03dcc8a96 fixup! define missing event message extension
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/db3f3bbcf9f8ae72d55885b8e7bd50462f063b7d
+ db3f3bbcf9f8ae72d55885b8e7bd50462f063b7d fixup! fix FWIL definition to use SSID length constant
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/baabbf8dc8ece6a8c8b0c994f844d5e1e98a5884
+ baabbf8dc8ece6a8c8b0c994f844d5e1e98a5884 [brcmfmac] Fix regulatory domain handling to reset bands properly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f4c1dfa57815112120ee427d7410fc1685bcb6cb
+ f4c1dfa57815112120ee427d7410fc1685bcb6cb [brcmfmac] Add support for 6G bands and HE
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3722b007efa2620755a39d76c3c81726f312815f
+ 3722b007efa2620755a39d76c3c81726f312815f [brcmfmac] Support high power/low power/etc scan flags
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c2c75ab66653eb1a6a561dc80bd3804633798f05
+ c2c75ab66653eb1a6a561dc80bd3804633798f05 [brcmfmac] Support GCMP cipher suite, used by WPA3.
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0bec3bb8366533183b7087f73b2f49a95e941766
+ 0bec3bb8366533183b7087f73b2f49a95e941766 [brcmfmac] Compute number of available antennas and set it in wiphy structure.
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2f4cdfc7fa0427355993ea6844eaeae91edfa145
+ 2f4cdfc7fa0427355993ea6844eaeae91edfa145 [brcmfmac] Dynamically configure VHT settings to match firmware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0a991fd2a2d20cefd1de95ed8a7546147893a595
+ 0a991fd2a2d20cefd1de95ed8a7546147893a595 [brcmfmac] Add support for encoding/decoding 6g chanspecs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d2e06d3ded9455cfc3ef7bf0f1b6f8d18024a083
+ d2e06d3ded9455cfc3ef7bf0f1b6f8d18024a083 [brcmfmac] Finish firmware mem map, fix heap start calculation bug.
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/83d7a08093590bd68cb9d5d367ed76fa3a79c364
+ 83d7a08093590bd68cb9d5d367ed76fa3a79c364 brcmfmac: Fix AP mode
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/79cf34450ad2c6a686d1a352e1f36014d0e1e149
+ 79cf34450ad2c6a686d1a352e1f36014d0e1e149 wifi: brcmfmac: Add BCM4388 support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/634d2736543e422b06bcd7fe8313069ead80ac14
+ 634d2736543e422b06bcd7fe8313069ead80ac14 wifi: brcmfmac: Extend brcmf_wsec_pmk_le
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fbff4b9da0f898fee5faec18e604843d39983871
+ fbff4b9da0f898fee5faec18e604843d39983871 wifi: brcmfmac: Support bss_info up to v112
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fdd5feb28e7ed696775202967a478c14cd9d873d
+ fdd5feb28e7ed696775202967a478c14cd9d873d wifi: brcmfmac: Implement event_msgs_ext
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f6de5695b7a6e5cdc0fe960e6c54be24fa5b2b66
+ f6de5695b7a6e5cdc0fe960e6c54be24fa5b2b66 wifi: brcmfmac: Add support for SCAN_V3
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2d0501b3207ef8bc900b34d6176d88e0aeadf80b
+ 2d0501b3207ef8bc900b34d6176d88e0aeadf80b wifi: brcmfmac: Mask all IRQs before starting firmware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a7a39afeeea36dbe1b53fe843f8c2879d92da60e
+ a7a39afeeea36dbe1b53fe843f8c2879d92da60e wifi: brcmfmac: Do not set reset vector when signatures are in use
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d9a6f9fe9dcd3147562d0d8bbd5c9a6475e3fc9a
+ d9a6f9fe9dcd3147562d0d8bbd5c9a6475e3fc9a wifi: brcmfmac: pcie: Initialize IRQs before firmware boot
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c22021b3442306f2a0e18f6f6e4771b7fb1898e1
+ c22021b3442306f2a0e18f6f6e4771b7fb1898e1 wifi: brcmfmac: pcie: Access pcie core registers via dedicated window
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fd8d847050205d3da5e6b322d042438f41fba484
+ fd8d847050205d3da5e6b322d042438f41fba484 wifi: brcmfmac: Handle watchdog properly in newer cores
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3ec7b2b726483676e430ec4dbee2f4eea46197f1
+ 3ec7b2b726483676e430ec4dbee2f4eea46197f1 wifi: brcmfmac: chip: ca7: Only disable D11 cores; handle an arbitrary number
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c5a07848c62b0b450256aa077975c9debcc3516a
+ c5a07848c62b0b450256aa077975c9debcc3516a wifi: brcmfmac: Increase bandlist size
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/65e07a17c1ff16b48e86da6876169898cf885acc
+ 65e07a17c1ff16b48e86da6876169898cf885acc wifi: brcmfmac: msgbuf: Increase RX ring sizes to 2048
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cadc99a41069c8cd76a2c7886ae5e845516847c6
+ cadc99a41069c8cd76a2c7886ae5e845516847c6 wifi: brcmfmac: Add support for firmware signatures
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0ec3886e6ea8cc5458d84d4ae8df271293213ea0
+ 0ec3886e6ea8cc5458d84d4ae8df271293213ea0 wifi: brcmfmac: Add support for SYSMEM corerev >= 12 & fix < 12
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bec0f19a3080c6c1f67f2b2f3bb71253592a2c5f
+ bec0f19a3080c6c1f67f2b2f3bb71253592a2c5f wifi: brcmfmac: Do not service msgbuf IRQs until ready in MSI mode
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/956b5b943199e2f27c81830595e10626549b4929
+ 956b5b943199e2f27c81830595e10626549b4929 wifi: brcmfmac: Shut up p2p unknown frame error
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fa0353305822f94876f0b826d8a3ad311b7c34ff
+ fa0353305822f94876f0b826d8a3ad311b7c34ff wifi: brcmfmac: Support exchanging power mailbox messages via commonring
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7dc841cab5784103db64dfba1b147592fdf281e2
+ 7dc841cab5784103db64dfba1b147592fdf281e2 wifi: brcmfmac: Implement the H2D/D2H mailbox data commonring messages
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a129a0973293e597329dec75d67f7c11b0d824b9
+ a129a0973293e597329dec75d67f7c11b0d824b9 wifi: brcmfmac: Add a new bus op for D2H mailbox message handling
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/297402cfc344586fd11e8fc597b9d79f8e8a3920
+ 297402cfc344586fd11e8fc597b9d79f8e8a3920 wifi: brcmfmac: Add newer msgbuf packet types up to 0x2e
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e550c19f6aa6ffb80cdb966e907e44d4aebdaef8
+ e550c19f6aa6ffb80cdb966e907e44d4aebdaef8 wifi: brcmfmac: Support v6+ flags and set host_cap properly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/77bfa8beffcbca4ad23524b05ba5526f8b7ed603
+ 77bfa8beffcbca4ad23524b05ba5526f8b7ed603 wifi: brcmfmac: Fix logic for deciding which doorbell registers to use
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3fcc7ef21fe6e91022390605e3aede69f3b813d0
+ 3fcc7ef21fe6e91022390605e3aede69f3b813d0 wifi: brcmfmac: Handle PCIe MSI properly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dd7bec5391860966b1c1d793127edc16e0968385
+ dd7bec5391860966b1c1d793127edc16e0968385 wifi: brcmfmac: Add missing shared area defines to pcie.c
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c968698359a56d04c2d96f127dba294e8b904e20
+ c968698359a56d04c2d96f127dba294e8b904e20 Revert "ASoC: tas2770: Drop dummy regulator"
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7c89b54f58f58b55d127d2b7a3df9c64a0b9b1f5
+ 7c89b54f58f58b55d127d2b7a3df9c64a0b9b1f5 ASoC: tas2770: Drop dummy regulator
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/31d56e3f62b07dba2fc09359ce48a97fd6df3365
+ 31d56e3f62b07dba2fc09359ce48a97fd6df3365 Revert "ASoC: tas2764: Drop dummy regulator use"
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1e124313bdd53d3eec386ac32604e059d9009827
+ 1e124313bdd53d3eec386ac32604e059d9009827 ASoC: tas2764: Drop dummy regulator use
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7148b4215db139409be7f4ba8d1413bb444a3bba
+ 7148b4215db139409be7f4ba8d1413bb444a3bba ASoC: tas2770: Initialise SDZ GPIO as low
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/816b1cc5ab0ab43040665ad903acdc1a35a4c221
+ 816b1cc5ab0ab43040665ad903acdc1a35a4c221 ASoC: tas2764: Initialise SDZ GPIO low
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b931871d93911a02ab3d8ab2c25090fb00c15347
+ b931871d93911a02ab3d8ab2c25090fb00c15347 dmaengine: apple-admac: Add M3 generation ADMACs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ae23976924ced9d97b3946c58f68e135a83f570b
+ ae23976924ced9d97b3946c58f68e135a83f570b dt-bindings: dma: apple,admac: Add M3 generation ADMACs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/90da127cd4c61ba403781c3f27e5994ff469a5b9
+ 90da127cd4c61ba403781c3f27e5994ff469a5b9 ASoC: macaudio: Add comments for M3 machines
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2dbd0f337c203f63ecb0bc755e3bb64de1f8ed22
+ 2dbd0f337c203f63ecb0bc755e3bb64de1f8ed22 fixup! ASoC: apple: Add macaudio machine driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1644ce611bdbaa72b2248cf5679228cb9598d128
+ 1644ce611bdbaa72b2248cf5679228cb9598d128 ASoC: macaudio: Use upstreamed bus keeper configuration mechanism
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/42174ab34886b763ce51ffd9e388dfe586d8f371
+ 42174ab34886b763ce51ffd9e388dfe586d8f371 ASoC: macaudio: Set long_name during probe()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e1b818441043973c54e8ef9c4d8fcce1acb42466
+ e1b818441043973c54e8ef9c4d8fcce1acb42466 fixup! ASoC: apple: Add macaudio machine driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a73746c9cf4bdc90999e7b9d92a1a9c6c30a7380
+ a73746c9cf4bdc90999e7b9d92a1a9c6c30a7380 READ COMMIT MESSAGE! macaudio: Enable second round of models
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/805e1faac7f9debe878225f5e0e82628a675d792
+ 805e1faac7f9debe878225f5e0e82628a675d792 READ COMMIT MESSAGE! macaudio: Enable first round of models
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fe8767bb629b7585881734ce3bef5c7f9257f2b2
+ fe8767bb629b7585881734ce3bef5c7f9257f2b2 ALSA: Support nonatomic dmaengine PCMs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/adfdcddca445cffc2d02828430563a39ada527b1
+ adfdcddca445cffc2d02828430563a39ada527b1 macaudio: Fix missing kconfig requirement
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bae75d58a53dda858c95586f77df47a68434c906
+ bae75d58a53dda858c95586f77df47a68434c906 macaudio: Disable j313 and j274
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0466105f94708b2b52c370f829f18628064da28b
+ 0466105f94708b2b52c370f829f18628064da28b ASoC: apple: mca: Add delay after configuring clock
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f6d786c7c9d93df8c06158273e7ee046b03101ed
+ f6d786c7c9d93df8c06158273e7ee046b03101ed macaudio: Avoid matches against cs42l84's controls
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b935bf15b1318bee55fb12ba44c7d41a4c878978
+ b935bf15b1318bee55fb12ba44c7d41a4c878978 macaudio: Fix CHECK return condition checking
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/305e0a8d1ab90eb9a2c32375355d61010fa5a0e8
+ 305e0a8d1ab90eb9a2c32375355d61010fa5a0e8 macaudio: Sync all gains with macOS
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e29279fafbc064d37622648e66757ed7aa1a1dee
+ e29279fafbc064d37622648e66757ed7aa1a1dee macaudio: Turn please_blow_up_my_speakers into an int
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cb6e28b0495cd330ba993485fcd88de832873da7
+ cb6e28b0495cd330ba993485fcd88de832873da7 macaudio: Change device ID form Jxxx to AppleJxxx
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f630e0de34ec9547c199c631c33b3e99a044fb9f
+ f630e0de34ec9547c199c631c33b3e99a044fb9f macaudio: Set the card name explicitly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/51b61aec141f1b449d55aedfd9e4851245c30513
+ 51b61aec141f1b449d55aedfd9e4851245c30513 macaudio: Officially enable j313 speakers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8713509005a26bc2c3f10acdaea9b29d92a6d1b8
+ 8713509005a26bc2c3f10acdaea9b29d92a6d1b8 macaudio: Skip speaker sense PCM if no sense or no speakers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d98351ff25a896063b62f5972baa6dad451484ef
+ d98351ff25a896063b62f5972baa6dad451484ef macaudio: Remove -3dB safety pad from j313
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a1f662abf1c4064d24e0dc942ab92e864660358f
+ a1f662abf1c4064d24e0dc942ab92e864660358f macaudio: Rework platform config & add all remaining platforms
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dae59330f404cabf8889463f4d54c4f1e903ad54
+ dae59330f404cabf8889463f4d54c4f1e903ad54 ALSA: dmaengine: Always terminate DMA when a PCM is closed
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/74fe202ce5a22295c1fcaa0cb5934f260938c8af
+ 74fe202ce5a22295c1fcaa0cb5934f260938c8af macaudio: Use an explicit mutex for the speaker volume lock
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/623784b09a5e43bbfbd99961ef2a94f89ace6032
+ 623784b09a5e43bbfbd99961ef2a94f89ace6032 ASoC: tas2770: Add SDZ regulator
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/eba11fbd6a01b07603e515d175faaba59408b5bd
+ eba11fbd6a01b07603e515d175faaba59408b5bd ASoC: tas2764: Add SDZ regulator
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/89f771f7e8940f480164fe389500e6f5ebc885ab
+ 89f771f7e8940f480164fe389500e6f5ebc885ab macaudio: Disable debug
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/91660190d5bb5e3f3f98a049d74d83afbb3d98d6
+ 91660190d5bb5e3f3f98a049d74d83afbb3d98d6 macaudio: Use the same volume limit for all amps
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/812e315247bb5504b2bc4a47d248fa42099ea818
+ 812e315247bb5504b2bc4a47d248fa42099ea818 macaudio: Initialize speaker lock properly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/adfd8bc696e8b4f65e3ef4465ac30ea76eba6026
+ adfd8bc696e8b4f65e3ef4465ac30ea76eba6026 macaudio: Enable VSENSE switches
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8590fd4ca12110dd5dccbfe26d58154ce0a4924b
+ 8590fd4ca12110dd5dccbfe26d58154ce0a4924b macaudio: Allow DT enabled speakers and gate them off in the driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a8a1ea1954e8bf4cd086fb5449099c40ca585c85
+ a8a1ea1954e8bf4cd086fb5449099c40ca585c85 macaudio: Add a getter for the interlock
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/823c017320f2b8c89b8abe36f5fb14af27639755
+ 823c017320f2b8c89b8abe36f5fb14af27639755 alsa: pcm: Remove the qos request only if active
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0e84b5d14179af90d63c4436ea6d94ccd64bea5e
+ 0e84b5d14179af90d63c4436ea6d94ccd64bea5e macaudio: speaker volume safety interlocks
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6207138136bae12bdbbc092d086cbef6af295f79
+ 6207138136bae12bdbbc092d086cbef6af295f79 ASoC: ops: Export snd_soc_control_matches()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/021fd7ba824cceb88385931b5c2c2d15a37d9061
+ 021fd7ba824cceb88385931b5c2c2d15a37d9061 ASoC: macaudio: Sense improvements
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b32b5a44f888c91be7ae6b455c1f051106da0045
+ b32b5a44f888c91be7ae6b455c1f051106da0045 ASoC: macaudio: Fix PD link double-frees?
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d401aa96526160fca5f4dcc793b519a5cccdc508
+ d401aa96526160fca5f4dcc793b519a5cccdc508 ASoC: macaudio: Do not disable ISENSE/VSENSE switches on j314
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0157e2586844e0683663acafffa2a5bf1db88b8f
+ 0157e2586844e0683663acafffa2a5bf1db88b8f ASoC: macaudio: Add 'Speakers Up Indicator' control
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/91f750bd1bff19a129c477cd024cbd136f001062
+ 91f750bd1bff19a129c477cd024cbd136f001062 ASoC: macaudio: Remove stale 'speaker_nchans' fields
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3330e8f166991ce1c360c5b240daaea380ef2f33
+ 3330e8f166991ce1c360c5b240daaea380ef2f33 ASoC: macaudio: Tune constraining of FEs, add BCLK
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/465a5d6c6884e9a25005635bc2e55f87f2ac5c87
+ 465a5d6c6884e9a25005635bc2e55f87f2ac5c87 NOT UPSTREAMABLE: ASoC: tas2764: Redo I/V sense logic
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a52dfdacaf574a8dc6b970b66f87467852bd86b7
+ a52dfdacaf574a8dc6b970b66f87467852bd86b7 ASoC: macaudio: Do not constrain sense PCM
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/45d8ff7bff633f8ed338af45582a8177ef273f75
+ 45d8ff7bff633f8ed338af45582a8177ef273f75 ASoC: macaudio: Tweak "no audio route" message
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0dc28922d5482ec52d100b34e4c1266e4e124a3b
+ 0dc28922d5482ec52d100b34e4c1266e4e124a3b ASoC: macaudio: Start speaker sense capture support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/237172b0225465fd8e9248b93020293133ebf9e0
+ 237172b0225465fd8e9248b93020293133ebf9e0 ASoC: macaudio: Tune DT parsing error messages
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f904c0aa8478b26b23b9320bc01b274d0f616987
+ f904c0aa8478b26b23b9320bc01b274d0f616987 ASoC: macaudio: Condition selecting NCO driver on COMMON_CLK
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7258e4970f89a6477ecb1b6a32ac8ceb68cbe5b3
+ 7258e4970f89a6477ecb1b6a32ac8ceb68cbe5b3 ALSA: control: Add kcontrol callbacks for lock/unlock
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8946fefaf67700a706e2ba41140d99f45d24cdd2
+ 8946fefaf67700a706e2ba41140d99f45d24cdd2 ASoC: macaudio: alias j415 kcontrols to j314
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8239444d5032c62feabe516415c42e2fcf5d4a15
+ 8239444d5032c62feabe516415c42e2fcf5d4a15 ASoC: cs42l42: Set a faster digital ramp-up rate
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/990652213698d419967ae0fd5069c5a5e9fc4600
+ 990652213698d419967ae0fd5069c5a5e9fc4600 ASoC: macaudio: constrain frontend channel counts
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b0d36876d8c5b86b41f626ee504daae066d50293
+ b0d36876d8c5b86b41f626ee504daae066d50293 ASoC: macaudio: Add initial j313 fixup_controls
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6be3403645d15f4bb3ce2c0ba43b52de1264fdaa
+ 6be3403645d15f4bb3ce2c0ba43b52de1264fdaa ASoC: macaudio: Improve message on opening of unrouted PCM devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d1ae77363d57670680fea1fce1eac94baeb9aec7
+ d1ae77363d57670680fea1fce1eac94baeb9aec7 ASoC: macaudio: Alias f413 fixups to j314
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/939f820fdbc1716eb2bc7faf56d3ca3606bd4e6b
+ 939f820fdbc1716eb2bc7faf56d3ca3606bd4e6b ASoC: macaudio: Gate off experimental platforms
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7d2fe239007f1fd7eec328b7da364db882f1b221
+ 7d2fe239007f1fd7eec328b7da364db882f1b221 ASoC: macaudio: s/void_warranty/please_blow_up_my_speakers/
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7a35f73affc4c71c121f07b04e8c071d8279fcb9
+ 7a35f73affc4c71c121f07b04e8c071d8279fcb9 ASoC: macaudio: s/Freq/Frequency/ in TAS2764 control
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fa6354ef36378ac87444365ce0c1682e88afb131
+ fa6354ef36378ac87444365ce0c1682e88afb131 ASoC: macaudio: Drop the 'inverse jack' speaker stuff
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/22f16105a59b8c32b55a749fbfbacdcb00f3c560
+ 22f16105a59b8c32b55a749fbfbacdcb00f3c560 ASoC: macaudio: Rename ALSA driver to simple 'macaudio'
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e49f9baae516ad1933c0d0a9af9a5550de8c1934
+ e49f9baae516ad1933c0d0a9af9a5550de8c1934 ASoC: macaudio: Add j493 fixup_controls
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/be6a1641fd09f23d014dc8e79e3b76dac092b36d
+ be6a1641fd09f23d014dc8e79e3b76dac092b36d ASoC: macaudio: Add j375 fixup_controls
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c446741f2381d2013e1baf7e0c703ad6b3535ceb
+ c446741f2381d2013e1baf7e0c703ad6b3535ceb ASoC: macaudio: Fix headset routes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0d3cc3eabb6d0e2cce8a77f23a300333f3611739
+ 0d3cc3eabb6d0e2cce8a77f23a300333f3611739 ASoC: cs42l42: Do not advertise sample bit symmetry
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/72854c1cf88b0942d653247cb1b566b834b703b9
+ 72854c1cf88b0942d653247cb1b566b834b703b9 ASoC: cs42l42: Fix typo
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7ee7d2784622ae51ede3e1a16eaff5fbe2fac001
+ 7ee7d2784622ae51ede3e1a16eaff5fbe2fac001 ASoC: apple: Add macaudio machine driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8829ab15e0b3fda810b2ac4c90a2b6b976640f27
+ 8829ab15e0b3fda810b2ac4c90a2b6b976640f27 dt-bindings: sound: Add Apple Macs sound peripherals
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/21c5637b1813734447fa8d3c70d9978e689b5557
+ 21c5637b1813734447fa8d3c70d9978e689b5557 ASoC: card: Let 'fixup_controls' return errors
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/74420a7bb6677f044912a86956c991531d055b0a
+ 74420a7bb6677f044912a86956c991531d055b0a ASoC: ops: Introduce 'soc_set_enum_kctl'
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/17cb60453f61163e4ab07b67fd0e0cc0a0d9a80f
+ 17cb60453f61163e4ab07b67fd0e0cc0a0d9a80f ASoC: ops: Introduce 'snd_soc_deactivate_kctl'
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3bfffa884ab7f34c42cd67b1933da061b7943443
+ 3bfffa884ab7f34c42cd67b1933da061b7943443 ASoC: ops: Accept patterns in snd_soc_limit_volume
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/320a1587a1ebf8966f3164b3280b371bf6787c57
+ 320a1587a1ebf8966f3164b3280b371bf6787c57 ASoC: ops: Move guts out of snd_soc_limit_volume
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3c636444449e24bb28e1656ef26c63c190c2efca
+ 3c636444449e24bb28e1656ef26c63c190c2efca nvme: apple: add t8132 (M4) ANS2 NVMe support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/35d72a072582cabed1f7f011341a168122699e7a
+ 35d72a072582cabed1f7f011341a168122699e7a apple-nvme: defer cache flushes by a specified amount
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8fa762c0483ac3ff8dd83f272226c1640bd0866c
+ 8fa762c0483ac3ff8dd83f272226c1640bd0866c drm: fb-helper: Add preferred_format to allow more formats
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a82367f6ebe37d88d31d9a0d59b3b21d87a35ae6
+ a82367f6ebe37d88d31d9a0d59b3b21d87a35ae6 arm64: configs: asahi: Add ethernet card drivers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/aac95215dffce976e2bb6cc1420822459f8001b9
+ aac95215dffce976e2bb6cc1420822459f8001b9 arm64: configs: asahi: Add CONFIG_VIDEO_APPLE_MSR
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8fa73ca0dd1ea06e4818e3428de44cc215eed103
+ 8fa73ca0dd1ea06e4818e3428de44cc215eed103 arm64: Apply existing Apple Silicon CPU workarounds to newer CPUs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/40511be9e2e39cbc98b26aeb9d3c7686f552ae00
+ 40511be9e2e39cbc98b26aeb9d3c7686f552ae00 arm64: Add CPU part numbers for newer Apple Silicon CPUs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7fc987b448a0b7ff8e7e1f1c9e5e44227e58baa0
+ 7fc987b448a0b7ff8e7e1f1c9e5e44227e58baa0 pinctrl: apple: Add t8140-pinctrl support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f355e6ab7c85b8f5b6f05638898f2dd572311117
+ f355e6ab7c85b8f5b6f05638898f2dd572311117 amend! arm64: configs: asahi: Add new configs for v7.1/v7.2
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/248c7f03696cf1d1dfccfc09c965c358591652ab
+ 248c7f03696cf1d1dfccfc09c965c358591652ab fixup! pmdomain: apple: Add PMP reporting interface
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e1f818c32333be8673d17480947daa76737b065b
+ e1f818c32333be8673d17480947daa76737b065b arm64: configs: asahi: Add new configs for v7.1/v7.2
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3edb674c5c66c6de4e73a3581293471364bb70b7
+ 3edb674c5c66c6de4e73a3581293471364bb70b7 pmdomain: add pmp-report offsets for t6030,t8122
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c0957e3498c33bca6b3bd87667c96bf24309361c
+ c0957e3498c33bca6b3bd87667c96bf24309361c pmdomain: apple: Add missing spin_lock_init
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b80fae8cd41351392e81ae12fafa9c1dd38c4c2a
+ b80fae8cd41351392e81ae12fafa9c1dd38c4c2a arm64: configs: asahi: Add new configs for v7.1
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/023b55eb4e3a9fe0b3dcb4ebe65001c6dff4f3b3
+ 023b55eb4e3a9fe0b3dcb4ebe65001c6dff4f3b3 arm64: configs: asahi: Add new configs for v6.19
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ed182f8dca9dbb5857bb170d5ce66c37aadf964f
+ ed182f8dca9dbb5857bb170d5ce66c37aadf964f pmdomain: apple: Add PMP reporting interface
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2d7e82b1f84a2bf63aba8ec2b73d2e3d7d83df93
+ 2d7e82b1f84a2bf63aba8ec2b73d2e3d7d83df93 power: hibernate: Disable hibernation on Apple Silicon
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/423a4aab8a7e1b99dec66b632d0f8f58127e36db
+ 423a4aab8a7e1b99dec66b632d0f8f58127e36db arm64: configs: Add asahi.config fragment
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4b73de96cc0a22d562bf3c793901ca23088f0777
+ 4b73de96cc0a22d562bf3c793901ca23088f0777 arm64: Increase kernel stack size to 32K
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/74982687f5bdbeec43271c52f976cad4a0e7f905
+ 74982687f5bdbeec43271c52f976cad4a0e7f905 drm/simpledrm: Set DMA and coherency mask
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fa8963a931a35db0f79eef876b28f12e4cc646da
+ fa8963a931a35db0f79eef876b28f12e4cc646da soc: apple: apple-pmgr-pwrstate: Mark on-at-boot PDs as wakeup
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0c4f8508607841133e4182b5d174af61f19f6b4f
+ 0c4f8508607841133e4182b5d174af61f19f6b4f firmware_loader: Add /lib/firmware/vendor path
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/26ef39e99f35eab433d9fdeffe7775557dd2e6b2
+ 26ef39e99f35eab433d9fdeffe7775557dd2e6b2 mmc: sdhci-pci: Support setting CD debounce delay
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d0e42088a4014dc100058d697e2acf410e7876ce
+ d0e42088a4014dc100058d697e2acf410e7876ce mmc: sdhci-pci: Support external CD GPIO on all OF systems
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a00abf83664b363ccef2de4b50c9d4df82d270de
+ a00abf83664b363ccef2de4b50c9d4df82d270de tty: serial: samsung_tty: Mark as wakeup_path on no_console_suspend
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ce32eb57b4b21f355213357724eb97ee7ff8cf1b
+ ce32eb57b4b21f355213357724eb97ee7ff8cf1b tty: serial: samsung_tty: Support runtime PM
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e9f323eda7afb07ca5dd22071dafda5e2113a839
+ e9f323eda7afb07ca5dd22071dafda5e2113a839 iommu: apple-dart: Handle remapping for locked DARTS
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4e54aa98f75f5a9c489b625a34f536b1a80a5ed5
+ 4e54aa98f75f5a9c489b625a34f536b1a80a5ed5 iommu: apple-dart: Use remap feature
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3e3be59a2236ab776b4764e6c013b614cf12a7a5
+ 3e3be59a2236ab776b4764e6c013b614cf12a7a5 iommu: apple-dart: Mark DART as deferred flush capable
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0b8514f70a5f1fa579fee7c38fbeba426f8105bc
+ 0b8514f70a5f1fa579fee7c38fbeba426f8105bc iommu: apple-dart: Reset hardware when setting up translations
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4a4f599fed5c46d12fe4138eaed100539ad373ed
+ 4a4f599fed5c46d12fe4138eaed100539ad373ed iommu: apple-dart: Revert separate iommu_ops for locked/bypass DARTs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f529641fdd852af31acb5add8fcf7101a921845b
+ f529641fdd852af31acb5add8fcf7101a921845b iommu: apple-dart: Disallow identity domains for locked DARTs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/973299d6de9b0375d192e0048d403fd3e5b8a22e
+ 973299d6de9b0375d192e0048d403fd3e5b8a22e iommu: apple-dart: Support combinations of locked and unlocked DARTs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1efcc985bc9e000f324ea57ac715d300790f8775
+ 1efcc985bc9e000f324ea57ac715d300790f8775 iommu/dart: Support locked DARTs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dc2a16c6936e0d92691c0a0b3d9b54c34e2a5175
+ dc2a16c6936e0d92691c0a0b3d9b54c34e2a5175 iommu/dart: Add iommu_ops for locked DARTs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f51efadc21469aab7227715a8b3b80bd89dd74e3
+ f51efadc21469aab7227715a8b3b80bd89dd74e3 iommu/dart: Track if the DART is locked
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ea8a261003bbf31618cfaed98a0e6db686577e53
+ ea8a261003bbf31618cfaed98a0e6db686577e53 iommu/dart: Use virtual memory ttbr entries in apple_dart_cfg
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3bc896161272019c39b820cf1b01807fb58e09df
+ 3bc896161272019c39b820cf1b01807fb58e09df iommu/dart: Use separate iommu_ops for DARTs w/o bypass
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/524ad9b522771c1526af2820b9af98559f05205e
+ 524ad9b522771c1526af2820b9af98559f05205e iommu: Handle translated device firmware mappings
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9a91ea0185ca5b9f61da198b1d27de0c0bff8524
+ 9a91ea0185ca5b9f61da198b1d27de0c0bff8524 iommu: Rename iommu_create_device_direct_mappings()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7f3480fe6e3c093b050a7f83bb424334da2a05a4
+ 7f3480fe6e3c093b050a7f83bb424334da2a05a4 iommu: Parse translated reserved regions
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0998527311a68965f3778a6fa78cf632c83e340f
+ 0998527311a68965f3778a6fa78cf632c83e340f iommu: Add IOMMU_RESV_TRANSLATED for non 1:1 mapped reserved regions
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d81ad4fa12e7db5fbb13178e463f8f4f22253558
+ d81ad4fa12e7db5fbb13178e463f8f4f22253558 DROP_v7.4: iommu: apple-dart: Support legacy "apple,dma-range" property
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/94ea8c42c7a929bb587e6f73ac01bf07cf9a174a
+ 94ea8c42c7a929bb587e6f73ac01bf07cf9a174a iommu: apple-dart: Support specifying the DMA aperture in the DT
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d9f26213e0b879fdc069a441f66f60aa7ebfbdac
+ d9f26213e0b879fdc069a441f66f60aa7ebfbdac iommu: apple-dart: Enable runtime PM
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e3438f2029b0ac8d2c6860407ffe3ece74dc1738
+ e3438f2029b0ac8d2c6860407ffe3ece74dc1738 iommu: apple-dart: Link to consumers with blanket RPM_ACTIVE
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9986ef49399921ffbe2b309ad11eaf3732085057
+ 9986ef49399921ffbe2b309ad11eaf3732085057 iommu: apple-dart: Power on device when handling IRQs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ac5b0ff52fbd7a58319ae863aef1eeca394b7c60
+ ac5b0ff52fbd7a58319ae863aef1eeca394b7c60 arm64: Kconfig: Select HAVE_SHARED_GPIOS for Apple Silicon
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bc3fe2b4ecfc8cf9e06e5f87402ac579c8f032fa
+ bc3fe2b4ecfc8cf9e06e5f87402ac579c8f032fa soc: apple: tunable: Allow passing NULL to tunable_apply
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2eb7a5f7b27c551f9dbe9126a41f004129bbd972
+ 2eb7a5f7b27c551f9dbe9126a41f004129bbd972 soc: apple: rtkit: Pass 0 as size for a NULL crashlog buffer
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/41c5045c716c1ebda6498df3b7355ae612b9fdf0
+ 41c5045c716c1ebda6498df3b7355ae612b9fdf0 soc: apple: rtkit: Use scope-based cleanup in apple_rtkit_crashlog_rx()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d6038932187d7e8b87ae325e6ed4977e347256e1
+ d6038932187d7e8b87ae325e6ed4977e347256e1 cpuidle-apple: load on M3 / Pro / Max / Ultra
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5800406eb842141a73905819a6d5cc37c9a92c42
+ 5800406eb842141a73905819a6d5cc37c9a92c42 cpuidle-apple: only load on machines where it is known to be needed
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9b5c82096e0cae3295ef23c03635f25ff9cf7c53
+ 9b5c82096e0cae3295ef23c03635f25ff9cf7c53 cpuidle: apple: Add Apple SoC cpuidle driver
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/eab669d3299d1af1fd7c1523beddaca32019fb03
+ eab669d3299d1af1fd7c1523beddaca32019fb03 soc: apple: pmgr: Add externally-clocked property
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/15b00131cb823c1e1842181c06aa8c55dbe693dc
+ 15b00131cb823c1e1842181c06aa8c55dbe693dc soc: apple: pmgr: Add force-disable/force-reset
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8e0974bd887ed8af94cf13b37daf109dcf1cc1cf
+ 8e0974bd887ed8af94cf13b37daf109dcf1cc1cf dt-bindings: power: apple,pmgr-pwrstate: Add force-{disable,reset}
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b8c5a10c06ad1abe0217748789891c63a7308a9b
+ b8c5a10c06ad1abe0217748789891c63a7308a9b soc: apple: rtkit: Add devm_apple_rtkit_free()
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/eeaedbdf72c9411e32a1ce07d94c514033af1091
+ eeaedbdf72c9411e32a1ce07d94c514033af1091 Revert "dt-bindings: spmi: apple,spmi: Add t8122-spmi compatible"
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fa05160a7effb9e1907a3150926b536d2fd48a6e
+ fa05160a7effb9e1907a3150926b536d2fd48a6e arm64: dts: apple: t6031: add msr nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d2fdb6df1c0f0d448b3c5072ec68abe35804cb4a
+ d2fdb6df1c0f0d448b3c5072ec68abe35804cb4a arm64: dts: apple: t6030: add msr node
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b46f6fda015261a6ed5caef8de8c4ffaf9116498
+ b46f6fda015261a6ed5caef8de8c4ffaf9116498 arm64: dts: apple: t602x: add msr nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/32b7f96354fb7bb8ce0b03b9f5dfd94fbaab1128
+ 32b7f96354fb7bb8ce0b03b9f5dfd94fbaab1128 arm64: dts: apple: t600x: add msr nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/176bc2585bbb4894d6248170b5ec1caf8c51a5ae
+ 176bc2585bbb4894d6248170b5ec1caf8c51a5ae arm64: dts: apple: t8122: add msr nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6a2aa0de3a0e465d1bd8b47d0fd77936ca285b1e
+ 6a2aa0de3a0e465d1bd8b47d0fd77936ca285b1e arm64: dts: apple: t8112: add msr nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e16654324d9fae92b21868e7f4114471b363422b
+ e16654324d9fae92b21868e7f4114471b363422b arm64: dts: apple: t8103: add msr nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/94d7056891168adbf94f70553e8a4966846000f5
+ 94d7056891168adbf94f70553e8a4966846000f5 arm64: dts: apple: t8112: PMP might poke into ane related bits
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7b114ac3c88b5767b0d315db0ecc2507ccbe7828
+ 7b114ac3c88b5767b0d315db0ecc2507ccbe7828 arm64: dts: apple: t8142-j815: Enable MTP based input
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/db9015e358cbc5d8e9426320cfeb154a7a5cde94
+ db9015e358cbc5d8e9426320cfeb154a7a5cde94 arm64: dts: apple: t8142-j813: Enable MTP based input
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f6045b2a94ded5fc150224f6bd270e9ffe60fcc3
+ f6045b2a94ded5fc150224f6bd270e9ffe60fcc3 arm64: dts: apple: t8142-j704: Enable MTP based input
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ff9ea87130535e49cdb7175bb55a05af82851401
+ ff9ea87130535e49cdb7175bb55a05af82851401 arm64: dts: apple: t8142: Add MTP device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4b789a6127941c5cf483363dd0ae1910c1759c98
+ 4b789a6127941c5cf483363dd0ae1910c1759c98 arm64: dts: apple: t8140-j700: Enable MTP device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/64ab0a92afcdfbe7da9746e219b54fd2ef0e2b41
+ 64ab0a92afcdfbe7da9746e219b54fd2ef0e2b41 arm64: dts: apple: t8140: Add MTP device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/83e95a2ff27bc45ba75494e0f4cc9b91168a60b6
+ 83e95a2ff27bc45ba75494e0f4cc9b91168a60b6 arm64: dts: apple: t604x-j614-j616: Enable MTP device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8d59c473a759666f3f9a351379b6df29691b2c5c
+ 8d59c473a759666f3f9a351379b6df29691b2c5c arm64: dts: apple: t604x: Add MTP device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3d871786e9a2d69fade950b3e51636f0c9116ac4
+ 3d871786e9a2d69fade950b3e51636f0c9116ac4 arm64: dts: apple: t8132-j715: Enable MTP based input
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/009d97fb6d72e33d373554ccae26f16728de9c3b
+ 009d97fb6d72e33d373554ccae26f16728de9c3b arm64: dts: apple: t8132-j713: Enable MTP based input
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dd7f5324cb6d59eb953bdc97957388a3bb968fb2
+ dd7f5324cb6d59eb953bdc97957388a3bb968fb2 arm64: dts: apple: t8132-j604: Enable MTP based input
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/41d7beba5ef81414ed2bc01985f9bf856209d200
+ 41d7beba5ef81414ed2bc01985f9bf856209d200 arm64: dts: apple: t8132: Add MTP support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f2fbc1fb2f814137f79a9ecb56c464afc50d0150
+ f2fbc1fb2f814137f79a9ecb56c464afc50d0150 arm64: dts: apple: t8132: Add usb/atcphy nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ecf33ecdf8ea964dddfbea7f8fa2e7835bd87371
+ ecf33ecdf8ea964dddfbea7f8fa2e7835bd87371 dt-bindings: usb: apple,dwc3: Add t8132-dwc3 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/29f3c6ecf43a42b5bdeae9c4bb8a18dbabfebf50
+ 29f3c6ecf43a42b5bdeae9c4bb8a18dbabfebf50 dt-bindings: phy: apple,atcphy: Add t8132-atcphy compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/286c5cc88617e5df9558acc460171e8858f09f95
+ 286c5cc88617e5df9558acc460171e8858f09f95 dt-bindings: usb: apple,dwc3: Add M3 compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1a9dba3ff812eb3a680c7eed6636752a66b2ce5c
+ 1a9dba3ff812eb3a680c7eed6636752a66b2ce5c dt-bindings: phy: atcphy: Add M3 series phys.
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ea51b223b1f4418d055905c997db7169427ea597
+ ea51b223b1f4418d055905c997db7169427ea597 arm64: dts: t604x-j*: add PCIe WiFi, Ethernet & SD reader nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/56a6164c2ecfb746899c9c52fc778116753b1301
+ 56a6164c2ecfb746899c9c52fc778116753b1301 arm64: dts: apple: t604x: Add PCIe device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4067b50f46684710ddb0a3d6ee8707e610c9c606
+ 4067b50f46684710ddb0a3d6ee8707e610c9c606 dt-bindings: pci: apple,pcie: Add apple,t6041-pcie compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2e4938efc364c5e657007d90e9ee3eba84f1cc8e
+ 2e4938efc364c5e657007d90e9ee3eba84f1cc8e arm64: dts: t8132-j*: add PCIe WiFi & SD reader nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2cd16e6158b8017db917f00461f7a2d7dde854de
+ 2cd16e6158b8017db917f00461f7a2d7dde854de arm64: dts: apple: t8132: Add PCIe device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/02047950574093a02358155f459a1ef7c70e7843
+ 02047950574093a02358155f459a1ef7c70e7843 dt-bindings: pci: apple,pcie: Add apple,t8132-pcie compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/241ec7c6c56160dd809a817737d76e52fd97c037
+ 241ec7c6c56160dd809a817737d76e52fd97c037 dt-bindings: iommu: apple,dart: Add t6041-dart compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/06384d20865967ab876217eec6691bb8a63badd8
+ 06384d20865967ab876217eec6691bb8a63badd8 dt-bindings: iommu: apple,dart: Add t8132-dart compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/24ec35b76673b1a36e92ae50151d37420dd12685
+ 24ec35b76673b1a36e92ae50151d37420dd12685 arm64: dts: apple: t8142: Add NVMe nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bdc14daa2713d43eecada23b33c3adad7008d222
+ bdc14daa2713d43eecada23b33c3adad7008d222 arm64: dts: apple: t604x: Add NVMe nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9fe9542cc6d8c4055bd3258b469d4d7a70880a18
+ 9fe9542cc6d8c4055bd3258b469d4d7a70880a18 arm64: dts: apple: t8140: Add NVMe nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/48bac494f7503a43af533d60fc443c7f93929ac6
+ 48bac494f7503a43af533d60fc443c7f93929ac6 arm64: dts: apple: t8132: Add NVMe nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4fd074d0e528b375815bed138741bcffb5105ed9
+ 4fd074d0e528b375815bed138741bcffb5105ed9 dt-bindings: iommu: apple,sart: Add t8142 compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4af85c070eebc29ecd7ac279a8b1d42df7f3ee22
+ 4af85c070eebc29ecd7ac279a8b1d42df7f3ee22 dt-bindings: iommu: apple,sart: Add t6041 compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d7b59e28f96e3d97b309220f5973e70d8fbeb9a6
+ d7b59e28f96e3d97b309220f5973e70d8fbeb9a6 dt-bindings: iommu: apple,sart: Add t8140 compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/663400639d8d19939ebe65274f524174e9aec8ea
+ 663400639d8d19939ebe65274f524174e9aec8ea dt-bindings: iommu: apple,sart: Add t8132 compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7960507e88c48ed4a498efe17eada4f9c751a048
+ 7960507e88c48ed4a498efe17eada4f9c751a048 dt-bindings: mailbox: apple,mailbox: Add t8142 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/62c0c2bd6c9533fdde88cdc2ba5d427811572579
+ 62c0c2bd6c9533fdde88cdc2ba5d427811572579 dt-bindings: mailbox: apple,mailbox: Add t6041 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/148ee2a6490b2109e38c973c55754bad03212284
+ 148ee2a6490b2109e38c973c55754bad03212284 dt-bindings: mailbox: apple,mailbox: Add t8140 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b6569be8b6a33fd77986be7a0854a76c76563a47
+ b6569be8b6a33fd77986be7a0854a76c76563a47 dt-bindings: mailbox: apple,mailbox: Add t8132 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/371c716ba49fcfb759c4fc0aab1002d5bc1a7552
+ 371c716ba49fcfb759c4fc0aab1002d5bc1a7552 dt-bindings: nvme: apple: Add apple,t8142-nvme-ans2 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1bf729a9bf50a874ec48461e89baa12cd1c1f17c
+ 1bf729a9bf50a874ec48461e89baa12cd1c1f17c dt-bindings: nvme: apple: Add apple,t6041-nvme-ans2 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2e5c217c9699c8e3bfb2856ead2954648084b14a
+ 2e5c217c9699c8e3bfb2856ead2954648084b14a dt-bindings: nvme: apple: Add apple,t8140-nvme-ans2 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f2b746e6fffeda0fffc20169bd2e4a109e637d6a
+ f2b746e6fffeda0fffc20169bd2e4a109e637d6a arm64: dts: apple: t8132: Fix ordering-related dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/44f2184b72e3dc0d7f72266db1b82db51fadbcd9
+ 44f2184b72e3dc0d7f72266db1b82db51fadbcd9 arm64: dts: apple: t8132: Fix line-length-related dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fb8faa70199611716fb73f2e14f4d74753c6ce14
+ fb8faa70199611716fb73f2e14f4d74753c6ce14 arm64: dts: apple: t8132: Fix blank-lines-related dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f7472b1e979128cb7a24b74fcd16249cc67097a6
+ f7472b1e979128cb7a24b74fcd16249cc67097a6 arm64: dts: apple: t8132: Fix indentation-related dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e50b1f7d0fcda61ea8b4e8a53031f51d79522550
+ e50b1f7d0fcda61ea8b4e8a53031f51d79522550 arm64: dts: apple: t603x,t8122: Increase "code" resource to firmware size
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/77b62bf06d42f5beb6f3eb239b7c2a6b6fae2141
+ 77b62bf06d42f5beb6f3eb239b7c2a6b6fae2141 arm64: dts: apple: t603x-j514-j516: Add panel nodes and use DCP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e072b6d740c19ba4b957d66b3f9a59136072c844
+ e072b6d740c19ba4b957d66b3f9a59136072c844 arm64: dts: apple: t6031: Add Display hardware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9fca207c11f801e1116a5ba3611b975fe01e85f8
+ 9fca207c11f801e1116a5ba3611b975fe01e85f8 arm64: dts: apple: Describe T6030 display hardware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8e378242dfbed62f558215ac40d50cfb3fbc99ef
+ 8e378242dfbed62f558215ac40d50cfb3fbc99ef arm64: dts: apple: t8122-jxxx: add panel nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/33e63947b5dbfc700994776bd03c046791492001
+ 33e63947b5dbfc700994776bd03c046791492001 arm64: dts: apple: t8122: add dcp nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a040f662e15db1033720ea7562f98b704902b48f
+ a040f662e15db1033720ea7562f98b704902b48f arm64: dts: apple: t603[124]: PMP support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d4ec14e76a19f796b4eae8ab3092b7337f28e0f8
+ d4ec14e76a19f796b4eae8ab3092b7337f28e0f8 arm64: dts: apple: t6030: PMP support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d9c088fd8b2d1aad8a697f06333b3021039f2057
+ d9c088fd8b2d1aad8a697f06333b3021039f2057 arm64: dts: apple: t8122: PMP support (broken)
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/cda24d71486cbc3c3413be506c01325570934f98
+ cda24d71486cbc3c3413be506c01325570934f98 WIP: arm64: dts: apple: Add broken usb4 aliases m1n1 compat
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d026f55a27ba8f3de20482bd2eac90da86b83477
+ d026f55a27ba8f3de20482bd2eac90da86b83477 arm64: dts: apple: t603x: Add acio nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/aabce281c529fc05aca6c416042cb791b4bf9ad0
+ aabce281c529fc05aca6c416042cb791b4bf9ad0 arm64: dts: apple: t8122: Add acio nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c34516acbdfaed1a3eebeff67360fc912d692520
+ c34516acbdfaed1a3eebeff67360fc912d692520 arm64: dts: apple: t602x: Specify aperture for USB4 NHIs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/09b3494504d6aca7843433947b0b565f54d51565
+ 09b3494504d6aca7843433947b0b565f54d51565 arm64: dts: apple: t60xx: Add USB4 ACIO and NHI
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/51b70ebbeccf4aaba61f143e9495e0b1ea471409
+ 51b70ebbeccf4aaba61f143e9495e0b1ea471409 arm64: dts: apple: t8112: Add USB4 ACIO and NHI
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2b048441aa1ad79b2ea1606cee1fe45237c0155c
+ 2b048441aa1ad79b2ea1606cee1fe45237c0155c arm64: dts: apple: t8103: Add USB4 ACIO and NHI
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d1d67f54a7e6533712f31d4f23cb850395005096
+ d1d67f54a7e6533712f31d4f23cb850395005096 arm64: dts: apple: t8112: Add apple,iomfb-surfaces to DCP nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3b92133793563b1b409409e33421d30a13ccceec
+ 3b92133793563b1b409409e33421d30a13ccceec arm64: dts: apple: t8103: Add apple,iomfb-surfaces to DCP nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ade05eeaa1a91ab38b2e3f0d1bbfe74e821d2524
+ ade05eeaa1a91ab38b2e3f0d1bbfe74e821d2524 arm64: dts: apple: t600x: Add apple,iomfb-surfaces to DCP nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5ffe0c11330eb9eaac961672b30f91bacbf9a244
+ 5ffe0c11330eb9eaac961672b30f91bacbf9a244 arm64: dts: apple: t602x: add apple,iomfb-surfaces to DCP nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f2b00f163ec45a7b5fb4d6561cda4903bb8e0652
+ f2b00f163ec45a7b5fb4d6561cda4903bb8e0652 arm64: dts: apple: t600x-j314-j316: Change Type-C port label
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0add9bf3b3f345cd388878aba6750dbe31c0f67d
+ 0add9bf3b3f345cd388878aba6750dbe31c0f67d arm64: dts: apple: t603x: Add usb/atcphy nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/92b75fc58c36570a1b40c10e4fb15f818de5f2da
+ 92b75fc58c36570a1b40c10e4fb15f818de5f2da arm64: dts: apple: t8122: Add usb/atcphy nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b2cb00099acafd701a5cc9ab367ede3ce082f14b
+ b2cb00099acafd701a5cc9ab367ede3ce082f14b arm64: dts: apple: t603x: Add ACE3 pd controllers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2d7552fe5385983a40648deda08157cf77e99e4f
+ 2d7552fe5385983a40648deda08157cf77e99e4f arm64: dts: apple: t603x: Add usb-related spmi controllers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/51b8824e22f32de2cec2e282d682d97963a2d4f5
+ 51b8824e22f32de2cec2e282d682d97963a2d4f5 arm64: dts: apple: t8122: Add ISP nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a1289967b889d791a642ec2417c2f1d195af1a20
+ a1289967b889d791a642ec2417c2f1d195af1a20 arm64: dts: apple: t6030: Add isp nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0df55a3dff9f00ebcb16a8d4c84bbffae461ab96
+ 0df55a3dff9f00ebcb16a8d4c84bbffae461ab96 arm64: dts: apple: t603x: Add aop/admac nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f47fa044726011d206cd3a19f9da8c0eacaf7fb0
+ f47fa044726011d206cd3a19f9da8c0eacaf7fb0 arm64: dts: apple: t8122: Add aop/admac nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5ccade0f2574cfa8718503ccff7ab21b7c2ac3f7
+ 5ccade0f2574cfa8718503ccff7ab21b7c2ac3f7 arm64: dts: apple: t6031: add avd nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/efbc10b6f1d458bef378fff2ec146cb46bbd0e73
+ efbc10b6f1d458bef378fff2ec146cb46bbd0e73 arm64: dts: apple: t6030: add avd nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c1ba3b71be17bcaa4a65ae73315bcd8891a196bd
+ c1ba3b71be17bcaa4a65ae73315bcd8891a196bd arm64: dts: apple: t602x: add avd nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ccc120ea76ff59b4033bee5acbf960de71828070
+ ccc120ea76ff59b4033bee5acbf960de71828070 arm64: dts: apple: t600x: add avd nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3939b7bc9fd1b6de1af3e2a862a7e4a4128c2bb9
+ 3939b7bc9fd1b6de1af3e2a862a7e4a4128c2bb9 arm64: dts: apple: t8122: add avd nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e321d5f3fc8fb57d8ca4de34178c0aad63031732
+ e321d5f3fc8fb57d8ca4de34178c0aad63031732 arm64: dts: apple: t8112: add avd nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7a5015921cc6951e0db0da63665cf28e772ddd77
+ 7a5015921cc6951e0db0da63665cf28e772ddd77 arm64: dts: apple: t8103: add avd nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fa29dc36de386feaf03e978e3111bab9a0272ed0
+ fa29dc36de386feaf03e978e3111bab9a0272ed0 dts: apple: t603x: Add t603{1,4} camera nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/615451ee2931d80a5bed18c28ec3aed7735e95fc
+ 615451ee2931d80a5bed18c28ec3aed7735e95fc arm64: dts: apple: t[603x,8122]: Add speaker/jack nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/93b852b9f7a9c828b02800c40aa7b8333732c29f
+ 93b852b9f7a9c828b02800c40aa7b8333732c29f arm64: dts: apple: t603x-g514-j516: Active MTP based input
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e5ba8d5dec7af0fde6f3b735e666d4f92ef92a63
+ e5ba8d5dec7af0fde6f3b735e666d4f92ef92a63 arm64: dts: apple: t6031: Add MTP device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ec33dad65fd66168d3b1bd7438e0c57dc0446280
+ ec33dad65fd66168d3b1bd7438e0c57dc0446280 arm64: dts: apple: t6030: Add MTP device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b3ed7c43371f16b1e03c9a53334b9db17ba6e854
+ b3ed7c43371f16b1e03c9a53334b9db17ba6e854 arm64: dts: apple: t8122: Add MTP device nodes to Macbook board files
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4bc50ae1cf7a4205bc7f6b52be487cb343aab1ff
+ 4bc50ae1cf7a4205bc7f6b52be487cb343aab1ff arm64: dts: apple: Add MTP DockChannel to M3 device tree
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/871bf863795f0c1bd16adf102c0eca8b67be9e29
+ 871bf863795f0c1bd16adf102c0eca8b67be9e29 arm64: dts: t603x-j514-j516: Add PCI power enable GPIOs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/62a645cb8ec84826a5449ad3d412e9855bb5df1e
+ 62a645cb8ec84826a5449ad3d412e9855bb5df1e arm64: dts: apple: t8122: Add PCI power enable GPIOs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/31fd62e2f250fbc3c5a95a7c98b0109f58124f54
+ 31fd62e2f250fbc3c5a95a7c98b0109f58124f54 arm64: dts: apple: t8112: Use new codec bus keeper config
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4bdeb2eaf54338c52ed4d5249277b43494fe63aa
+ 4bdeb2eaf54338c52ed4d5249277b43494fe63aa arm64: dts: apple: t8103: Use new codec bus keeper config
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dd2cdce09938cabe01e5af94e54a4da9bcd5cdf5
+ dd2cdce09938cabe01e5af94e54a4da9bcd5cdf5 arm64: dts: apple: t600x: Use new codec bus keeper configuration
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d018f8bc56e1aabd66d4e3710a91ef23b3c6a8d1
+ d018f8bc56e1aabd66d4e3710a91ef23b3c6a8d1 arm64: dts: apple: Add PMP nodes and hook up power reporting
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a2b82fcdcc5827db5c97d7e90c7f307e6f80e829
+ a2b82fcdcc5827db5c97d7e90c7f307e6f80e829 arm64: dts: apple: j[34]1[46]: Mark ps_atc3_common as always-on
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5d0d2551a769c67fc7ae938a10d77911461f4428
+ 5d0d2551a769c67fc7ae938a10d77911461f4428 arm64: dts: apple: Connect dcp and atc-phy for dp2hdmi on Macbook Pros
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9d854713f9a770f0c3c9d8e3deacaaf120408fee
+ 9d854713f9a770f0c3c9d8e3deacaaf120408fee arm64: dts: apple: t8112: Add ATC display crossbar devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a22a5f227c734ad309c40101d82486829775baaf
+ a22a5f227c734ad309c40101d82486829775baaf arm64: dts: apple: t8103: Add ATC display crossbar devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/82e18a97e44f3dc9d565355a49044c84808684ba
+ 82e18a97e44f3dc9d565355a49044c84808684ba arm64: dts: apple: t8112: Add "pm_setting" for smc_reboot
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2a38ecd26c661f6401382eb6e07a2908698235e6
+ 2a38ecd26c661f6401382eb6e07a2908698235e6 arm64: dts: apple: t8103: Add "pm_setting" for smc_reboot
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7a6623194b5561638ef972546637551b61fecabc
+ 7a6623194b5561638ef972546637551b61fecabc arm64: dts: apple: t600x: Add "pm_setting" for smc_reboot
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6dfe13f24ad4a27085d4d997bbd80464bf0570a8
+ 6dfe13f24ad4a27085d4d997bbd80464bf0570a8 arm64: dts: apple: t8112-j493: Enable AOP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fe527c2032920942e69acee5a182bee6e41f058a
+ fe527c2032920942e69acee5a182bee6e41f058a arm64: dts: apple: t8112-j415: Enable AOP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/63a034988466e73516981dcbe5b1a21d65efd791
+ 63a034988466e73516981dcbe5b1a21d65efd791 arm64: dts: apple: t8112-j413: Enable AOP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6f1a36e622e6359f7fdd9203f73508191603323a
+ 6f1a36e622e6359f7fdd9203f73508191603323a arm64: dts: apple: t8103-j45x: Enable AOP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bb35cb1dab979fdd6d00256d65f7e73c0f45682b
+ bb35cb1dab979fdd6d00256d65f7e73c0f45682b arm64: dts: apple: t8103-j313: Enable AOP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/80ad00bb643a8ba18a10e4f1033d476d10d08518
+ 80ad00bb643a8ba18a10e4f1033d476d10d08518 arm64: dts: apple: t8103-j293: Enable AOP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1d8d8d533735f7b0300368d4707cbc93669c0b6c
+ 1d8d8d533735f7b0300368d4707cbc93669c0b6c arm64: dts: apple: t600x-j314-j316: Enable AOP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3c5e0776273532aca8be8923177a621e0ec3e7f1
+ 3c5e0776273532aca8be8923177a621e0ec3e7f1 arm64: dts: apple: Add AOP audio identifiers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/682268cf72fabf955fefaee171bbedfdfb13dcc0
+ 682268cf72fabf955fefaee171bbedfdfb13dcc0 arm64: dts: apple: Add SEP device tree nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7f44f8194ea5b4b487b04b9534ef1213a331564a
+ 7f44f8194ea5b4b487b04b9534ef1213a331564a arm64: dts: apple: Add AOP and subdevices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dfcbf318c6ddfae88f40cdae44851f776bb01f16
+ dfcbf318c6ddfae88f40cdae44851f776bb01f16 arm64: dts: apple: t6022-j180d: Enable second HDMI port
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ce26c05192804a7010aab8c5561b897767e1a608
+ ce26c05192804a7010aab8c5561b897767e1a608 arm64: apple: t8112-j473: Enable sio explicitly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7a2d30adbdd544e0ca5bf88d91322abe8fb7def6
+ 7a2d30adbdd544e0ca5bf88d91322abe8fb7def6 arm64: apple: t8103-j274: Enable sio explicitly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d7c356fcd3be2b6fec614f2a51c036469b074a0a
+ d7c356fcd3be2b6fec614f2a51c036469b074a0a arm64: apple: t60x0/t60x1: Enable sio explicitly
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/649440a049bde6bf58a00993b48d401d5c427dce
+ 649440a049bde6bf58a00993b48d401d5c427dce arm64: apple: t60xx: Enable DP/HMI audio nodes on all devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/529c661a9e9ff02a5d16805ebb2621843b5bbe91
+ 529c661a9e9ff02a5d16805ebb2621843b5bbe91 arm64: apple: t602x: Add sio and dpaudio device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0ee1646fe6fa5e2a81da16c7af5353790ab75a50
+ 0ee1646fe6fa5e2a81da16c7af5353790ab75a50 arm64: apple: t600x: Add sio and dpaudio device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1728b661887acf985face5cd0bf8fa1d0f72a7b8
+ 1728b661887acf985face5cd0bf8fa1d0f72a7b8 arm64: apple: t600x: Move dart_sio* to dieX
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a2cb019abfb6ff48ff45a06200e647afe549feb1
+ a2cb019abfb6ff48ff45a06200e647afe549feb1 arm64: apple: t8112: Add SIO, DPA nodes; hook up to DCP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/033729832f7edc8d08057379076e6b9baf20e5d2
+ 033729832f7edc8d08057379076e6b9baf20e5d2 arm64: apple: t8103: Add SIO, DPA nodes; hook up to DCP
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fea77f9029eb45c77cd56118088be964dae98f0f
+ fea77f9029eb45c77cd56118088be964dae98f0f arm64: apple: t602x: pmgr: SIO: Add audio, spi and uart power-domains
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bfc7ea7b9e4b9567108bc43b3eaa225b9b35656c
+ bfc7ea7b9e4b9567108bc43b3eaa225b9b35656c arm64: apple: t600x: pmgr: SIO: Add audio, spi and uart power-domains
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/88d861fdc6adf23926853913a734bcf6cbe761e1
+ 88d861fdc6adf23926853913a734bcf6cbe761e1 arm64: apple: t8112-pmgr: SIO: Add audio, spi and uart power-domains
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/eb8c30b4d911c7788a8494eeff57f9ba93789dea
+ eb8c30b4d911c7788a8494eeff57f9ba93789dea arm64: apple: t8103-pmgr: SIO: Add audio, spi and uart power-domains
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7342c28d41a251b3a7660bd314e99a9524f3ef5d
+ 7342c28d41a251b3a7660bd314e99a9524f3ef5d arm64: dts: apple: Fill device node for dp2hdmi on Macbook Pros
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/796034b34db66b6b87f679b3d8e7c67acb801b2c
+ 796034b34db66b6b87f679b3d8e7c67acb801b2c arm64: dts: apple: t6022-{j180,j475}: Enable dcpext0/dptx-phy/dp2hdmi
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d50a40a84cdfd343125e1c98716a68b717ed6149
+ d50a40a84cdfd343125e1c98716a68b717ed6149 arm64: dts: apple: t6020-j474,t6021-j475: Enable dcpext0/dptx-phy/dp2hdmi
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3667777b926ff82ebf5b61969d4dc91ce91203fd
+ 3667777b926ff82ebf5b61969d4dc91ce91203fd arm64: dts: apple: t8112-j473: Enable dcpext0/dptx-phy/dp2hdmi
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e0de1824bfa809b358820b34b67620e483d7deb7
+ e0de1824bfa809b358820b34b67620e483d7deb7 arm64: dts: apple: t602x: Add device nodes for atc DP crossbar
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/47098274909ec03d061e83827edfd3baa161c3bd
+ 47098274909ec03d061e83827edfd3baa161c3bd arm64: dts: apple: t600x: Add device nodes for atc DP crossbar
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/740355929cc4076f907980cf94fdd8c7548df8eb
+ 740355929cc4076f907980cf94fdd8c7548df8eb arm64: dts: apple: t602x: Add lpdptx-phy node
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0dbaee6e12f4b2387b9b70b009d0b6fe0836c3cb
+ 0dbaee6e12f4b2387b9b70b009d0b6fe0836c3cb arm64: dts: apple: t8112: Add dptx-phy node
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/23a1f428efe80932f5f37a9f3349f482df0bf4cb
+ 23a1f428efe80932f5f37a9f3349f482df0bf4cb arm64: dts: apple: t602x: Add t6020 dispext device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4ed8ba373411fa85af2bff9f19ff4adf635ce6d0
+ 4ed8ba373411fa85af2bff9f19ff4adf635ce6d0 arm64: dts: apple: t600x: Add t6000 dispext device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3c68ed6ca5b8a5c204060ea955ce6eab164796d4
+ 3c68ed6ca5b8a5c204060ea955ce6eab164796d4 arm64: dts: apple: t8112: Add dcpext/dispext0 nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a50b170992a26d5fbce26ede03b1c05c667747b1
+ a50b170992a26d5fbce26ede03b1c05c667747b1 arm64: dts: apple: t8103: Add dcpext/dispext0 nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4712717a9645b5d49740cdfd6b4f0de20ed22636
+ 4712717a9645b5d49740cdfd6b4f0de20ed22636 arm64: dts: apple: t600x: Add "apple,min-state" to ps_dispextN_cpu0
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/70b6bf5bb5d84a39ee19cea72476d5c3e2b9e9a0
+ 70b6bf5bb5d84a39ee19cea72476d5c3e2b9e9a0 arm64: dts: apple: imx558: Add downscaled resolution presets
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e313f06b624e26bd38b7e3689437d470ec51d404
+ e313f06b624e26bd38b7e3689437d470ec51d404 arm64: dts: apple: imx248: Add scaled and cropped presets
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2f9b87f5c923ddb64a2b845c7b6574a6cec773d5
+ 2f9b87f5c923ddb64a2b845c7b6574a6cec773d5 arm64: dts: apple: Disable ps_isp_sys unless it is used
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5442f9a695447efc40d7edfcc561dbda38b25396
+ 5442f9a695447efc40d7edfcc561dbda38b25396 arm64: dts: ISP platform configs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6d0fd6e02ccdad1974c5668f44a30e7c9dbc496a
+ 6d0fd6e02ccdad1974c5668f44a30e7c9dbc496a arm64: dts: apple: t602x: Add ISP nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/22d770293bb102a2145742741875ed499f49d17c
+ 22d770293bb102a2145742741875ed499f49d17c arm64: dts: apple: t8112: Add ISP nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9183ebcc46fc77db431266120d13179b5c915a91
+ 9183ebcc46fc77db431266120d13179b5c915a91 arm64: dts: apple: t6000: Add ISP nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b5a229cd6c4fe6dee4d3edfc2c93fd29816760e1
+ b5a229cd6c4fe6dee4d3edfc2c93fd29816760e1 arm64: dts: apple: t8103: Add ISP nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/980e4e80e5f7a74f9bf8274b941249b6beee3efa
+ 980e4e80e5f7a74f9bf8274b941249b6beee3efa arm64: dts: apple: t8112: add opp-microwatt props to avalanche/blizzard
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/eae6c14fede4b1941dd202b71910f2d04ab0cd56
+ eae6c14fede4b1941dd202b71910f2d04ab0cd56 arm64: dts: apple: add opp-microwatt to t8103/t600x
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5b815ff46869fa47005bfd1adc01b0bd3afc2b1a
+ 5b815ff46869fa47005bfd1adc01b0bd3afc2b1a arm64: dts: apple: t6020x: Mark dptx_phy_ps only on laptops always-on
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ff563eeb42d8648f598a8b8f62d244a4fa53a82e
+ ff563eeb42d8648f598a8b8f62d244a4fa53a82e arm64: dts: apple: t6022: Add APCIE-GE nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1da76e0720c03eed99913555c4641ff302e15651
+ 1da76e0720c03eed99913555c4641ff302e15651 arm64: dts: apple: Make ps_msg always-on
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9a97b18a98d4cabf242aa562c56e9e2be37d05e9
+ 9a97b18a98d4cabf242aa562c56e9e2be37d05e9 arm64: dts: apple: t602x-j180d: Add I/VMON slots to amps
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6fd5dbc17488e26203a32cfd7d27576b9ce019ee
+ 6fd5dbc17488e26203a32cfd7d27576b9ce019ee arm64: dts: apple: t602x: Mark MCA power states as externally-clocked
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/687688d53e22d2e98305868dfa78a2ac5b98303e
+ 687688d53e22d2e98305868dfa78a2ac5b98303e arm64: dts: apple: Add MTP nodes to t6020x
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/10178a22b7503e5fc66a33de63bcd1f12e36286c
+ 10178a22b7503e5fc66a33de63bcd1f12e36286c HACK: arm64: dts: apple: t602x: Add generic compatibility
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/52e80c339e95811e6d38ee668448e03320f4a62c
+ 52e80c339e95811e6d38ee668448e03320f4a62c arm64: dts: apple: t602x: Add missing devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3267f25eff4b6670bf4612dd4b9c3498f40762ae
+ 3267f25eff4b6670bf4612dd4b9c3498f40762ae arm64: dts: apple: t8112: Enable turbo CPU p-states
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/38dca883c113947e472737b287388b0f92a95ace
+ 38dca883c113947e472737b287388b0f92a95ace arm64: dts: apple: t8103: Enable turbo CPU p-states
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/24312db770af02e1d63fdca7dbf772086dce14f8
+ 24312db770af02e1d63fdca7dbf772086dce14f8 arm64: dts: apple: t600x: Enable turbo CPU p-states
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/49533b29a73744123a7311c2802788b63a307154
+ 49533b29a73744123a7311c2802788b63a307154 arm64: dts: apple: t600x: Remove obsolete comment in ans2 power domain
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6850a7404dfa557a289e38825d551118ced4d120
+ 6850a7404dfa557a289e38825d551118ced4d120 arm64: dts: apple: t8112: Add downstream gpu properties
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6550ecd09f2d79067c7e9ffd704c69859118e400
+ 6550ecd09f2d79067c7e9ffd704c69859118e400 arm64: dts: apple: t600x: Add downstream gpu properties
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1ff1e57351441532fc953cdb8c34341f0b741ff5
+ 1ff1e57351441532fc953cdb8c34341f0b741ff5 arm64: dts: apple: t8103: Add downstream gpu properties
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4a06bc5fcb040a9c6290d59a8c7ff3d017adbb3c
+ 4a06bc5fcb040a9c6290d59a8c7ff3d017adbb3c scripts/dtc: Add support for floating-point literals
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/aa4eda02fef160e9169c8c7ea9a8fdc32a32943e
+ aa4eda02fef160e9169c8c7ea9a8fdc32a32943e arm64: dts: apple: t8112: Add dcp/disp0 nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7a4ee8d03148f69651ba289ac4d59e976a1e8ad6
+ 7a4ee8d03148f69651ba289ac4d59e976a1e8ad6 arm64: apple: t600x: Add display controller related device tree nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a4699a8309dd9dd0890ad71dc3019fa8b0345f56
+ a4699a8309dd9dd0890ad71dc3019fa8b0345f56 arm64: apple: t8103: Add display controller related device tree nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ae5d93221e6555ae4349b68348fb09a0304af314
+ ae5d93221e6555ae4349b68348fb09a0304af314 arm64: dts: apple: t8112: Mark pcie node as dma-coherent
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/af10ce111e988f9694dc8064dde41ec5e50b72af
+ af10ce111e988f9694dc8064dde41ec5e50b72af arm64: dts: apple: t8103: Mark pcie node as dma-coherent
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e422251987e853a56deb238c2ec02bf5152c29ad
+ e422251987e853a56deb238c2ec02bf5152c29ad arm64: apple: t600x: Mark PCIe node as "dma-coherent"
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/76dc84cdf52831e6ab2d1e874ab12468a13f86d4
+ 76dc84cdf52831e6ab2d1e874ab12468a13f86d4 arm64: apple: Add missing power state deps for display
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/3d0005b27b4606b41c410fdb8b867f9ad805314a
+ 3d0005b27b4606b41c410fdb8b867f9ad805314a arm64: dts: apple: t6001-j375c: Add USB3 hub GPIO initialization
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e92d020c998ce3d24705a721c7b55a66beae1e58
+ e92d020c998ce3d24705a721c7b55a66beae1e58 arm64: dts: apple: t8112: Put in audio nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2693d25b8b8d7d63691da466ca612a091e283a84
+ 2693d25b8b8d7d63691da466ca612a091e283a84 arm64: dts: apple: t600x-jxxx: Put in audio nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/823d76d2789adcc8e750a8f041fa5728f393248d
+ 823d76d2789adcc8e750a8f041fa5728f393248d arm64: dts: apple: t8103*: Put in audio nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bc6a2b63e983bfd508a986f195945afb8bf758b5
+ bc6a2b63e983bfd508a986f195945afb8bf758b5 arm64: dts: apple: t8112: Mark MCA power states as externally-clocked
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ec985e719e1cf65aa0d6cea17e0b96fdfef0595a
+ ec985e719e1cf65aa0d6cea17e0b96fdfef0595a arm64: dts: apple: t8103: Mark MCA power states as externally-clocked
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7eca143e1bd346c49c3a26845be429ef0320c875
+ 7eca143e1bd346c49c3a26845be429ef0320c875 arm64: dts: apple: t600x: Mark MCA power states as externally-clocked
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/51d763b8e9db9e5275f06f8dbcefae163ef4e562
+ 51d763b8e9db9e5275f06f8dbcefae163ef4e562 arm64: dts: apple: Fix t600x mca IRQs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2d808392768d73ba6837c242c2006627450850b2
+ 2d808392768d73ba6837c242c2006627450850b2 arm64: dts: apple: t8112: Add mtp device nodes for j413/j493
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/04ade4d4b94f6a49b9aab210840e0f0a60048e3f
+ 04ade4d4b94f6a49b9aab210840e0f0a60048e3f arm64: dts: apple: j31[46]: Add keyboard nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/be1f138af42bfc7eb4f2fadaf104af7c9bd2cff3
+ be1f138af42bfc7eb4f2fadaf104af7c9bd2cff3 arm64: dts: apple: t8103: Add spi3 keyboard node
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a0a9366e3bc1a55b03141ddd5dee4e9f44aade32
+ a0a9366e3bc1a55b03141ddd5dee4e9f44aade32 arm64: dts: apple: t8112: Remove always-on from the PMP node
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6d5ff1ebab0ca359df5c2fcd52fbf7c4731ecc68
+ 6d5ff1ebab0ca359df5c2fcd52fbf7c4731ecc68 arm64: dts: apple: t8103: Keep PCIe power domain on
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6de2556cab919200197b0997bc8067670c443712
+ 6de2556cab919200197b0997bc8067670c443712 arm64: dts: apple: t8112: Add PCI power enable GPIOs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/47daa0979e40bc4b64b6f7da1e72ae3ce7f52c69
+ 47daa0979e40bc4b64b6f7da1e72ae3ce7f52c69 arm64: dts: apple: t8112-j473: Add wlan/bt PCIe device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/12ab0e4c7a21395bbcd60cfd4b807b2c0bc51d45
+ 12ab0e4c7a21395bbcd60cfd4b807b2c0bc51d45 arm64: dts: apple: t600x: Add PCI power enable GPIOs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a110e2aba5b5e777c5877db8d30ce586a4fa2b4c
+ a110e2aba5b5e777c5877db8d30ce586a4fa2b4c arm64: dts: apple: t8103: Add PCI power enable GPIOs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ea9bc517e7fb520eeafa84fca16ad88e93149983
+ ea9bc517e7fb520eeafa84fca16ad88e93149983 arm64: dts: apple: t6022-j180d: Add audio nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f8ce9a7f73f54be6cc2fd3c72b291333dc411f37
+ f8ce9a7f73f54be6cc2fd3c72b291333dc411f37 arm64: dts: apple: t8122: Add SMC hwmon nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d004467e09f10548d5650f56583b4a2c5ac783a3
+ d004467e09f10548d5650f56583b4a2c5ac783a3 arm64: dts: apple: t603x: Add SMC hwmon nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7569773eb152d8d5bc81bc8ea75501c4b2db5950
+ 7569773eb152d8d5bc81bc8ea75501c4b2db5950 arm64: dts: apple: t[603x,8122]: Add MCA and supporting nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2cce79232fa0ce2fb9cde0f91fb07275abbf05a3
+ 2cce79232fa0ce2fb9cde0f91fb07275abbf05a3 arm64: dts: apple: t603[124]: Add "capacity-dmips-mhz" properties
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fe82535ee5d5c57fed5c9b8ead59e24f21bdda87
+ fe82535ee5d5c57fed5c9b8ead59e24f21bdda87 arm64: dts: apple: t8122: Add "capacity-dmips-mhz" properties
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bc319287923ba43611fa864a41a8acdf6eea1fdd
+ bc319287923ba43611fa864a41a8acdf6eea1fdd arm64: dts: apple: t6030: Add "capacity-dmips-mhz" properties
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/49ce5ccaea1e91a6eaaf6f43f34931d25a5d3a41
+ 49ce5ccaea1e91a6eaaf6f43f34931d25a5d3a41 arm64: dts: arm64: apple: t8122: Add CPU frequency scaling support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a8add65d436dba066037566502746234cd099d26
+ a8add65d436dba066037566502746234cd099d26 arm64: dts: apple: Add SPI and NVRAM nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/8138a149100270fb5bdb67332322acdf63be601a
+ 8138a149100270fb5bdb67332322acdf63be601a arm64: dts: arm64: apple: t6030: Add CPU frequency scaling support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b7233a83f0997c099b69c61eb2f67ab54ca39f26
+ b7233a83f0997c099b69c61eb2f67ab54ca39f26 arm64: dts: apple: Initial t603[124] cpufreq support
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/dbf398ede9b9c3a359344c0fa58f5f7c7ef9462a
+ dbf398ede9b9c3a359344c0fa58f5f7c7ef9462a arm64: dts: apple: t6031: Add more hardware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f5936dacd4aef205f8294f99bde841c28890d0d3
+ f5936dacd4aef205f8294f99bde841c28890d0d3 arm64: dts: apple: t6030: Add more hardware
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/202350be06fb763ea34edd5864c9df88a755cdcf
+ 202350be06fb763ea34edd5864c9df88a755cdcf arm64: dts: apple: Add spmi stowe pmic
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/16416d6af18b9bc6036c9be7cc532ee54f8516b0
+ 16416d6af18b9bc6036c9be7cc532ee54f8516b0 arm64: dts: apple: Add SMC to M3 (t8122) device tree
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0836d7a58af170fd624270709114db0e07a09d6e
+ 0836d7a58af170fd624270709114db0e07a09d6e dt-bindings: spmi: apple,spmi: Add t8122-spmi compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5dd018edc905a2393183c169582d5db9835bf2fc
+ 5dd018edc905a2393183c169582d5db9835bf2fc dt-bindings: mfd: apple,smc: Add t8122-smc compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b9786828837d4ef8d3503c23be8b2266d1dd405a
+ b9786828837d4ef8d3503c23be8b2266d1dd405a DROP_v7.4: arm64: dts: apple: t600x: Add legacy "apple,dcs-min-ps" property
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/94ec943eab559e6377f0df55a62bbff18fb9f777
+ 94ec943eab559e6377f0df55a62bbff18fb9f777 arm64: dts: apple: t602x: Add identity dma-ranges mapping
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6f7a7ceddd28b7e2dc744388d854e1310dce31af
+ 6f7a7ceddd28b7e2dc744388d854e1310dce31af arm64: dts: apple: Add identity dma-ranges mapping
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/601fedad7f917742cf70c604e6d9ed4a1ab83117
+ 601fedad7f917742cf70c604e6d9ed4a1ab83117 arm64: dts: apple: t6031: Move "apple,min-state" property to ps_disp_cpu
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/35de3ecd1c8b7ac84ef08c367b7d3f44067f47a6
+ 35de3ecd1c8b7ac84ef08c367b7d3f44067f47a6 arm64: dts: apple: t603x: Mark AIC power-state as always-on
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/67044bf8bb98d4a5fd64937c0e783f35cd904f91
+ 67044bf8bb98d4a5fd64937c0e783f35cd904f91 dt-bindings: pinctrl: apple,pinctrl: Add t8142 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/0660784ca100e5036deb0035469fd8697fa18543
+ 0660784ca100e5036deb0035469fd8697fa18543 dt-bindings: pinctrl: apple,pinctrl: Add t8140 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/fc9ec2f5f9c2f4c23b4346b1f857228081f1c3be
+ fc9ec2f5f9c2f4c23b4346b1f857228081f1c3be arm64: dts: apple: t6032-j575d: Add PCIe device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2efec1d48c2be6d18031aeb5603f22f71bce7e3c
+ 2efec1d48c2be6d18031aeb5603f22f71bce7e3c arm64: dts: apple: t603x-j514-j516: Add PCIe device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a7c1f90c85f01b96cff7a26b071d94039df7f477
+ a7c1f90c85f01b96cff7a26b071d94039df7f477 arm64: dts: apple: t8122: Add PCIe device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/bff5e7f8cd69c96176437ad9a6f8e0d1b42bcc08
+ bff5e7f8cd69c96176437ad9a6f8e0d1b42bcc08 arm64: dts: apple: t6031: Add PCIe nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/33f802244470a9d068a5ed29fb0eacdcd83abc69
+ 33f802244470a9d068a5ed29fb0eacdcd83abc69 arm64: dts: apple: t6030: Add PCIe nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/9ce92f5d12fab96f413e93430ac29b3a96b1f55a
+ 9ce92f5d12fab96f413e93430ac29b3a96b1f55a dt-bindings: pci: apple,pcie: Add compatibles for M3 SoCs
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2510e399d88e87150949adf2b47bd4d038fb5caf
+ 2510e399d88e87150949adf2b47bd4d038fb5caf arm64: dts: apple: t8122: Keep ps_apcie_phy_sw always-on
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/af087826a11e967fffbe00e151654f337dec1eba
+ af087826a11e967fffbe00e151654f337dec1eba arm64: dts: apple: Add minimal t8142 (M5) device trees
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1e45d79ad69a6f8c70f1ab5941224866aa744a3f
+ 1e45d79ad69a6f8c70f1ab5941224866aa744a3f dt-bindings: arm: apple: Add M5 based devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/30a0689fbbf236e0c0939a3e796037938a5035f8
+ 30a0689fbbf236e0c0939a3e796037938a5035f8 dt-bindings: i2c: apple,i2c: Add t8142 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c75be3ed38a34ba1a4c016287ffd274b102196c4
+ c75be3ed38a34ba1a4c016287ffd274b102196c4 dt-bindings: pinctrl: apple,pinctrl: Add t8142 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/282282b6fb9a57247a41c7f8bdd27f4e9fb9668b
+ 282282b6fb9a57247a41c7f8bdd27f4e9fb9668b dt-bindings: pwm: apple,s5l-fpwm: Add t8142 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5ec7f3f73f50ce3208a69bbc10f5a945becb6da9
+ 5ec7f3f73f50ce3208a69bbc10f5a945becb6da9 dt-bindings: arm: apple: apple,pmgr: Add t8142 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/64adc71826588c76604191a62f90fe39a750d7ac
+ 64adc71826588c76604191a62f90fe39a750d7ac dt-bindings: arm: power: apple,pmgr-pwrstate: Add t8142 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7ca872c97408305e9f0461ba343dcca0ca4a8641
+ 7ca872c97408305e9f0461ba343dcca0ca4a8641 dt-bindings: arm: cpus: Add Apple M5 CPU core compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6c31e7e2996c141103fd20589bf3c3d67a1869ce
+ 6c31e7e2996c141103fd20589bf3c3d67a1869ce dt-bindings: interrupt-controller: apple,aic2: Add t8142 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1200a7392da7d0bcba3aca2117918bef60772209
+ 1200a7392da7d0bcba3aca2117918bef60772209 dt-bindings: watchdog: apple,wdt: Add t8142 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ed4e2d3a7d9ec3db1ec9f1e5e3dfbaad21d29c6f
+ ed4e2d3a7d9ec3db1ec9f1e5e3dfbaad21d29c6f dt-bindings: watchdog: apple,wdt: Add t6041 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b803275b5fadd0e4b6c58bddea2f4dbaeecdc385
+ b803275b5fadd0e4b6c58bddea2f4dbaeecdc385 arm64: dts: apple: t8140: Add i2c nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a847807e39bee7c336b9be81b7a46e707da8ad8e
+ a847807e39bee7c336b9be81b7a46e707da8ad8e arm64: dts: apple: t8140: Add pinctrl nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/26fa3f67db436bc42c727648fa5b75a404417e49
+ 26fa3f67db436bc42c727648fa5b75a404417e49 dt-bindings: i2c: apple,i2c: Add t8140-i2c compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c5a38c981150d08397ea6c269da275b206d112ad
+ c5a38c981150d08397ea6c269da275b206d112ad arm64: dts: apple: t8140: Group cache-related properties of cpus
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/39afd8974f32b09c046ae11fc958f3ee8ca4fd3b
+ 39afd8974f32b09c046ae11fc958f3ee8ca4fd3b arm64: dts: apple: t8140-j700: Fix property ordering
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6145b32833e7c8aa1f379df5d4a0768046051d4d
+ 6145b32833e7c8aa1f379df5d4a0768046051d4d arm64: dts: apple: Add CIO reset controllers
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6ca925532ab119be32e372ca0a622647c09abcd2
+ 6ca925532ab119be32e372ca0a622647c09abcd2 dt-bindings: iommu: apple,dart: Add M3 compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4a35998eead4967d2dd6c957637ef9f5c3e20f2d
+ 4a35998eead4967d2dd6c957637ef9f5c3e20f2d arm64: dts: apple: t8122: Add NVMe device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/513c07d6de05ade9a1c76b18018aa55c049cad6b
+ 513c07d6de05ade9a1c76b18018aa55c049cad6b arm64: dts: apple: t6031: Add NVMe device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/f83e62782a5b20759dff941b3c215e9cec98d573
+ f83e62782a5b20759dff941b3c215e9cec98d573 arm64: dts: apple: t6030: Add NVMe device nodes
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/60898eb6bdab891c43458eba2f44ff7797291ae9
+ 60898eb6bdab891c43458eba2f44ff7797291ae9 dt-bindings: nvme: apple,nvme-ans: Add Apple M3 compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/85f5581d0e4dfc26bcdc77c8a957f1eaa97e06f0
+ 85f5581d0e4dfc26bcdc77c8a957f1eaa97e06f0 dt-bindings: iommu: apple,sart: Add Apple M3 compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/775dedd3998352cdb408d159d8fee96448468b3b
+ 775dedd3998352cdb408d159d8fee96448468b3b dt-bindings: mailbox: Add Apple M3 compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7a304f018639c769e85d650eb0db9d1f7bd67504
+ 7a304f018639c769e85d650eb0db9d1f7bd67504 arm64: dts: apple: Add minimal t604x (M4 Pro/Max) device trees
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/6c195f70fbe947dadd4346575dd435b01b7288a3
+ 6c195f70fbe947dadd4346575dd435b01b7288a3 dt-bindings: arm: apple: Add M4 Pro/Max based devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d3fb14edccdd30a2f42058e07cdd6b5219a3fbb2
+ d3fb14edccdd30a2f42058e07cdd6b5219a3fbb2 dt-bindings: i2c: apple,i2c: Add t6041 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e2eaf5e07bcad90478922dd16e91c9857b51a9c1
+ e2eaf5e07bcad90478922dd16e91c9857b51a9c1 dt-bindings: pinctrl: apple,pinctrl: Add t6041 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d9cfb83f82ae53ffa9768a498f430464b26f662e
+ d9cfb83f82ae53ffa9768a498f430464b26f662e dt-bindings: pwm: apple,s5l-fpwm: Add t6041 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/490b6f3c58a9976e33001efddf4c9589fd322af4
+ 490b6f3c58a9976e33001efddf4c9589fd322af4 dt-bindings: arm: apple: apple,pmgr: Add t6041 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/113b966c13a07fae08f31a8467d5cd6817004ad0
+ 113b966c13a07fae08f31a8467d5cd6817004ad0 dt-bindings: arm: power: apple,pmgr-pwrstate: Add t6041 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/4e88647cf5be125772887eb253182f8ac25d6fb0
+ 4e88647cf5be125772887eb253182f8ac25d6fb0 dt-bindings: arm: cpus: Add Apple M4 Pro/Max CPU core compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b7517b3c3ab5db32a4244add94605ce1ae796ad6
+ b7517b3c3ab5db32a4244add94605ce1ae796ad6 dt-bindings: interrupt-controller: apple,aic2: Add t6041 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e626d22190148c1030abb2815d05e1e71da5e2dc
+ e626d22190148c1030abb2815d05e1e71da5e2dc dt-bindings: nvme: Add apple,t8132-nvme-ans2 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/37d27aa10866a6f2435147a218ba0943a52df53d
+ 37d27aa10866a6f2435147a218ba0943a52df53d arm64: dts: apple: Add minimal MacBook Neo device tree
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1e3dec8d90c8449a6ae277ee1da1012d5853d03b
+ 1e3dec8d90c8449a6ae277ee1da1012d5853d03b dt-bindings: arm: apple: Add A18 Pro based devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/2ecdd372e47c741d720dcdac83bd633235e72898
+ 2ecdd372e47c741d720dcdac83bd633235e72898 dt-bindings: interrupt-controller: apple,aic2: Add t8140 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/7ddbbc2fc13a1d5d4b1dc9e02d81781293630e16
+ 7ddbbc2fc13a1d5d4b1dc9e02d81781293630e16 dt-bindings: arm: power: apple,pmgr-pwrstate: Add t8140 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b7aef14225dc0291166026de5c8ab5123d74f9b9
+ b7aef14225dc0291166026de5c8ab5123d74f9b9 dt-bindings: arm: apple: apple,pmgr: Add t8140 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/822018833d1ac48425446dd60f0d67ee23dfab81
+ 822018833d1ac48425446dd60f0d67ee23dfab81 dt-bindings: arm: cpus: Add Apple A18 Pro CPU core compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/22240430aaac899f2f9bbf114c0168a3ad829c1d
+ 22240430aaac899f2f9bbf114c0168a3ad829c1d arm64: dts: apple: t8122: Break overly long lines
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/44785b2e6805ea33358a439ae0f6883c166d523b
+ 44785b2e6805ea33358a439ae0f6883c166d523b arm64: dts: apple: t603x: Break overly long lines
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5151e846dcb21c972f61d8d05449b124301f1d25
+ 5151e846dcb21c972f61d8d05449b124301f1d25 arm64: dts: apple: t6032-j575d: Remove unused "framebuffer0" label
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1b729dafdbb686c3f274d9c219237484070e56e1
+ 1b729dafdbb686c3f274d9c219237484070e56e1 arm64: dts: apple: t8122: Fix most property-order dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/aad98da13d0bb89590263ef5cc0143b2e0a62d96
+ aad98da13d0bb89590263ef5cc0143b2e0a62d96 arm64: dts: apple: t603[12]: Fix most property-order dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e2abbf5642762d94fb6cb58f08ee33e0539318f6
+ e2abbf5642762d94fb6cb58f08ee33e0539318f6 arm64: dts: apple: t6030: Fix most property-order dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/24981fdc0528bde511e4c6e197ca43c23ec1554c
+ 24981fdc0528bde511e4c6e197ca43c23ec1554c arm64: dts: apple: t8122: Fix continuation alignment
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/44e1168d51c36fa7b39a54d9d2890742be5de234
+ 44e1168d51c36fa7b39a54d9d2890742be5de234 arm64: dts: apple: t6031: Fix continuation alignment
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1577290d63441f3a54d2294dea27faad19972aae
+ 1577290d63441f3a54d2294dea27faad19972aae arm64: dts: apple: t8122: Fix child-address-order dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/740feaa91fd992a4549a6929a6a831a6f097bc16
+ 740feaa91fd992a4549a6929a6a831a6f097bc16 arm64: dts: apple: t8122: Fix child-name-order dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/db376b97cb7edb7ac6a1b05dcadc42f31d3e31d7
+ db376b97cb7edb7ac6a1b05dcadc42f31d3e31d7 arm64: dts: apple: t603x: Fix child-name-order dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/5965cb2fe592dc8a2dad3315087e0eeff772a8bd
+ 5965cb2fe592dc8a2dad3315087e0eeff772a8bd arm64: dts: apple: t8122: Fix blank line related dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1f6299c6467e5c530af40cff17702458edc5a367
+ 1f6299c6467e5c530af40cff17702458edc5a367 arm64: dts: apple: t603x: Fix all blank line dt-check-style issues
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/d9863d5d0d272afd45d831c75b49ec3c677edf75
+ d9863d5d0d272afd45d831c75b49ec3c677edf75 arm64: dts: apple: Fix style issues for t6031 multi die .dtsi
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/da2a26c1a22154d43aca741a160dce9ef00980d9
+ da2a26c1a22154d43aca741a160dce9ef00980d9 arm64: dts: apple: Fix style issues for t602x multi die .dtsi
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/94c1fc08579c7b6496f8a381cd60d8d816a92bb8
+ 94c1fc08579c7b6496f8a381cd60d8d816a92bb8 arm64: dts: apple: Fix style issues for t600x multi die .dtsi
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/c6389e93b8ba7d207975193bfea6590ab5610084
+ c6389e93b8ba7d207975193bfea6590ab5610084 arm64: dts: apple: Add minimal t8132 (M4) device trees
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/b65fd2696cede04195c6106588888a953158a9d3
+ b65fd2696cede04195c6106588888a953158a9d3 dt-bindings: arm: apple: Add M4 based devices
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/94d654bfc4fa2432de5621c824d842a755ed6a12
+ 94d654bfc4fa2432de5621c824d842a755ed6a12 dt-bindings: pwm: apple,s5l-fpwm: Add t8132 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e2dd75e2ff5cc2d74dffd5a118a1c295a578a674
+ e2dd75e2ff5cc2d74dffd5a118a1c295a578a674 dt-bindings: i2c: apple,i2c: Add t8132 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/753e835c43aff1bbca0f1b49d82dcac3dcd3863f
+ 753e835c43aff1bbca0f1b49d82dcac3dcd3863f dt-bindings: pinctrl: apple,pinctrl: Add t8132 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ca7840a6b5823b0341c42e22733cade7ff9dddbe
+ ca7840a6b5823b0341c42e22733cade7ff9dddbe dt-bindings: power: apple,pmgr-pwrstate: Add t8132 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/e2f49cc6066d501321f53296556be7d34199e91d
+ e2f49cc6066d501321f53296556be7d34199e91d dt-bindings: arm: apple: apple,pmgr: Add t8132 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/1a9330da67ee4257fd90b8ec4cd0959acdc192e6
+ 1a9330da67ee4257fd90b8ec4cd0959acdc192e6 dt-bindings: interrupt-controller: apple,aic2: Add apple,t8132 compatible
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/ceddd6745b93bc46475b545aa246c2b0bcc23ee4
+ ceddd6745b93bc46475b545aa246c2b0bcc23ee4 dt-bindings: arm: cpus: Add Apple M4 CPU core compatibles
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/86ad8e5c60895e9f64da7ac11d6e834fc8ea6c3e
+ 86ad8e5c60895e9f64da7ac11d6e834fc8ea6c3e arm64: dts: apple: t6032: Fix cpus node indentation
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/a39d6ee14233f26cf62232381776873016c23944
+ a39d6ee14233f26cf62232381776873016c23944 arm64: dts: apple: t6030: Fix cpus node indentation
+
+"https://gitlab.com/fedora-asahi/kernel-asahi/-/commit"/df19ded637a8ca9418332e49ebb317a9454db7d7
+ df19ded637a8ca9418332e49ebb317a9454db7d7 arm64: dts: apple: t602x: Fix cpus node indentation
+
