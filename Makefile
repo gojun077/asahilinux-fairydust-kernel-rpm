@@ -25,6 +25,7 @@ test:
 		type $$bin >/dev/null || { echo "ERROR: $$bin not found in PATH"; exit 1; }; \
 	done
 	@echo "All required binaries found: $(REQUIRED_BINS)"
+	@bash scripts/test-update.sh
 
 # Lint the GitHub Actions workflows (actionlint also shellchecks their run:
 # steps) and the update script.
@@ -35,8 +36,11 @@ lint:
 
 # Fail when the spec does not pin the current fairydust head.
 check-upstream:
-	@pinned=$$(sed -n -E 's/^%global fairydust_commit (.*)$$/\1/p' $(SPEC_FILE)); \
-	head=$$(curl -fsSL https://api.github.com/repos/AsahiLinux/linux/commits/fairydust | jq -r .sha); \
+	@set -e; \
+	pinned=$$(sed -n -E 's/^%(global|define) fairydust_commit (.*)$$/\2/p' $(SPEC_FILE)); \
+	json=$$(curl -fsSL https://api.github.com/repos/AsahiLinux/linux/commits/fairydust); \
+	head=$$(printf '%s' "$$json" | jq -er '.sha | select(test("^[0-9a-f]{40}$$"))'); \
+	test -n "$$head"; \
 	if [ "$$pinned" != "$$head" ]; then \
 		echo "$(SPEC_FILE) pins fairydust $$pinned, but the branch head is $$head. Run 'make update'." >&2; \
 		exit 1; \
@@ -52,10 +56,10 @@ sources: test
 	@spectool -g -C $(TOP_DIR)/SOURCES $(SPEC_FILE)
 
 srpm: sources
-	@mkdir -p $(TMP_DIR) $(OUTDIR)
+	@mkdir -p $(TMP_DIR) "$(OUTDIR)"
 	@$(RPMBUILD) -bs $(SPEC_FILE)
 
-# Run only %prep (unpack, patch, generate and check configs) in a clean mock
+# Run only %prep (unpack, patch, generate and check configs) in a mock
 # chroot with the spec's BuildRequires, as COPR would. Much quicker than a
 # full build.
 MOCK_CHROOT ?= fedora-45-aarch64
@@ -69,7 +73,7 @@ clean:
 	@rm -rf BUILD BUILDROOT RPMS SRPMS $(TMP_DIR)
 
 help:
-	@echo "  make test            - Check for the tools these targets need."
+	@echo "  make test            - Check SRPM tools and test the updater."
 	@echo "  make lint            - Run actionlint on workflows and shellcheck on scripts."
 	@echo "  make check-upstream  - Fail if the spec does not pin the fairydust head."
 	@echo "  make update          - Pin the spec to the fairydust head."

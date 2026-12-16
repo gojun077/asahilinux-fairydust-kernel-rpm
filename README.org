@@ -39,14 +39,15 @@ The fairydust kernel installs as its own packages, ~kernel-fairydust-16k*~, next
 Each Asahi kernel takes about 190 MB of =/boot= (kernel, initramfs, =System.map= and a device-tree directory), and the Fedora Asahi Remix =/boot= partition is about 1 GB, so six kernels do not fit. Set the limit to 2 to keep two fairydust and two stock kernels:
 
 #+begin_src sh
-  sudo sed -i 's/^installonly_limit=.*/installonly_limit=2/' /etc/dnf/dnf.conf
+  sudo dnf config-manager setopt installonly_limit=2
+  dnf --dump-main-config | grep '^installonly_limit'
 #+end_src
 
 Kernels built and installed by hand, such as =7.3.8-fairydust+= from asahi-fairydust-display, are not packages, so ~dnf~ neither counts nor removes them. Remove them with that repo's uninstall script to free =/boot=.
 
-GRUB makes the most recently installed kernel the default, whether stock or fairydust, because both have =16k= in their release (=DEFAULTKERNEL=kernel-16k-core= in =/etc/sysconfig/kernel=). After a stock kernel update, pick the fairydust entry in GRUB or run ~sudo grubby --set-default /boot/vmlinuz-<fairydust release>~.
+After an update, check ~sudo grubby --default-kernel~. To boot fairydust, pick its entry in GRUB or run ~sudo grubby --set-default /boot/vmlinuz-<fairydust release>~. Changing the GRUB default does not change the device trees.
 
-m1n1 loads the device trees of the highest kernel version installed (the =/boot/dtb= link), whichever kernel boots. If a stock kernel's version passes the fairydust one, for example stock 7.4.x against fairydust 7.3.x, fairydust boots with stock device trees, which may lack the USB-C display nodes.
+On Fedora Asahi Remix 45, =10-devicetree.install= points =/boot/dtb= at the kernel being added, even for an older version. On removal it selects the highest remaining =/boot/dtb-*= version, excluding the removed kernel. Hand-built trees under =/boot/dtbs/= are outside that search. On both operations =15-update-m1n1.install= runs =update-m1n1= to refresh the shared boot image. Stock device trees may lack USB-C display nodes even when GRUB boots fairydust. If a boot hook fails, check the link, boot image, initramfs and GRUB entries before rebooting. A failed post-transaction script does not roll back the installation.
 
 To go back to the stock kernel only, boot a stock kernel from GRUB, then:
 
@@ -70,7 +71,7 @@ After installing, verify the GPU driver and display as described in [[https://gi
   kernel-fairydust-16k RPMs for each enabled Fedora aarch64 chroot
 #+end_src
 
-The workflow pins the exact fairydust commit, its date and kernel version in ~SPECS/kernel-fairydust.spec~ and adds a =%changelog= entry, so every COPR build maps to one commit in this repo. A second snapshot on the same day gets the next =fairydust_rel=. The script stops with an error, and builds nothing, when the branch moves to an =-rc= kernel or to a commit dated before the pinned one.
+The workflow pins the exact fairydust commit, its date and kernel version in ~SPECS/kernel-fairydust.spec~ and adds a =%changelog= entry. The updater rejects =-rc= kernels and kernel version downgrades. A higher kernel version starts at release 1 regardless of commit date. For the same version, an older date fails and another snapshot on the same day increments =fairydust_rel=.
 
 GitHub disables scheduled workflows in a repo with no activity for 60 days. If fairydust stays quiet that long, re-enable the workflow from the Actions tab.
 
@@ -78,15 +79,15 @@ GitHub disables scheduled workflows in a repo with no activity for 60 days. If f
 
 ~SPECS/kernel-fairydust.spec~ and ~SOURCES/~ start as the unmodified Fedora Asahi Remix packaging (the first commit, from =kernel-7.3.4-401.asahi=). The fairydust changes on top of it:
 
-- Source0 is the GitHub archive of the pinned fairydust commit. That tree already carries the Asahi patches, so =patch-7.3-redhat.patch= is not applied (=with_vanilla=).
+- Source0 is the GitHub archive of the pinned fairydust commit. We use that branch's Asahi support and skip the entire Fedora =patch-7.3-redhat.patch= (=with_vanilla=). Fedora-specific fixes may differ or be absent.
 - The package is named ~kernel-fairydust~ (=package_name=), so its binary packages, such as ~kernel-fairydust-16k-core~, install beside the stock ones instead of replacing them. The vendored config files and changelog are renamed to match (=kernel-fairydust-*.config=, =kernel-fairydust.changelog=), and so is the spec, because =%prep= looks for =SPECS/%{name}.spec= when it applies patches.
-- Only the 16k kernel packages are built. Fedora Asahi Remix keeps supplying =kernel-headers=, =kernel-tools= and =perf=.
+- The only kernel variant is 16k. The build also produces development and debugging packages, including =kernel-fairydust-debuginfo-common-aarch64=. Fedora Asahi Remix keeps supplying =kernel-headers=, =kernel-tools= and =perf=.
 - =0001-drm-apple-reconnect-DP2HDMI-output-on-resume.patch= from [[https://github.com/gojun077/asahi-fairydust-display][asahi-fairydust-display]] reconnects the built-in HDMI port after resume on Macs that have one. =%prep= skips it once fairydust contains it and fails if it no longer applies.
-- =%prep= fails if the generated aarch64 configs lost Rust, the Asahi GPU driver, the Apple display driver, the ATC and DPTX PHYs, the DP crossbar, the TIPD controller or DP Alt Mode.
+- =%prep= checks the generated aarch64 16k config for Rust, the Asahi GPU driver, the Apple display driver, the ATC and DPTX PHYs, the DP crossbar, the TPS6598X and SN201202X controllers and DP Alt Mode.
 
 ** Building locally
 
-Install the tools, then run Make targets from the repo root:
+Run Make targets from the repo root. =make test= checks the SRPM tools and exercises the updater offline. For =make lint= also install =actionlint= and =ShellCheck=. Only =make prep= needs =mock=.
 
 #+begin_src sh
   sudo dnf install curl jq mock rpm-build rpmdevtools
@@ -98,7 +99,7 @@ Install the tools, then run Make targets from the repo root:
   make prep             # %prep only, in a fedora-45-aarch64 mock chroot
 #+end_src
 
-=make prep= unpacks the tarball, applies the patch, and generates and checks the configs in a clean mock chroot with the spec's build dependencies, as COPR does, in a few minutes. Set =MOCK_CHROOT= for another Fedora release. A full local build defeats the purpose of this repo; use =mock -r fedora-45-aarch64 --rebuild SRPMS/*.src.rpm= only to debug a COPR failure.
+=make prep= installs the spec's build dependencies, unpacks the tarball, applies the patch, and generates and checks the configs. It reuses the mock chroot, so packages from earlier runs may be present. Set =MOCK_CHROOT= for another Fedora release. A full local build defeats the purpose of this repo; use =mock -r fedora-45-aarch64 --rebuild SRPMS/*.src.rpm= only to debug a COPR failure.
 
 ** Refreshing the base Asahi packaging
 

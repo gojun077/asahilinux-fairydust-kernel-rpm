@@ -49,13 +49,16 @@ version=$(mk VERSION) patchlevel=$(mk PATCHLEVEL) sublevel=$(mk SUBLEVEL) extra=
 [[ -z "$extra" ]] || die "fairydust $commit is $version.$patchlevel.$sublevel$extra; -rc bases need spec changes"
 kver="$version.$patchlevel.$sublevel"
 
-# The commit date orders releases. A force-push rebuilds the branch, which
-# gives it a newer committer date; a second snapshot on the same day gets the
-# next fairydust_rel.
+# RPM compares Version before Release. Both versions are numeric triples.
+old_version=$(spec_macro specversion)
+[[ "$old_version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || die "invalid pinned version"
+printf '%s\n' "$old_version" "$kver" | sort -VC || die "kernel version would go backwards: $old_version to $kver"
 date=$(date -u -d "$committed" +%Y%m%d)
 old_date=$(spec_macro fairydust_date)
 old_rel=$(spec_macro fairydust_rel)
-if [[ "$date" < "$old_date" ]]; then
+if [[ "$kver" != "$old_version" ]]; then
+    rel=1
+elif [[ "$date" < "$old_date" ]]; then
     die "fairydust $commit is dated $date, before the pinned $old_date; the RPM release would go backwards"
 elif [[ "$date" == "$old_date" ]]; then
     rel=$((old_rel + 1))
@@ -79,4 +82,4 @@ entry="* $(LC_ALL=C date -u +'%a %b %d %Y') $AUTHOR - $nvr\\
 "
 sed -i "/^%changelog$/a $entry" "$SPEC"
 
-echo "Pinned $REPO $BRANCH ${commit:0:12} as kernel-16k-$nvr"
+echo "Pinned $REPO $BRANCH ${commit:0:12} as kernel-fairydust-16k-$nvr"

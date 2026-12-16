@@ -409,16 +409,22 @@ function process_config()
 		return
 	fi
 
-	variant=$(basename "$cfg" | cut -d"-" -f3- | cut -d"." -f1)
+	variant=${cfg##*/}
+	variant=${variant#"${SPECPACKAGE_NAME}${KVERREL}-"}
+	variant=${variant%.config}
+	variant=${variant#*-}
 
 	cfgtmp="${cfg}.tmp"
 	cfgorig="${cfg}.orig"
-	cat "$cfg" > "$cfgorig"
+	cat "$cfg" > "$cfgorig" || exit 1
 
 	echo "Processing $cfg ... "
 
 	# shellcheck disable=SC2086
-	make ${MAKEOPTS} ARCH="$arch" CROSS_COMPILE="$(get_cross_compile "$arch")" KCONFIG_CONFIG="$cfgorig" listnewconfig >& .listnewconfig"${count}"
+	make ${MAKEOPTS} ARCH="$arch" CROSS_COMPILE="$(get_cross_compile "$arch")" KCONFIG_CONFIG="$cfgorig" listnewconfig >& .listnewconfig"${count}" || {
+		cat .listnewconfig"${count}" >&2
+		exit 1
+	}
 	grep -E 'CONFIG_' .listnewconfig"${count}" > .newoptions"${count}"
 	if test -n "$NEWOPTIONS" && test -s .newoptions"${count}"
 	then
@@ -441,8 +447,8 @@ function process_config()
 
 	# shellcheck disable=SC2086
 	make ${MAKEOPTS} ARCH="$arch" CROSS_COMPILE="$(get_cross_compile "$arch")" KCONFIG_CONFIG="$cfgorig" olddefconfig > /dev/null || exit 1
-	echo "# $arch" > "$cfgtmp"
-	cat "$cfgorig" >> "$cfgtmp"
+	echo "# $arch" > "$cfgtmp" || exit 1
+	cat "$cfgorig" >> "$cfgtmp" || exit 1
 	if test -n "$CHECKOPTIONS"
 	then
 		checkoptions "$cfg" "$cfgtmp" "$count" "$variant"
@@ -452,7 +458,7 @@ function process_config()
 	then
 		rm -f "$cfgtmp"
 	else
-		mv "$cfgtmp" "$cfg"
+		mv "$cfgtmp" "$cfg" || exit 1
 	fi
 	rm -f "$cfgorig"
 	echo "Processing $cfg complete"
@@ -478,10 +484,12 @@ function process_configs()
 		((count++))
 		while [ "$(jobs | grep -c Running)" -ge "$RHJOBS" ]; do :; done
 	done
-	# shellcheck disable=SC2048
-	for pid in ${waitpids[*]}; do
-		wait "${pid}"
+	# -i tolerates config differences, never failed generation.
+	local failed=0
+	for pid in "${waitpids[@]}"; do
+		wait "$pid" || failed=1
 	done
+	if [ "$failed" -ne 0 ]; then exit 1; fi
 
 	rm "$SCRIPT_DIR"/*.config*.old
 

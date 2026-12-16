@@ -174,7 +174,7 @@ Summary: The Linux kernel
 # packaging-only changes to the same snapshot.
 %global fairydust_commit db9cdf3dbac359ab05efc0acb7e9745e076a0de5
 %global fairydust_date 20261207
-%global fairydust_rel 1
+%global fairydust_rel 2
 %define specrpmversion 7.3.8
 %define specversion 7.3.8
 %define patchversion 7.3
@@ -1870,7 +1870,7 @@ zfcpdump infrastructure.
 
 %if %{with_arm64_16k_base}
 %define variant_summary The Linux kernel compiled for 16k pagesize usage
-%kernel_variant_package 16k
+%kernel_variant_package -o 16k
 %description 16k-core
 The kernel package contains a variant of the ARM64 Linux kernel using
 a 16K page size.
@@ -2310,7 +2310,7 @@ RHJOBS=$RPM_BUILD_NCPUS SPECPACKAGE_NAME=%{name} ./process_configs.sh $OPTS %{sp
 %{log_msg "Verify fairydust display and GPU config options"}
 for i in %{name}-%{specrpmversion}-%{_target_cpu}-16k.config; do
   for opt in RUST=y DRM_ASAHI=m DRM_APPLE=m PHY_APPLE_ATC=m PHY_APPLE_DPTX=m \
-             MUX_APPLE_DPXBAR=m TYPEC_TPS6598X=m TYPEC_DP_ALTMODE=m; do
+             MUX_APPLE_DPXBAR=m TYPEC_TPS6598X=m TYPEC_SN201202X=m TYPEC_DP_ALTMODE=m; do
     if ! grep -qx "CONFIG_$opt" "$i"; then
       %{log_msg "ERROR: $i lacks CONFIG_$opt"}
       exit 1
@@ -4270,7 +4270,7 @@ fi\
 if [ -f %{_localstatedir}/lib/rpm-state/%{name}/need_to_run_dracut_%{KVERREL}%{?1:+%{1}} ]; then\
 	rm -f %{_localstatedir}/lib/rpm-state/%{name}/need_to_run_dracut_%{KVERREL}%{?1:+%{1}}\
 	echo "Running: dracut -f --kver %{KVERREL}%{?1:+%{1}} /boot/initramfs-%{KVERREL}%{?1:+%{1}}.img"\
-	dracut -f --kver "%{KVERREL}%{?1:+%{1}}" /boot/initramfs-%{KVERREL}%{?1:+%{1}}.img || exit 0\
+	dracut -f --kver "%{KVERREL}%{?1:+%{1}}" /boot/initramfs-%{KVERREL}%{?1:+%{1}}.img || exit 1\
 fi\
 %{nil}
 
@@ -4306,7 +4306,7 @@ fi\
 %endif\
 %endif\
 rm -f %{_localstatedir}/lib/rpm-state/%{name}/installing_core_%{KVERREL}%{?-v:+%{-v*}}\
-/bin/kernel-install add %{KVERREL}%{?-v:+%{-v*}} /lib/modules/%{KVERREL}%{?-v:+%{-v*}}/vmlinuz%{?-u:-%{-u*}.efi} || exit 0\
+/bin/kernel-install add %{KVERREL}%{?-v:+%{-v*}} /lib/modules/%{KVERREL}%{?-v:+%{-v*}}/vmlinuz%{?-u:-%{-u*}.efi} || exit 1\
 if [[ ! -e "/boot/symvers-%{KVERREL}%{?-v:+%{-v*}}.%compext" ]]; then\
     cp "/lib/modules/%{KVERREL}%{?-v:+%{-v*}}/symvers.%compext" "/boot/symvers-%{KVERREL}%{?-v:+%{-v*}}.%compext"\
     if command -v restorecon &>/dev/null; then\
@@ -4372,7 +4372,7 @@ entry_type=""\
 /bin/kernel-install --help|grep -q -- '--entry-type=' &&\
     entry_type="--entry-type %{!?-u:type1}%{?-u:type2}" \
 }\
-/bin/kernel-install remove %{KVERREL}%{?-v:+%{-v*}} $entry_type || exit 0\
+/bin/kernel-install remove %{KVERREL}%{?-v:+%{-v*}} $entry_type || exit 1\
 %if 0%{!?fedora:1}\
 %if !%{with_automotive}\
 if [ -x %{_sbindir}/weak-modules ]\
@@ -4888,6 +4888,10 @@ fi\
 #
 #
 %changelog
+* Wed Dec 16 2026 Peter Jun Koh <gopeterjun@naver.com> - 7.3.8-20261207.2.fairydust
+- Report config generation and boot hook failures, check SN201202X support
+  and keep the 16k core from satisfying generic kernel dependencies
+
 * Tue Dec 15 2026 Peter Jun Koh <gopeterjun@naver.com> - 7.3.8-20261207.1.fairydust
 - Build the AsahiLinux/linux fairydust branch (USB-C DisplayPort Alt Mode)
   at db9cdf3 from the Fedora Asahi Remix 7.3.4-401.asahi packaging

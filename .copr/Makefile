@@ -4,5 +4,6 @@
 TOP := $(abspath $(dir $(lastword $(MAKEFILE_LIST)))/..)
 
 srpm:
+	@test -n "$(outdir)" || { echo 'COPR outdir is required' >&2; exit 1; }
 	dnf -y install curl jq make rpm-build rpmdevtools
-	$(MAKE) -C $(TOP) srpm OUTDIR=$(outdir)
+	$(MAKE) -C "$(TOP)" srpm OUTDIR="$(outdir)"
