@@ -172,9 +172,9 @@ Summary: The Linux kernel
 # AsahiLinux/linux fairydust snapshot. scripts/update-fairydust.sh rewrites
 # the fairydust_* and version macros below; bump fairydust_rel by hand for
 # packaging-only changes to the same snapshot.
-%global fairydust_commit db9cdf3dbac359ab05efc0acb7e9745e076a0de5
-%global fairydust_date 20261207
-%global fairydust_rel 2
+%global fairydust_commit aa80b0df8c5a2bd11e5810052282b803d5e43870
+%global fairydust_date 20261215
+%global fairydust_rel 1
 %define specrpmversion 7.3.8
 %define specversion 7.3.8
 %define patchversion 7.3
@@ -4888,6 +4888,9 @@ fi\
 #
 #
 %changelog
+* Wed Dec 16 2026 Peter Jun Koh <gopeterjun@naver.com> - 7.3.8-20261215.1.fairydust
+- Update to AsahiLinux/linux fairydust aa80b0df8c5a (kernel 7.3.8)
+
 * Wed Dec 16 2026 Peter Jun Koh <gopeterjun@naver.com> - 7.3.8-20261207.2.fairydust
 - Report config generation and boot hook failures, check SN201202X support
   and keep the 16k core from satisfying generic kernel dependencies
