@@ -9,7 +9,7 @@
 * Summary
 
 - Created on: [2026-12-15 Tue]
-- Last Updated: [2026-12-15 Tue 20:14]
+- Last Updated: [2026-12-16 Wed 12:51]
 
 [[https://copr.fedorainfracloud.org/coprs/archjun/asahilinux-fairydust-kernel/package/kernel-fairydust/][https://copr.fedorainfracloud.org/coprs/archjun/asahilinux-fairydust-kernel/package/kernel-fairydust/status_image/last_build.png]]
 
@@ -122,3 +122,13 @@ When Fedora Asahi Remix ships a newer kernel spec, such as for a new kernel seri
 #+end_src
 
 Then copy the GitHub webhook URL from the COPR project's Settings, Integrations page and add it to this repo under Settings, Webhooks, with content type =application/json= and push events only.
+
+** Requesting high-performance COPR builders
+
+A new COPR project builds on normal builders. The first build here, [[https://copr.fedorainfracloud.org/coprs/build/11505572][11505572]], ran with 4 CPUs (~RPM_BUILD_NCPUS="4"~) and took 121 minutes. High-performance builders run with ~RPM_BUILD_NCPUS="32"~; the same kernel tree built in 32 minutes on one in another project.
+
+No ~copr-cli~ option or project setting selects them. Request them by filing an issue at [[https://github.com/fedora-copr/copr/issues][fedora-copr/copr]] on GitHub with a regular expression in the form =owner/project/chroot/package=, as described in COPR's [[https://docs.pagure.org/copr.copr/user_documentation/powerful_builders.html][high-performance builders]] documentation. The request for this project is [[https://github.com/fedora-copr/copr/issues/4642][issue 4642]], with the pattern =^archjun/asahilinux-fairydust-kernel/[^/]+-aarch64/kernel-fairydust$=.
+
+COPR also assigns these builders automatically to packages its build-time model expects to take about two hours or more, but it skips package names the model has not seen. This build's =backend.log= says =rpmeta: package kernel-fairydust not known to model, skipping=.
+
+To see which builder a build got, read the task header at the top of its =builder-live.log=: a high-performance build lists ='tags': ['on_demand_powerful']=, and a normal one has an empty list.
